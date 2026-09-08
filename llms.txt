@@ -1,6 +1,6 @@
 # AirHorizon
 
-AirHorizon is an iPhone and iPad aviation utility that provides a real-time artificial horizon and flight-style head-up display. It can use the device's own sensors or receive live telemetry from X-Plane 11 and X-Plane 12 over a local network.
+AirHorizon is an iPhone and iPad aviation utility that provides a real-time artificial horizon and flight-style head-up display. It can use the device's own sensors or receive live telemetry from X-Plane 11, X-Plane 12 and Condor 3 over a local network.
 
 Official website: https://airhorizon.app/
 App Store: https://apps.apple.com/app/id1532431166
@@ -13,17 +13,40 @@ Terms of Service: https://airhorizon.app/terms-of-service.html
 - Real-time pitch and roll artificial horizon.
 - Heading tape with one-tap markers and off-screen marker cues.
 - Ground-speed and altitude tapes.
-- Flight director guidance in Director Mode when supported simulator data is available.
+- Flight director guidance in Director Mode when supported X-Plane data is available. Condor 3 does not provide these commands.
+- Visual and audio variometer, available through AirHorizon Pro.
+- Device variometer combines motion with barometric or GPS altitude. Auto uses the barometer when available and falls back to GPS.
+- External variometer readings from X-Plane or Condor 3.
+- Adjustable variometer units, sensitivity and response.
+- Optional climb and descent audio cues; with sound enabled, the variometer can continue while the screen is locked or another app is open, subject to permissions and system limits.
 - Night-vision HUD palette and adjustable display contrast.
 - Portrait and landscape layouts for iPhone and iPad.
 - One-tap pitch and roll calibration for different device mounting angles.
 
-## X-Plane integration
+## External telemetry
 
-- Compatible with X-Plane 11 and X-Plane 12.
+- Tested on iOS and iPadOS with X-Plane 11 and X-Plane 12, and on iOS with Condor 3. All simulators ran on macOS; Condor 3 ran through CrossOver.
 - Receives standard X-Plane DATA packets over UDP on local network port 49000.
 - Does not require an X-Plane plugin or additional desktop software.
-- Uses X-Plane data rows 3, 17, 20, and 108 for speed, attitude, altitude, and flight-director information.
+- Uses X-Plane data rows 3, 4, 17, 20, and 108 for speed, variometer, attitude, altitude, and flight-director information.
+
+### Condor 3 setup
+
+- Receives Condor 3 Generic UDP output on port 49000; NMEA is a separate feature.
+- Close Condor, edit Settings/UDP.ini, set Enabled=1, Host to the receiving device IP, and Port=49000.
+- Use SendIntervalMs=50, ExtendedData=0, ExtendedData1=0, and LogToFile=0. Save, restart Condor and start a flight.
+- Receives pitch, bank, compass heading, altitude, horizontal ground speed and variometer data.
+- Ground speed can differ from Condor's airspeed indicator. Pitch and bank are converted from radians; altitude arrives in meters.
+- Leave Director Mode off with Condor 3.
+
+### AirHorizon settings
+
+- Allow Local Network access; select external signals in Settings > External Source.
+- Enable Show Variometer and Use External for Variometer for external variometer readings.
+- EXT identifies channels with fresh data: S speed, A altitude, H heading, V variometer, P pitch, R roll. WAIT means all selected channels are waiting.
+- During delays, pitch, roll, heading, speed and altitude hold their last readings. Select the device source explicitly to return to device sensors.
+- Other sources may work only if their message format is supported; using UDP alone does not guarantee compatibility.
+- AirHorizon and its developer are not affiliated with the developers of X-Plane, Condor or CrossOver.
 
 ## Standalone operation and privacy
 

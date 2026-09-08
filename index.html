@@ -4,8 +4,8 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-<title>AirHorizon: Attitude Indicator &amp; HUD for iPhone | X-Plane 11 &amp; 12</title>
-<meta name="description" content="AirHorizon turns your iPhone or iPad into a real-time attitude indicator with pitch, roll, heading, speed and altitude HUD. Works standalone on device sensors or with live X-Plane 11 and 12 telemetry over UDP." />
+<title>AirHorizon: Attitude Indicator &amp; Variometer for iPhone &amp; iPad</title>
+<meta name="description" content="AirHorizon combines a real-time attitude indicator, flight HUD and variometer with optional climb and descent audio on iPhone and iPad. Works standalone on device sensors or with live X-Plane 11, X-Plane 12 and Condor 3 telemetry over your local network." />
 <link rel="canonical" href="https://airhorizon.app/" />
 <meta name="theme-color" content="#0a0e13" />
 
@@ -15,14 +15,14 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="AirHorizon" />
 <meta property="og:title" content="AirHorizon: Attitude Indicator &amp; HUD for iPhone and iPad" />
-<meta property="og:description" content="A real-time artificial horizon for iPhone and iPad. Pitch, roll, heading, speed and altitude — standalone, or driven by live X-Plane 11 &amp; 12 telemetry." />
+<meta property="og:description" content="A real-time artificial horizon for iPhone and iPad. Pitch, roll, heading, speed, altitude and a visual and audio variometer — standalone, or driven by live X-Plane 11, X-Plane 12 and Condor 3 telemetry." />
 <meta property="og:url" content="https://airhorizon.app/" />
 <meta property="og:image" content="https://airhorizon.app/assets/og.jpg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="AirHorizon: Attitude Indicator &amp; HUD for iPhone and iPad" />
-<meta name="twitter:description" content="A real-time artificial horizon for iPhone and iPad. Works with X-Plane 11 &amp; 12." />
+<meta name="twitter:description" content="An artificial horizon and visual and audio variometer for iPhone and iPad. Receives live telemetry from X-Plane 11, X-Plane 12 and Condor 3." />
 <meta name="twitter:image" content="https://airhorizon.app/assets/og.jpg" />
 
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
@@ -63,6 +63,7 @@ a:hover{text-decoration:underline}
 .wrap{max-width:var(--maxw);margin:0 auto;padding-inline:20px}
 section{padding:clamp(37px,3.9vw,56px) 0;border-top:1px solid rgba(34,48,61,.6)}
 section:first-of-type{border-top:none}
+[id]{scroll-margin-top:80px}
 h1,h2,h3{line-height:1.2;margin:0 0 16px}
 h1{font-size:clamp(2rem,5.2vw,3.3rem);letter-spacing:-.02em}
 h2{font-size:clamp(1.5rem,3.4vw,2.15rem);letter-spacing:-.01em}
@@ -116,11 +117,27 @@ header{
 .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 18px}
 .hero-meta{color:var(--muted);font-size:.9rem;margin:0}
 .phone-frame{
-  margin-inline:auto;max-width:290px;width:100%;
-  border:9px solid #1b242e;border-radius:38px;overflow:hidden;
-  box-shadow:0 30px 80px rgba(0,0,0,.55);background:#000
+  position:relative;margin-inline:auto;max-width:340px;width:100%;
+  aspect-ratio:800/1640;isolation:isolate;
+  filter:drop-shadow(0 22px 30px rgba(0,0,0,.45))
 }
-.phone-frame video{width:100%;height:auto}
+/* Screen coordinates match the transparent frame asset (800 × 1640). */
+.phone-frame video{
+  position:absolute;left:4.75%;top:2.012195%;width:90.5%;height:95.97561%;
+  border-radius:11.60221% / 5.336722%;object-fit:fill;background:#000
+}
+.phone-frame img{position:relative;z-index:1;width:100%;height:auto;pointer-events:none}
+.hero-demo{min-width:0;text-align:center}
+.demo-controls{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:16px}
+.demo-controls[hidden]{display:none}
+.demo-toggle{
+  margin:0;padding:9px 17px;min-height:44px;
+  color:var(--muted);background:transparent;border:1px solid var(--line);
+  border-radius:999px;font:inherit;font-size:.875rem;cursor:pointer
+}
+.demo-toggle:hover{color:var(--text);border-color:var(--accent-dim)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 /* ---------- feature grid ---------- */
 .grid{display:grid;gap:20px}
@@ -174,6 +191,17 @@ th,td{padding:12px 16px;text-align:left;border-bottom:1px solid var(--line)}
 th{background:var(--bg-soft);color:var(--text);font-weight:600;white-space:nowrap}
 td{color:var(--muted)}
 tr:last-child td{border-bottom:none}
+
+/* ---------- simulator guides ---------- */
+.setup-guide{margin-top:18px;padding:20px}
+.setup-guide summary{font-size:1.1rem}
+.setup-guide .lead{font-size:1rem;margin-top:16px}
+.setup-guide pre{
+  overflow-x:auto;padding:20px;margin:18px 0;background:var(--bg);
+  border:1px solid var(--line);border-radius:12px;line-height:1.6
+}
+.setup-guide pre code{padding:0;background:none;font-size:.875rem;color:var(--text)}
+.setup-note{color:var(--muted);font-size:.94rem;margin-top:18px}
 
 /* ---------- videos ---------- */
 .videos{display:grid;gap:22px;grid-template-columns:repeat(2,1fr)}
@@ -248,7 +276,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--muted);f
     <nav class="nav-links">
       <a href="#features">Features</a>
       <a href="#ipad">iPad</a>
-      <a href="#simulator">X-Plane setup</a>
+      <a href="#simulator">Telemetry setup</a>
       <a href="#videos">In action</a>
       <a href="#faq">FAQ</a>
     </nav>
@@ -267,19 +295,27 @@ footer{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--muted);f
     <p class="lead">
       AirHorizon turns your iPhone or iPad into a real-time artificial horizon: pitch, roll,
       heading tape, ground speed and altitude in one clear head-up display. Run it on the
-      device's own sensors, or feed it live telemetry from <strong>X-Plane 11 and 12</strong>
-      over your local network.
+      device's own sensors, or bring in live flight telemetry from <strong>X-Plane 11,
+      X-Plane 12 or Condor 3</strong> over your local network.
     </p>
+    <p class="lead">See and hear climb and descent with the <a href="#variometer">visual and audio variometer</a>, available with AirHorizon Pro.</p>
     <div class="hero-actions">
       <a class="btn" href="https://apps.apple.com/app/apple-store/id1532431166?pt=119355156&amp;mt=8&amp;ct=landing_hero">Download on the App Store</a>
-      <a class="btn ghost" href="#simulator">Connect to X-Plane</a>
+      <a class="btn ghost" href="#simulator">Connect flight telemetry</a>
     </div>
     <p class="hero-meta">Free to download · iOS 18.1 or later · No account required</p>
   </div>
-  <div class="phone-frame">
-    <video src="assets/hero.mp4" poster="assets/hero-poster.jpg"
-           autoplay muted loop playsinline preload="metadata"
-           aria-label="AirHorizon attitude indicator running on iPhone"></video>
+  <div class="hero-demo">
+    <div class="phone-frame">
+      <video id="hero-video" src="assets/hero.mp4" poster="assets/hero-poster.jpg"
+             width="724" height="1574" muted loop playsinline preload="metadata"
+             aria-label="AirHorizon demo showing live pitch, roll, heading, ground speed and altitude"></video>
+      <img src="assets/phone-frame.png" alt="" width="800" height="1640" aria-hidden="true" />
+    </div>
+    <div class="demo-controls" id="demo-controls" hidden>
+      <button class="demo-toggle" id="demo-toggle" type="button" aria-controls="hero-video">Play demo</button>
+      <button class="demo-toggle" id="demo-sound" type="button" aria-controls="hero-video">Turn sound on</button>
+    </div>
   </div>
 </section>
 
@@ -306,7 +342,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--muted);f
     <div class="card">
       <span class="ic" aria-hidden="true">✳️</span>
       <h3>Director mode</h3>
-      <p>Flight director guidance bars rendered from the simulator's own autopilot and flight-director data, so the cue you follow matches the aircraft.</p>
+      <p>Guidance bars driven by X-Plane's flight-director commands. Director Mode requires the matching X-Plane data output; it is not available from Condor 3.</p>
     </div>
     <div class="card">
       <span class="ic" aria-hidden="true">🌙</span>
@@ -315,8 +351,33 @@ footer{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--muted);f
     </div>
     <div class="card">
       <span class="ic" aria-hidden="true">📐</span>
-      <h3>Tunable pitch ladder</h3>
-      <p>Set the portrait pitch-ladder width to taste, keep the layout smooth with auto smoothing, and run the same display on iPhone or iPad.</p>
+      <h3>Visual &amp; audio variometer</h3>
+      <p>See vertical speed and hear optional climb and descent cues. Use device sensors or external readings from X-Plane or Condor 3. <a href="#variometer">Explore the variometer</a>.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VARIOMETER ============ -->
+<section class="wrap" id="variometer">
+  <span class="eyebrow">Variometer · AirHorizon Pro</span>
+  <h2>Climb and descent, seen and heard</h2>
+  <p class="lead">Follow vertical speed on the HUD, with optional audio cues for climb and descent.
+    Choose your source, units, sensitivity and response in Settings › Variometer.</p>
+  <div class="grid cols-3" style="margin-top:26px">
+    <div class="card">
+      <h3>Device sensors</h3>
+      <p>Combine device motion with barometric or GPS altitude. Auto uses the barometer when available
+      and falls back to GPS when pressure data is unavailable.</p>
+    </div>
+    <div class="card">
+      <h3>External flight data</h3>
+      <p>Receive variometer readings from X-Plane 11, X-Plane 12 or Condor 3 over your local network.
+      <a href="#simulator">See the connection guide</a>.</p>
+    </div>
+    <div class="card">
+      <h3>Optional sound</h3>
+      <p>Enable sound to hear climb and descent cues. With sound enabled, the variometer can continue
+      with the screen locked or while another app is open, subject to permissions and system limits.</p>
     </div>
   </div>
 </section>
@@ -374,59 +435,101 @@ footer{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--muted);f
   </div>
 
   <p style="margin-top:26px;color:var(--muted);font-size:.94rem">
-    Everything on this page works the same way on both devices, including the
-    <a href="#simulator">X-Plane connection</a> — the setup steps are identical, you just enter the iPad's
-    IP address instead.
+    X-Plane 11 and X-Plane 12 telemetry have been tested on both iPhone and iPad.
+    The <a href="#simulator">connection steps</a> are the same: use the IP address of the device receiving the data.
   </p>
 </section>
 
 <!-- ============ SIMULATOR SETUP ============ -->
 <section class="wrap" id="simulator">
-  <span class="eyebrow">Flight simulator</span>
-  <h2>Connect AirHorizon to X-Plane 11 &amp; 12</h2>
+  <span class="eyebrow">External flight telemetry</span>
+  <h2>Connect X-Plane or Condor 3</h2>
   <p class="lead">
-    No plugin, no extra software. X-Plane already knows how to broadcast its data over the network —
-    AirHorizon listens for those packets on UDP port <code>49000</code> and flies the display from them.
-    Tested with X-Plane 11 and X-Plane 12.
+    Bring live flight data to the same HUD. Choose which readings come from an external source,
+    including the variometer. Both simulator setups send data to AirHorizon over your local network
+    on UDP port <code>49000</code>.
   </p>
 
   <div class="steps" style="margin-top:26px">
     <div class="step">
-      <h3>Same network</h3>
-      <p>Put your iPhone or iPad and the simulator computer on the same Wi-Fi network. Find the device IP under
-      <strong>Settings › Wi-Fi › network info › IP Address</strong>.</p>
+      <h3>Join the same network</h3>
+      <p>Connect your iPhone or iPad and the simulator computer to the same local network. Find the device IP in
+      <strong>Settings › Wi-Fi › current network info › IP Address</strong>.</p>
     </div>
     <div class="step">
-      <h3>Data output in X-Plane</h3>
-      <p>Open the network / data output settings, enable <strong>UDP data output</strong>, enter the device IP address
-      and set the port to <code>49000</code>.</p>
+      <h3>Set up your simulator</h3>
+      <p>Follow the <a href="#xplane-setup">X-Plane</a> or <a href="#condor-setup">Condor 3</a> guide below.
+      Enter your device IP as the destination and use port <code>49000</code>. Start a flight to send live readings.</p>
     </div>
     <div class="step">
-      <h3>Pick your sources</h3>
-      <p>Allow <strong>Local Network</strong> access when iOS asks, then in <strong>Settings › External Source</strong>
-      choose which signals come from the simulator — or switch everything at once.</p>
+      <h3>Choose external readings</h3>
+      <p>Allow <strong>Local Network</strong> access. In AirHorizon <strong>Settings › External Source</strong>,
+      choose the signals to receive, or enable <strong>Use External for All</strong>.
+      For the variometer, also turn on <strong>Show Variometer</strong>.</p>
     </div>
   </div>
 
-  <h3 style="margin-top:36px">Data output rows to enable</h3>
-  <p class="lead">Tick network UDP output for these groups. AirHorizon reads standard X-Plane <code>DATA</code> units.</p>
-  <div class="table-scroll">
-    <table>
-      <thead>
-        <tr><th>Row</th><th>Group</th><th>What AirHorizon takes from it</th></tr>
-      </thead>
-      <tbody>
-        <tr><td><code>3</code></td><td>Speeds</td><td>Ground speed in knots</td></tr>
-        <tr><td><code>17</code></td><td>Pitch, roll, headings</td><td>Pitch, roll and heading in degrees</td></tr>
-        <tr><td><code>20</code></td><td>Latitude, longitude, altitude</td><td>Altitude MSL in feet</td></tr>
-        <tr><td><code>108</code></td><td>Autopilot, flight director, HUD</td><td>Flight director mode, pitch and roll — used by Director Mode</td></tr>
-      </tbody>
-    </table>
-  </div>
-  <p style="margin-top:18px;color:var(--muted);font-size:.94rem">
-    <strong>Nothing showing up?</strong> Re-check the IP address, confirm the port is <code>49000</code>, and make sure
-    <em>network via UDP</em> is ticked for every row. A VPN, a guest network, or router client isolation will block local
-    UDP traffic. Some simulator builds expose flight-director data under a neighbouring row number.
+  <details class="setup-guide" id="xplane-setup" open>
+    <summary>X-Plane 11 &amp; X-Plane 12</summary>
+    <p>No X-Plane plugin is needed. Open the network / data output settings, enable UDP output,
+    enter your device IP, and set the destination port to <code>49000</code>.</p>
+    <p>In <strong>Settings › Data Output</strong>, enable <strong>Network via UDP</strong> for the rows you need.
+    <em>Show in Cockpit</em> alone does not send data to AirHorizon.</p>
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th scope="col">Row</th><th scope="col">Group</th><th scope="col">Used for</th></tr></thead>
+        <tbody>
+          <tr><td><code>3</code></td><td>Speeds</td><td>Ground speed in knots</td></tr>
+          <tr><td><code>4</code></td><td>Mach, VVI, G-load</td><td>Vertical speed for the variometer</td></tr>
+          <tr><td><code>17</code></td><td>Pitch, roll, headings</td><td>Pitch, roll and heading in degrees</td></tr>
+          <tr><td><code>20</code></td><td>Latitude, longitude, altitude</td><td>Altitude MSL in feet</td></tr>
+          <tr><td><code>108</code></td><td>Autopilot, flight director, HUD</td><td>Flight-director mode, pitch and roll for Director Mode</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Row <code>4</code> is required for the variometer even when the other tapes already work.
+    Enable Director Mode only when flight-director data is being sent. Some X-Plane versions expose
+    similar flight-director data under a nearby row number.</p>
+  </details>
+
+  <details class="setup-guide" id="condor-setup" open>
+    <summary>Condor 3</summary>
+    <p>Close Condor 3, then open <code>Settings/UDP.ini</code> inside the Condor installation folder.
+    Use the settings below, replacing <code>&lt;device IP address&gt;</code> with your iPhone or iPad's IP:</p>
+    <pre><code>[General]
+Enabled=1
+
+[Connection]
+Host=&lt;device IP address&gt;
+Port=49000
+
+[Misc]
+SendIntervalMs=50
+ExtendedData=0
+ExtendedData1=0
+LogToFile=0</code></pre>
+    <p>Save the file, restart Condor 3, and start a flight. This uses <strong>Generic UDP output</strong>;
+    NMEA output is a separate feature. Keep <code>ExtendedData</code> and <code>ExtendedData1</code> set to <code>0</code>.</p>
+    <p>The HUD receives pitch, bank, compass heading, altitude, ground speed and variometer data.
+    The speed tape shows <strong>horizontal ground speed</strong>, which can differ from Condor's airspeed indicator.
+    AirHorizon converts Condor's pitch and bank from radians and altitude from meters.</p>
+    <p><strong>Leave Director Mode off:</strong> Condor does not supply X-Plane flight-director commands.</p>
+  </details>
+
+  <p class="setup-note">
+    <strong>Tested setup:</strong> X-Plane 11 and X-Plane 12 with AirHorizon on iOS and iPadOS;
+    Condor 3 with AirHorizon on iOS. All simulators ran on macOS; Condor 3 ran through CrossOver.
+  </p>
+  <p class="setup-note">
+    Other sources may work if they send a flight-data message format supported by AirHorizon.
+    Using UDP alone does not guarantee compatibility.
+  </p>
+  <p class="setup-note">
+    <strong>Connection status:</strong> <code>EXT</code> lists channels with fresh data:
+    S speed, A altitude, H heading, V variometer, P pitch, R roll.
+    Missing letters mean those channels are waiting; <code>WAIT</code> means all selected channels are waiting.
+    During delays, pitch, roll, heading, speed and altitude hold their last readings.
+    Select the device source explicitly to return to device sensors.
   </p>
 </section>
 
@@ -506,20 +609,32 @@ footer{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--muted);f
   <h2>Frequently asked questions</h2>
   <div style="margin-top:24px">
     <details>
-      <summary>Does AirHorizon work with X-Plane 12?</summary>
-      <p>Yes. It reads standard X-Plane <code>DATA</code> packets and has been tested with both X-Plane 11 and X-Plane 12.</p>
+      <summary>Which simulators have been tested?</summary>
+      <p>External telemetry was tested on iOS and iPadOS with X-Plane 11 and X-Plane 12, and on iOS with Condor 3. All simulators ran on macOS; Condor 3 ran through CrossOver.</p>
     </details>
     <details>
-      <summary>Do I need to install a plugin in the simulator?</summary>
-      <p>No. Everything is done with the data output settings already built into X-Plane — enable UDP output, point it at your device IP, and set the port to <code>49000</code>.</p>
+      <summary>Do I need to install a simulator plugin?</summary>
+      <p>No simulator plugin is required for these setups. Use the built-in UDP data output in X-Plane or the Generic UDP output configured in Condor 3’s Settings/UDP.ini.</p>
     </details>
     <details>
-      <summary>Which port and data rows does it use?</summary>
-      <p>UDP port <code>49000</code>. Enable rows <code>3</code> (speeds), <code>17</code> (pitch, roll, headings), <code>20</code> (latitude, longitude, altitude) and <code>108</code> (autopilot, flight director, HUD) for the full display including Director Mode.</p>
+      <summary>Which port and X-Plane data rows does it use?</summary>
+      <p>UDP port 49000 for both simulators. In X-Plane, enable Network via UDP for rows 3 (speeds), 4 (variometer), 17 (pitch, roll, headings), 20 (altitude) and 108 (Director Mode). Condor uses the UDP.ini settings above instead of data rows.</p>
+    </details>
+    <details>
+      <summary>Does Director Mode work with Condor 3?</summary>
+      <p>No. Director Mode uses X-Plane flight-director commands, which Condor 3 does not provide. Leave Director Mode off when using Condor.</p>
+    </details>
+    <details>
+      <summary>Why is the variometer not showing external data?</summary>
+      <p>Turn on Show Variometer and Use External for Variometer. In X-Plane, enable Network via UDP for row 4 (Mach, VVI, G-load). In Condor 3, make sure Generic UDP output is enabled and a flight is running without pause.</p>
+    </details>
+    <details>
+      <summary>Can I connect another external telemetry source?</summary>
+      <p>Other sources may work if they transmit flight data in a message format supported by AirHorizon. Sending UDP packets or matching the parameter names alone does not establish compatibility.</p>
     </details>
     <details>
       <summary>Can I use it without a flight simulator?</summary>
-      <p>Yes. Without an external source AirHorizon runs on the device's own motion, location and barometric sensors, and shows pitch, roll, heading, ground speed and altitude on its own.</p>
+      <p>Yes. Without an external source AirHorizon runs on the device&#x27;s own motion, location and barometric sensors, and shows pitch, roll, heading, ground speed and altitude on its own.</p>
     </details>
     <details>
       <summary>Can I use it in a real aircraft?</summary>
@@ -531,7 +646,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--muted);f
     </details>
     <details>
       <summary>Data does not appear after setup. What should I check?</summary>
-      <p>Confirm both devices are on the same network, re-check the IP address and port <code>49000</code>, and make sure network UDP output is ticked for each row. VPNs, guest Wi-Fi and router client isolation all block local UDP traffic.</p>
+      <p>Check the device IP, port 49000, Local Network permission and that both devices are on the same local network. In X-Plane, tick Network via UDP for each required row. In Condor, check Enabled=1 in UDP.ini and start a flight. VPNs, guest Wi-Fi and router client isolation can block local UDP traffic.</p>
     </details>
     <p style="color:var(--muted);margin-top:22px">
       Still stuck, or want to suggest a feature?
@@ -567,7 +682,8 @@ footer{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--muted);f
     </p>
     <p style="margin:0">
       © <span id="year">2026</span> Valerii Nikolaev. AirHorizon is an independent application.
-      X-Plane is a trademark of Laminar Research; AirHorizon is not affiliated with or endorsed by Laminar Research.
+      X-Plane is a trademark of Laminar Research. AirHorizon and its developer are not affiliated with
+      or endorsed by the developers of X-Plane, Condor or CrossOver.
       Apple, iPhone and iPad are trademarks of Apple Inc.
     </p>
   </div>
@@ -575,6 +691,52 @@ footer{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--muted);f
 
 <script>
   document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Keep the frame transparent; only the screen is video. Start motion only
+  // when permitted, and keep playback available if autoplay is blocked.
+  var demo = document.getElementById('hero-video');
+  var demoToggle = document.getElementById('demo-toggle');
+  var demoSound = document.getElementById('demo-sound');
+  demo.muted = true;
+  function updateDemoSound() {
+    demoSound.textContent = demo.muted || demo.volume === 0 ? 'Turn sound on' : 'Mute sound';
+  }
+  var reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  function updateDemoToggle() {
+    demoToggle.textContent = demo.paused ? 'Play demo' : 'Pause demo';
+  }
+  function playDemo() {
+    var playback = demo.play();
+    if (playback) playback.catch(updateDemoToggle);
+  }
+  document.getElementById('demo-controls').hidden = false;
+  demo.addEventListener('volumechange', updateDemoSound);
+  demoSound.addEventListener('click', function () {
+    if (demo.muted || demo.volume === 0) {
+      demo.muted = false;
+      demo.volume = 1;
+      if (demo.paused) playDemo();
+    } else {
+      demo.muted = true;
+    }
+    updateDemoSound();
+  });
+  demo.addEventListener('play', updateDemoToggle);
+  demo.addEventListener('pause', updateDemoToggle);
+  demoToggle.addEventListener('click', function () {
+    if (demo.paused) playDemo(); else demo.pause();
+  });
+  reducedMotion.addEventListener('change', function (event) {
+    if (event.matches) demo.pause();
+  });
+  if (!reducedMotion.matches) playDemo();
+
+  // Links to a setup guide must also reveal it if the visitor collapsed it.
+  document.querySelectorAll('a[href="#xplane-setup"], a[href="#condor-setup"]').forEach(function (link) {
+    link.addEventListener('click', function () {
+      document.querySelector(link.getAttribute('href')).open = true;
+    });
+  });
 
   // Click-to-load YouTube: keeps the page fast and sets no cookies until the user plays.
   document.querySelectorAll('.video-thumb').forEach(function (btn) {
@@ -611,17 +773,25 @@ footer{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--muted);f
         "https://airhorizon.app/assets/ipad-1.webp",
         "https://airhorizon.app/assets/ipad-2.webp"
       ],
-      "description": "AirHorizon is a real-time attitude indicator and flight HUD for iPhone and iPad. It shows pitch, roll, heading, ground speed and altitude from the device sensors, and can be driven by live X-Plane 11 and 12 telemetry over UDP.",
+      "description": "AirHorizon is an attitude indicator and flight HUD for iPhone and iPad, with a visual and audio variometer available through AirHorizon Pro. Use device motion with barometric or GPS altitude, or receive external flight telemetry from X-Plane 11, X-Plane 12 and Condor 3.",
       "featureList": [
         "Real-time pitch and roll artificial horizon",
         "Ground speed and altitude HUD tapes",
         "Heading tape with one-tap markers",
-        "Flight director guidance (Director Mode)",
+        "Flight director guidance from X-Plane (Director Mode)",
         "Night vision HUD palette",
-        "X-Plane 11 and 12 UDP telemetry input"
+        "X-Plane 11, X-Plane 12 and Condor 3 UDP telemetry input",
+        "Visual and audio variometer using device sensors or external telemetry (AirHorizon Pro)"
       ],
-      "author": { "@type": "Person", "name": "Valerii Nikolaev" },
-      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      "author": {
+        "@type": "Person",
+        "name": "Valerii Nikolaev"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
     },
     {
       "@type": "VideoObject",
@@ -664,33 +834,83 @@ footer{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--muted);f
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Does AirHorizon work with X-Plane 12?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Yes. It reads standard X-Plane DATA packets and has been tested with both X-Plane 11 and X-Plane 12." }
+          "name": "Which simulators have been tested?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "External telemetry was tested on iOS and iPadOS with X-Plane 11 and X-Plane 12, and on iOS with Condor 3. All simulators ran on macOS; Condor 3 ran through CrossOver."
+          }
         },
         {
           "@type": "Question",
-          "name": "Do I need to install a plugin in the simulator?",
-          "acceptedAnswer": { "@type": "Answer", "text": "No. Everything is done with the data output settings already built into X-Plane: enable UDP output, point it at your device IP address, and set the port to 49000." }
+          "name": "Do I need to install a simulator plugin?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No simulator plugin is required for these setups. Use the built-in UDP data output in X-Plane or the Generic UDP output configured in Condor 3’s Settings/UDP.ini."
+          }
         },
         {
           "@type": "Question",
-          "name": "Which port and data rows does AirHorizon use?",
-          "acceptedAnswer": { "@type": "Answer", "text": "UDP port 49000. Enable rows 3 (speeds), 17 (pitch, roll, headings), 20 (latitude, longitude, altitude) and 108 (autopilot, flight director, HUD) for the full display including Director Mode." }
+          "name": "Which port and X-Plane data rows does it use?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "UDP port 49000 for both simulators. In X-Plane, enable Network via UDP for rows 3 (speeds), 4 (variometer), 17 (pitch, roll, headings), 20 (altitude) and 108 (Director Mode). Condor uses the UDP.ini settings above instead of data rows."
+          }
         },
         {
           "@type": "Question",
-          "name": "Can I use AirHorizon without a flight simulator?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Without an external source AirHorizon runs on the device motion, location and barometric sensors, showing pitch, roll, heading, ground speed and altitude on its own." }
+          "name": "Does Director Mode work with Condor 3?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Director Mode uses X-Plane flight-director commands, which Condor 3 does not provide. Leave Director Mode off when using Condor."
+          }
         },
         {
           "@type": "Question",
-          "name": "Can I use AirHorizon in a real aircraft?",
-          "acceptedAnswer": { "@type": "Answer", "text": "AirHorizon is not a certified aviation instrument and is not approved for navigation or flight operations. It is a simulation and reference tool only." }
+          "name": "Why is the variometer not showing external data?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Turn on Show Variometer and Use External for Variometer. In X-Plane, enable Network via UDP for row 4 (Mach, VVI, G-load). In Condor 3, make sure Generic UDP output is enabled and a flight is running without pause."
+          }
         },
         {
           "@type": "Question",
-          "name": "How much does AirHorizon cost?",
-          "acceptedAnswer": { "@type": "Answer", "text": "The app is free to download from the App Store. Some display options are part of the optional Pro upgrade." }
+          "name": "Can I connect another external telemetry source?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Other sources may work if they transmit flight data in a message format supported by AirHorizon. Sending UDP packets or matching the parameter names alone does not establish compatibility."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use it without a flight simulator?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Without an external source AirHorizon runs on the device's own motion, location and barometric sensors, and shows pitch, roll, heading, ground speed and altitude on its own."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use it in a real aircraft?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "AirHorizon is not a certified aviation instrument and is not approved for navigation or flight operations. Treat it as a simulation and reference tool only, and fly by your certified instruments."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does it cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The app is free to download from the App Store. Some display options are part of the optional Pro upgrade."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Data does not appear after setup. What should I check?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Check the device IP, port 49000, Local Network permission and that both devices are on the same local network. In X-Plane, tick Network via UDP for each required row. In Condor, check Enabled=1 in UDP.ini and start a flight. VPNs, guest Wi-Fi and router client isolation can block local UDP traffic."
+          }
         }
       ]
     }
