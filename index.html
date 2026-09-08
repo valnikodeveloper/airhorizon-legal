@@ -308,7 +308,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--muted);f
   <div class="hero-demo">
     <div class="phone-frame">
       <video id="hero-video" src="assets/hero.mp4" poster="assets/hero-poster.jpg"
-             width="724" height="1574" muted loop playsinline preload="metadata"
+             width="724" height="1574" autoplay muted loop playsinline preload="metadata"
              aria-label="AirHorizon demo showing live pitch, roll, heading, ground speed and altitude"></video>
       <img src="assets/phone-frame.png" alt="" width="800" height="1640" aria-hidden="true" />
     </div>
@@ -692,8 +692,7 @@ LogToFile=0</code></pre>
 <script>
   document.getElementById('year').textContent = new Date().getFullYear();
 
-  // Keep the frame transparent; only the screen is video. Start motion only
-  // when permitted, and keep playback available if autoplay is blocked.
+  // Start the demo muted and keep manual controls available if autoplay is blocked.
   var demo = document.getElementById('hero-video');
   var demoToggle = document.getElementById('demo-toggle');
   var demoSound = document.getElementById('demo-sound');
@@ -701,7 +700,6 @@ LogToFile=0</code></pre>
   function updateDemoSound() {
     demoSound.textContent = demo.muted || demo.volume === 0 ? 'Turn sound on' : 'Mute sound';
   }
-  var reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   function updateDemoToggle() {
     demoToggle.textContent = demo.paused ? 'Play demo' : 'Pause demo';
   }
@@ -726,10 +724,8 @@ LogToFile=0</code></pre>
   demoToggle.addEventListener('click', function () {
     if (demo.paused) playDemo(); else demo.pause();
   });
-  reducedMotion.addEventListener('change', function (event) {
-    if (event.matches) demo.pause();
-  });
-  if (!reducedMotion.matches) playDemo();
+  updateDemoToggle();
+  playDemo();
 
   // Links to a setup guide must also reveal it if the visitor collapsed it.
   document.querySelectorAll('a[href="#xplane-setup"], a[href="#condor-setup"]').forEach(function (link) {
