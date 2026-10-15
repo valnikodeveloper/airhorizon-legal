@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Use an iPad as an X-Plane 12 Instrument Display | AirHorizon</title>
+  <meta name="description" content="Keep X-Plane 12 on your monitor and its flight readings on your iPad or iPhone. Watch the demo, set up AirHorizon, and troubleshoot missing telemetry." />
+  <link rel="canonical" href="https://airhorizon.app/guides/x-plane-12-ipad-instruments.html" />
+  <meta name="theme-color" content="#0a0e13" />
+  <meta name="apple-itunes-app" content="app-id=1532431166, affiliate-data=pt=119355156&amp;ct=guide_xplane12_banner&amp;mt=8" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="AirHorizon" />
+  <meta property="og:title" content="An iPad instrument display for X-Plane 12" />
+  <meta property="og:description" content="A practical AirHorizon setup guide, with video, the data rows you need, and checks for missing readings." />
+  <meta property="og:url" content="https://airhorizon.app/guides/x-plane-12-ipad-instruments.html" />
+  <meta property="og:image" content="https://airhorizon.app/assets/og.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/png" href="../assets/favicon-32.png" />
+  <link rel="apple-touch-icon" href="../assets/icon-180.png" />
+  <link rel="stylesheet" href="../assets/guides.css" />
+  <script src="../assets/guides.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#article">Skip to guide</a>
+<header class="site-header">
+  <nav class="wrap top-nav" aria-label="Main navigation">
+    <a class="brand" href="../index.html"><img src="../assets/icon-180.png" alt="" width="28" height="28" />AirHorizon</a>
+    <a class="back-link" href="../index.html#guides">All guides</a>
+    <a class="button small" href="https://apps.apple.com/app/apple-store/id1532431166?pt=119355156&amp;mt=8&amp;ct=guide_xplane12_header">View on App Store</a>
+  </nav>
+</header>
+<main id="article">
+  <article>
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">AirHorizon</a><span aria-hidden="true">/</span><a href="../index.html#guides">Guides</a><span aria-hidden="true">/</span><span>X-Plane 12</span></nav>
+      <div class="guide-hero">
+        <div>
+          <p class="eyebrow">Simulator setup · iPad &amp; iPhone</p>
+          <h1>Give your X-Plane 12 instruments their own screen.</h1>
+          <p class="intro">Look around the cockpit. Switch to an outside view. Keep pitch, roll, speed and altitude in sight on the iPad beside you.</p>
+          <p>AirHorizon receives flight data from X-Plane and draws it as a HUD on your iPad or iPhone. Here’s how to connect the two, and how to tell when the readings are coming through.</p>
+          <p class="byline">By Valerii Nikolaev, AirHorizon developer<br /><time datetime="2026-10-14">October 14, 2026</time></p>
+          <a class="text-link" href="#before-you-start">Let’s connect it <span aria-hidden="true">↓</span></a>
+        </div>
+        <figure class="demo">
+          <div class="video-shell" id="xplane-video">
+            <a class="video-launch" href="https://www.youtube.com/watch?v=Hcep4RRqKKI" aria-label="Watch AirHorizon with X-Plane 12 on YouTube">
+              <img src="https://i.ytimg.com/vi/Hcep4RRqKKI/hqdefault.jpg" alt="Preview of AirHorizon alongside X-Plane 12" width="480" height="360" />
+              <span class="play-mark" aria-hidden="true">▶</span>
+              <span class="play-label">Watch the demo</span>
+            </a>
+          </div>
+          <figcaption>AirHorizon with X-Plane 12: live readings and Director Mode. <a href="https://www.youtube.com/watch?v=Hcep4RRqKKI">Open on YouTube</a>.</figcaption>
+        </figure>
+      </div>
+      <div class="article-layout">
+        <aside class="contents">
+          <nav aria-label="On this page">
+            <p>In this guide</p>
+            <a href="#before-you-start">Before you start</a>
+            <a href="#network">1. Find your iPad</a>
+            <a href="#data-output">2. Send the readings</a>
+            <a href="#airhorizon">3. Choose the source</a>
+            <a href="#first-flight">4. Check it in flight</a>
+            <a href="#troubleshooting">If something is missing</a>
+          </nav>
+        </aside>
+        <div class="prose">
+          <section id="before-you-start">
+            <h2>A separate display for the flight you’re already flying</h2>
+            <p>Your computer still runs X-Plane. The iPad shows the readings sent by that simulator, so moving the tablet does not change pitch and roll when those channels use the external source.</p>
+            <p>This is AirHorizon’s own instrument layout. It does not mirror your aircraft’s G1000, reproduce every cockpit gauge, or control its switches.</p>
+            <div class="note">
+              <h3>Before you start</h3>
+              <ul>
+                <li>X-Plane 12 on your computer.</li>
+                <li>An iPad or iPhone with iPadOS / iOS 18.1 or later.</li>
+                <li><strong>AirHorizon Pro</strong> for external simulator telemetry. The app is free to download; this connection is a Pro feature.</li>
+                <li>Both devices connected to the same local network. The computer may use Ethernet while the iPad uses Wi-Fi.</li>
+              </ul>
+              <p>No X-Plane plugin is required. The setup described here has been tested with X-Plane 12 on macOS and AirHorizon on iPhone and iPad.</p>
+            </div>
+          </section>
+          <section id="network">
+            <p class="step-label">Step 01</p>
+            <h2>Tell X-Plane where your iPad is</h2>
+            <p>On the iPad, open <strong>Settings → Wi-Fi</strong>, tap the information button beside your connected network, and find <strong>IP Address</strong>. On iPhone, follow the same steps.</p>
+            <p>That is the destination for the readings. Use the tablet’s address, not the computer’s address or the router address.</p>
+            <div class="connection" aria-label="Connection: X-Plane sends readings over your local network to AirHorizon on port 49000">
+              <div><strong>X-Plane 12</strong><span>Your computer</span></div>
+              <span class="connection-arrow" aria-hidden="true">→</span>
+              <div><strong>AirHorizon</strong><span>Your iPad’s IP · port 49000</span></div>
+            </div>
+            <p>In X-Plane’s data output settings, enable network data output and enter that IP address as the destination. Set the destination UDP port to <strong>49000</strong>, which is the port AirHorizon listens on.</p>
+            <p class="small-note">The IP address can change when you reconnect to Wi-Fi. If a setup that worked yesterday stops connecting, check this first.</p>
+          </section>
+          <section id="data-output">
+            <p class="step-label">Step 02</p>
+            <h2>Choose the readings to send</h2>
+            <p>Open <strong>X-Plane Settings → Data Output → General Data Output</strong>. Enable <strong>Network via UDP</strong> for the rows below. The <em>Show in Cockpit</em> checkbox only displays values inside X-Plane; it does not send them to your tablet.</p>
+            <div class="table-scroll" role="region" aria-label="X-Plane data output rows" tabindex="0">
+              <table>
+                <caption>Start with rows 3, 17 and 20. Add 4 for the variometer and 108 for Director Mode.</caption>
+                <thead><tr><th scope="col">Row</th><th scope="col">X-Plane data</th><th scope="col">On AirHorizon</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">3</th><td>Speeds</td><td>Ground speed</td></tr>
+                  <tr><th scope="row">17</th><td>Pitch, roll, headings</td><td>Horizon and heading tape</td></tr>
+                  <tr><th scope="row">20</th><td>Latitude, longitude, altitude</td><td>Altitude above mean sea level</td></tr>
+                  <tr><th scope="row">4</th><td>Mach, VVI, G-load</td><td>Vertical speed / variometer</td></tr>
+                  <tr><th scope="row">108</th><td>Autopilot, flight director, HUD</td><td>Director Mode guidance</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>Leave Director Mode for later if you just want the basic instruments. Its row numbering can differ between X-Plane versions; the tested setup uses row 108.</p>
+          </section>
+          <section id="airhorizon">
+            <p class="step-label">Step 03</p>
+            <h2>Switch AirHorizon to the simulator</h2>
+            <p>Open AirHorizon and allow <strong>Local Network</strong> access when iOS asks. In the app, go to <strong>Settings → External Source</strong> and enable <strong>Use External for All</strong>, or select only the signals you want from X-Plane.</p>
+            <p>For vertical speed, also enable <strong>Show Variometer</strong> under <strong>Settings → Variometer</strong>. If you select sources individually, turn on <strong>Use External for Variometer</strong> as well.</p>
+            <p>Start or resume a flight in X-Plane, then return to AirHorizon’s instrument screen.</p>
+          </section>
+          <section id="first-flight">
+            <p class="step-label">Step 04</p>
+            <h2>Make one turn. Watch both screens.</h2>
+            <p>With the simulator flight running, make a gentle bank. AirHorizon’s horizon should follow the simulated aircraft while the tablet stays still. Then try a climb and watch the altitude and variometer respond.</p>
+            <p>The <strong>EXT</strong> status shows which selected channels have fresh data:</p>
+            <dl class="channels">
+              <div><dt>S</dt><dd>Speed</dd></div><div><dt>A</dt><dd>Altitude</dd></div>
+              <div><dt>H</dt><dd>Heading</dd></div><div><dt>V</dt><dd>Variometer</dd></div>
+              <div><dt>P</dt><dd>Pitch</dd></div><div><dt>R</dt><dd>Roll</dd></div>
+            </dl>
+            <p>A missing letter means that channel is waiting. <strong>WAIT</strong> means all selected channels are waiting. During a data interruption, pitch, roll, heading, speed and altitude hold their last readings; the app does not automatically switch those channels back to device sensors.</p>
+            <div class="note">
+              <h3>Why the speed can look different</h3>
+              <p>AirHorizon shows <strong>ground speed</strong>. Your aircraft’s airspeed indicator usually shows indicated airspeed. They measure different things, so matching numbers are not a connection test. The altitude input is altitude above mean sea level, not height above the ground.</p>
+            </div>
+            <p>Once the basic readings work, try <strong>Director Mode</strong> with the flight director active in X-Plane and its data row enabled. The guidance comes from the simulator; AirHorizon does not fly the aircraft.</p>
+          </section>
+          <section id="troubleshooting">
+            <h2>If something is missing</h2>
+            <details open>
+              <summary>Nothing arrives, or EXT says WAIT</summary>
+              <p>Check the iPad’s current IP address, destination port <strong>49000</strong>, and the <strong>Network via UDP</strong> checkboxes. Keep an X-Plane flight running. In iOS Settings, confirm that AirHorizon has Local Network permission.</p>
+              <p>Guest Wi-Fi, router client isolation and VPNs can prevent devices on the same network from communicating. Use a network that allows local device connections.</p>
+            </details>
+            <details>
+              <summary>The horizon moves when I tilt the iPad</summary>
+              <p>Check the pitch and roll source selections in AirHorizon. Set them to External, or enable Use External for All. Make sure X-Plane sends row <strong>17</strong>.</p>
+            </details>
+            <details>
+              <summary>The horizon works, but the variometer does not</summary>
+              <p>Enable row <strong>4</strong> in X-Plane, Show Variometer in AirHorizon, and Use External for Variometer. Keep the simulated flight running and try a climb or descent; level flight may correctly show zero.</p>
+            </details>
+            <details>
+              <summary>The readings update in steps</summary>
+              <p>Keep <strong>Auto Smooth</strong> enabled in AirHorizon’s External Source settings. If updates stop altogether, check EXT and the network connection before changing display settings.</p>
+            </details>
+            <p class="support">Still stuck? <a href="https://valnikodeveloper.github.io/support/?app=airhorizon">Send a message to the developer</a> with your X-Plane version, iPhone or iPad model, and which EXT letters appear.</p>
+          </section>
+          <section class="finish">
+            <p class="eyebrow">Ready for your next session</p>
+            <h2>A place for the view. A place for the instruments.</h2>
+            <p>Put the iPad where it is easy to glance at, choose a readable layout, and return to your flight.</p>
+            <a class="button" href="https://apps.apple.com/app/apple-store/id1532431166?pt=119355156&amp;mt=8&amp;ct=guide_xplane12_footer">Get AirHorizon on the App Store</a>
+            <p class="small-note">Free download · External telemetry requires Pro</p>
+          </section>
+          <div class="article-notes">
+            <p>For X-Plane’s own explanation of data output, see the <a href="https://www.x-plane.com/manuals/desktop/#datainputandoutputfromx-plane">X-Plane 12 Desktop Manual</a>. For a quick reference or a Condor setup, see our <a href="../index.html#simulator">telemetry connection notes</a>.</p>
+            <p>This guide is for flight simulation. AirHorizon is not a certified aviation instrument and must not be used as a primary or backup attitude reference in a real aircraft.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+</main>
+<footer>
+  <div class="wrap">
+    <nav class="footer-links" aria-label="Footer"><a href="../index.html">AirHorizon</a><a href="../index.html#guides">Guides</a><a href="https://valnikodeveloper.github.io/support/?app=airhorizon">Support</a><a href="../privacy.html">Privacy Policy</a><a href="../terms-of-service.html">Terms of Service</a></nav>
+    <p>© <span id="year">2026</span> Valerii Nikolaev. AirHorizon is an independent application. X-Plane is a trademark of Laminar Research. AirHorizon is not affiliated with or endorsed by Laminar Research. Apple, iPhone and iPad are trademarks of Apple Inc.</p>
+  </div>
+</footer>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Give your X-Plane 12 instruments their own screen.",
+      "description": "Set up an iPad or iPhone as an AirHorizon instrument display for X-Plane 12.",
+      "mainEntityOfPage": "https://airhorizon.app/guides/x-plane-12-ipad-instruments.html",
+      "datePublished": "2026-10-14",
+      "dateModified": "2026-10-14",
+      "inLanguage": "en",
+      "author": {
+        "@type": "Person",
+        "name": "Valerii Nikolaev",
+        "url": "https://airhorizon.app/"
+      },
+      "image": "https://airhorizon.app/assets/ipad-2.webp"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "AirHorizon",
+          "item": "https://airhorizon.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://airhorizon.app/#guides"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "X-Plane 12",
+          "item": "https://airhorizon.app/guides/x-plane-12-ipad-instruments.html"
+        }
+      ]
+    }
+  ]
+}</script>
+</body>
+</html>

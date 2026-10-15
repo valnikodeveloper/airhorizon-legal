@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>iPhone Attitude Indicator in Flight: Setup &amp; Limits | AirHorizon</title>
+  <meta name="description" content="Use AirHorizon as a supplementary flight reference. Understand your iPhone's pitch, roll, ground speed and altitude readings, setup, and sensor limitations." />
+  <link rel="canonical" href="https://airhorizon.app/guides/iphone-attitude-indicator-in-flight.html" />
+  <meta name="theme-color" content="#0a0e13" />
+  <meta name="apple-itunes-app" content="app-id=1532431166, affiliate-data=pt=119355156&amp;ct=guide_reference_banner&amp;mt=8" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="AirHorizon" />
+  <meta property="og:title" content="An iPhone attitude indicator in flight: know your readings" />
+  <meta property="og:description" content="A practical guide to AirHorizon's reference display, with flight footage, setup tips and the limits of phone sensors." />
+  <meta property="og:url" content="https://airhorizon.app/guides/iphone-attitude-indicator-in-flight.html" />
+  <meta property="og:image" content="https://airhorizon.app/assets/og.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/png" href="../assets/favicon-32.png" />
+  <link rel="apple-touch-icon" href="../assets/icon-180.png" />
+  <link rel="stylesheet" href="../assets/guides.css" />
+  <script src="../assets/guides.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#article">Skip to guide</a>
+<header class="site-header">
+  <nav class="wrap top-nav" aria-label="Main navigation">
+    <a class="brand" href="../index.html"><img src="../assets/icon-180.png" alt="" width="28" height="28" />AirHorizon</a>
+    <a class="back-link" href="../index.html#guides">All guides</a>
+    <a class="button small" href="https://apps.apple.com/app/apple-store/id1532431166?pt=119355156&amp;mt=8&amp;ct=guide_reference_header">View on App Store</a>
+  </nav>
+</header>
+<main id="article">
+  <article>
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">AirHorizon</a><span aria-hidden="true">/</span><a href="../index.html#guides">Guides</a><span aria-hidden="true">/</span><span>Flight reference</span></nav>
+      <div class="guide-hero">
+        <div>
+          <p class="eyebrow">Flight reference · iPhone &amp; iPad</p>
+          <h1>An iPhone attitude indicator in flight: know your readings.</h1>
+          <p class="intro">A horizon, a heading, a changing altitude. AirHorizon brings readings from your phone onto one screen, so you can observe them together.</p>
+          <p>Use it as a supplementary reference display. Here’s what each reading means, how to set up the phone, and why its numbers may differ from the aircraft’s instruments.</p>
+          <p class="small-note">For observation and reference only. Do not rely on the phone to fly or navigate, or as a backup if an aircraft instrument fails.</p>
+          <p class="byline">By Valerii Nikolaev, AirHorizon developer<br /><time datetime="2026-10-14">October 14, 2026</time></p>
+          <a class="text-link" href="#readings">Understand the display <span aria-hidden="true">↓</span></a>
+        </div>
+        <figure class="demo">
+          <div class="video-shell" id="flight-video">
+            <a class="video-launch" href="https://www.youtube.com/watch?v=qDjKDRh2k0E" data-video-id="qDjKDRh2k0E" data-video-title="AirHorizon during a helicopter flight over Rio de Janeiro" aria-label="Watch AirHorizon during a helicopter flight on YouTube">
+              <img src="https://i.ytimg.com/vi/qDjKDRh2k0E/hqdefault.jpg" alt="Preview of AirHorizon during a helicopter flight over Rio de Janeiro" width="480" height="360" />
+              <span class="play-mark" aria-hidden="true">▶</span>
+              <span class="play-label">Watch the flight clip</span>
+            </a>
+          </div>
+          <figcaption>AirHorizon during a helicopter flight over Rio de Janeiro. This clip illustrates the app in use; it is not an accuracy test. <a href="https://www.youtube.com/watch?v=qDjKDRh2k0E">Open on YouTube</a>.</figcaption>
+        </figure>
+      </div>
+      <div class="article-layout">
+        <aside class="contents">
+          <nav aria-label="On this page">
+            <p>In this guide</p>
+            <a href="#readings">What the readings mean</a>
+            <a href="#passenger-flight">From the passenger seat</a>
+            <a href="#setup">Set up on the ground</a>
+            <a href="#limits">When readings differ</a>
+            <a href="#questions">Common questions</a>
+            <a href="#try-it">Try the display</a>
+          </nav>
+        </aside>
+        <div class="prose">
+          <section id="readings">
+            <h2>One screen. Different sources.</h2>
+            <p>An attitude indicator is also called an artificial horizon. The horizon is the centre of AirHorizon’s display, but the surrounding numbers do not all come from the same sensor. Knowing the source makes the screen easier to interpret.</p>
+            <h3>Pitch and roll: the phone’s orientation</h3>
+            <p>The horizon uses the device’s motion sensors. Pitch shows an up-or-down angle; roll shows tilt to either side. Move the phone in your hand and you change its reference. A fixed mounting position and calibration matter.</p>
+            <h3>Ground speed: movement over the ground</h3>
+            <p>In standalone mode, speed comes from the device’s location data. It is ground speed, not indicated airspeed. Do not expect it to match the aircraft’s airspeed indicator or use it to judge a stall margin.</p>
+            <h3>Altitude: check the selected source</h3>
+            <p>AirHorizon offers GPS and barometric altitude where supported. The barometric option can fall back to GPS. <strong>Relative Altitude</strong> makes a chosen reading the local zero; it does not measure clearance above the terrain.</p>
+            <h3>Heading: check the reference</h3>
+            <p><strong>True (Auto)</strong> uses true north when available and falls back to magnetic. <strong>MAG</strong> identifies that fallback; <strong>Magnetic Only</strong> uses the magnetic reference. Nearby magnets and metal can affect compass readings.</p>
+            <h3>Variometer: a climb or descent trend</h3>
+            <p>The variometer combines device motion with the selected altitude source. Smoothing reduces noise but introduces a response delay. Optional sound makes the trend audible. Its response and sensitivity settings change how that trend is presented.</p>
+            <p class="small-note">The app is free to download. Heading, speed and altitude displays, the visual and audio variometer, and external simulator telemetry require AirHorizon Pro. Available readings also depend on your device’s sensors and permissions.</p>
+          </section>
+          <section id="passenger-flight" class="flight-example">
+            <div>
+              <p class="step-label">Another view from a flight</p>
+              <h2>From the passenger seat</h2>
+              <p>Watch AirHorizon beside an airliner window as altitude and ground speed build during the climb. The outside view gives context to the changing numbers on the screen.</p>
+              <p>Keep the selected altitude source in mind when interpreting a reading; the <a href="#limits">notes on sources and limitations</a> explain why it may differ from an aircraft instrument.</p>
+            </div>
+            <figure class="demo">
+              <div class="video-shell" id="passenger-video">
+                <a class="video-launch" href="https://www.youtube.com/watch?v=WyRGYLwj9Mk" data-video-id="WyRGYLwj9Mk" data-video-title="Airliner passenger seat — watching altitude and speed build" aria-label="Watch AirHorizon from an airliner passenger seat on YouTube">
+                  <img src="https://i.ytimg.com/vi/WyRGYLwj9Mk/hqdefault.jpg" alt="AirHorizon beside an airliner window during climb" width="480" height="360" loading="lazy" />
+                  <span class="play-mark" aria-hidden="true">▶</span>
+                  <span class="play-label">Watch the passenger-seat clip</span>
+                </a>
+              </div>
+              <figcaption>Airliner passenger seat — watching altitude and speed build. <a href="https://www.youtube.com/watch?v=WyRGYLwj9Mk">Open on YouTube</a>.</figcaption>
+            </figure>
+          </section>
+          <section id="setup">
+            <p class="step-label">Before you use it</p>
+            <h2>Set up while you’re on the ground</h2>
+            <p>Get familiar with the screen before a flight. Put the phone in its intended orientation, open the app, and watch what changes as you gently tilt it.</p>
+            <ol>
+              <li><strong>Choose a stable position.</strong> Keep the device secure, clear of controls and your view. Select portrait or landscape before calibration.</li>
+              <li><strong>Check permissions and sources.</strong> Allow the motion and location access needed for the readings you want. If you previously used a simulator, check <strong>Settings → External Source</strong> and return the selected channels to the device.</li>
+              <li><strong>Align near level.</strong> Use <strong>ALN</strong> to set the horizon reference for the mounting position. Large calibration angles can reduce accuracy. Calibration changes the reference; it does not verify flight accuracy.</li>
+              <li><strong>Check units and altitude mode.</strong> Choose the speed and altitude units you expect. Check <strong>Altitude Source</strong> and whether <strong>Relative Altitude</strong> is enabled before interpreting a number.</li>
+              <li><strong>Make the screen readable.</strong> Adjust the layout, brightness and contrast. Try variometer audio on the ground if you plan to use it, and keep it from distracting you or masking communications.</li>
+            </ol>
+            <p>Finish adjustments before departure. Keep aircraft operation and the outside view ahead of interacting with the phone.</p>
+          </section>
+          <section id="limits">
+            <h2>When two displays disagree</h2>
+            <p>Start by asking whether they show the same quantity. Ground speed and airspeed differ. Relative altitude and an aircraft altimeter use different references. True and magnetic heading can differ too.</p>
+            <p>Even matching labels do not establish matching accuracy. Acceleration, vibration, magnetic interference, signal loss and device movement can affect phone readings. Pressure readings reflect the pressure around the device; cabin pressure changes can affect a barometric display.</p>
+            <div class="note">
+              <h3>A reference display has a defined role</h3>
+              <p>Observe the readings and learn what they represent. Use the aircraft’s instruments and established procedures for flight decisions. AirHorizon is not a certified aviation instrument and must not serve as a primary or backup attitude reference.</p>
+            </div>
+            <p>Agreement during one part of a flight does not validate the phone for every manoeuvre or condition. A smooth animation, calibration, or a flight video is not evidence of dependable backup performance.</p>
+          </section>
+          <section id="questions">
+            <h2>A few practical questions</h2>
+            <details>
+              <summary>Do I need a separate receiver?</summary>
+              <p>No separate receiver is needed for AirHorizon’s standalone mode. It uses the sensors and location data available on the iPhone or iPad. Device capabilities vary; some iPad models have no built-in GPS, and barometer availability also varies.</p>
+            </details>
+            <details>
+              <summary>Can I use the phone if the aircraft’s attitude indicator fails?</summary>
+              <p>Do not rely on AirHorizon for that role. Its supplementary reference display is for observation, not an emergency substitute. Follow the aircraft’s procedures and use the equipment intended for that purpose.</p>
+            </details>
+            <details>
+              <summary>Why does the horizon change when I move the phone?</summary>
+              <p>Standalone attitude comes from the phone’s motion sensors. Moving the phone changes what they measure, even if the aircraft has not changed attitude. Check the mounting position and set the reference on the ground.</p>
+            </details>
+            <p class="support">Questions about a reading or setting? <a href="https://valnikodeveloper.github.io/support/?app=airhorizon">Ask the developer</a>. Include your device model, app version and selected data source.</p>
+          </section>
+          <section class="finish" id="try-it">
+            <p class="eyebrow">Start with the display</p>
+            <h2>Get to know your pocket reference.</h2>
+            <p>Try AirHorizon on the ground, explore the layout, and learn which readings your device can provide.</p>
+            <a class="button" href="https://apps.apple.com/app/apple-store/id1532431166?pt=119355156&amp;mt=8&amp;ct=guide_reference_footer">Get AirHorizon on the App Store</a>
+            <p class="small-note">Free download · Additional displays require Pro · For reference only</p>
+          </section>
+          <div class="article-notes">
+            <p>Also fly at a desk? As an additional feature, AirHorizon Pro can receive simulator telemetry. Our <a href="x-plane-12-ipad-instruments.html">X-Plane 12 connection guide</a> covers that separate setup.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+</main>
+<footer>
+  <div class="wrap">
+    <nav class="footer-links" aria-label="Footer"><a href="../index.html">AirHorizon</a><a href="../index.html#guides">Guides</a><a href="https://valnikodeveloper.github.io/support/?app=airhorizon">Support</a><a href="../privacy.html">Privacy Policy</a><a href="../terms-of-service.html">Terms of Service</a></nav>
+    <p>© <span id="year">2026</span> Valerii Nikolaev. Apple, iPhone and iPad are trademarks of Apple Inc.</p>
+  </div>
+</footer>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "An iPhone attitude indicator in flight: know your readings.",
+      "description": "AirHorizon as a supplementary flight reference: readings, setup and phone sensor limitations.",
+      "mainEntityOfPage": "https://airhorizon.app/guides/iphone-attitude-indicator-in-flight.html",
+      "datePublished": "2026-10-14",
+      "dateModified": "2026-10-14",
+      "inLanguage": "en",
+      "author": {"@type": "Person", "name": "Valerii Nikolaev", "url": "https://airhorizon.app/"},
+      "image": "https://airhorizon.app/assets/og.jpg"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "AirHorizon", "item": "https://airhorizon.app/"},
+        {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://airhorizon.app/#guides"},
+        {"@type": "ListItem", "position": 3, "name": "Flight reference", "item": "https://airhorizon.app/guides/iphone-attitude-indicator-in-flight.html"}
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>

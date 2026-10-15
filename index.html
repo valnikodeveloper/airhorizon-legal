@@ -4,8 +4,8 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-<title>AirHorizon: Attitude Indicator &amp; Variometer for iPhone &amp; iPad</title>
-<meta name="description" content="AirHorizon combines a real-time attitude indicator, flight HUD and variometer with optional climb and descent audio on iPhone and iPad. Works standalone on device sensors or with live X-Plane 11, X-Plane 12 and Condor 3 telemetry over your local network." />
+<title>Attitude Indicator App for iPhone &amp; iPad | AirHorizon</title>
+<meta name="description" content="An attitude indicator app for iPhone and iPad. Explore pitch, roll and flight readings as a supplementary reference, with setup tips and clear sensor limitations." />
 <link rel="canonical" href="https://airhorizon.app/" />
 <meta name="theme-color" content="#0a0e13" />
 
@@ -14,15 +14,15 @@
 
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="AirHorizon" />
-<meta property="og:title" content="AirHorizon: Attitude Indicator &amp; HUD for iPhone and iPad" />
-<meta property="og:description" content="A real-time artificial horizon for iPhone and iPad. Pitch, roll, heading, speed, altitude and a visual and audio variometer — standalone, or driven by live X-Plane 11, X-Plane 12 and Condor 3 telemetry." />
+<meta property="og:title" content="Attitude Indicator App for iPhone &amp; iPad | AirHorizon" />
+<meta property="og:description" content="An attitude indicator app for iPhone and iPad. Explore pitch, roll and flight readings as a supplementary reference, with setup tips and clear sensor limitations." />
 <meta property="og:url" content="https://airhorizon.app/" />
 <meta property="og:image" content="https://airhorizon.app/assets/og.jpg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="AirHorizon: Attitude Indicator &amp; HUD for iPhone and iPad" />
-<meta name="twitter:description" content="An artificial horizon and visual and audio variometer for iPhone and iPad. Receives live telemetry from X-Plane 11, X-Plane 12 and Condor 3." />
+<meta name="twitter:title" content="Attitude Indicator App for iPhone &amp; iPad | AirHorizon" />
+<meta name="twitter:description" content="An attitude indicator app for iPhone and iPad. Explore pitch, roll and flight readings as a supplementary reference, with setup tips and clear sensor limitations." />
 <meta name="twitter:image" content="https://airhorizon.app/assets/og.jpg" />
 
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
@@ -263,6 +263,18 @@ details p{color:var(--muted);margin:12px 0 0;font-size:.96rem}
 footer{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--muted);font-size:.9rem}
 .foot-links{display:flex;flex-wrap:wrap;gap:18px;margin-bottom:14px}
 .center{text-align:center}
+
+@media(min-width:860px) and (max-width:1099px){.nav-links{gap:12px}.nav-links a{font-size:.85rem}.nav{gap:12px}}
+/* ---------- guides ---------- */
+.guide-feature{display:grid;grid-template-columns:1fr;gap:26px;align-items:center;
+  margin-top:26px;padding:clamp(22px,3vw,36px);border:1px solid var(--line);
+  border-radius:var(--radius);background:linear-gradient(130deg,#14271f,#111922 65%)}
+.guide-feature h3{font-size:clamp(1.4rem,3vw,1.9rem);max-width:27ch}
+.guide-feature p{color:var(--muted);max-width:60ch}
+.guide-feature .guide-label{font-size:.8rem;letter-spacing:.09em;text-transform:uppercase;color:var(--accent)}
+.guide-feature .guide-visual{margin:0;width:100%;max-width:230px;justify-self:center}
+.guide-feature .guide-visual img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
+@media(min-width:700px){.guide-feature{grid-template-columns:1fr 230px}}
 </style>
 </head>
 <body>
@@ -276,8 +288,9 @@ footer{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--muted);f
     <nav class="nav-links">
       <a href="#features">Features</a>
       <a href="#ipad">iPad</a>
-      <a href="#simulator">Telemetry setup</a>
       <a href="#videos">In action</a>
+      <a href="#guides">Guides</a>
+      <a href="#simulator">Simulators</a>
       <a href="#faq">FAQ</a>
     </nav>
     <a class="btn small cta" href="https://apps.apple.com/app/apple-store/id1532431166?pt=119355156&amp;mt=8&amp;ct=landing_header">Get on App Store</a>
@@ -290,18 +303,18 @@ footer{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--muted);f
 <section class="wrap hero">
   <div>
     <span class="eyebrow">Free on the App Store</span>
-    <h1>AirHorizon: Attitude Indicator</h1>
-    <p class="hero-sub">Flight HUD for iPhone &amp; iPad</p>
+    <h1>AirHorizon: Attitude Indicator App</h1>
+    <p class="hero-sub">Your pocket flight reference</p>
     <p class="lead">
-      AirHorizon turns your iPhone or iPad into a real-time artificial horizon: pitch, roll,
-      heading tape, ground speed and altitude in one clear head-up display. Run it on the
-      device's own sensors, or bring in live flight telemetry from <strong>X-Plane 11,
-      X-Plane 12 or Condor 3</strong> over your local network.
+      Explore pitch and roll on an artificial horizon powered by your iPhone or iPad's sensors.
+      AirHorizon brings flight readings together in a clear head-up display for supplementary
+      observation and reference, in portrait or landscape.
     </p>
-    <p class="lead">See and hear climb and descent with the <a href="#variometer">visual and audio variometer</a>, available with AirHorizon Pro.</p>
+    <p class="lead">Add heading, ground speed, altitude and the <a href="#variometer">visual and audio variometer</a> with AirHorizon Pro.</p>
+    <p class="hero-meta">For reference only. Use aircraft instruments for flight decisions; do not rely on the phone as a backup.</p>
     <div class="hero-actions">
       <a class="btn" href="https://apps.apple.com/app/apple-store/id1532431166?pt=119355156&amp;mt=8&amp;ct=landing_hero">Download on the App Store</a>
-      <a class="btn ghost" href="#simulator">Connect flight telemetry</a>
+      <a class="btn ghost" href="#features">Explore the features</a>
     </div>
     <p class="hero-meta">Free to download · iOS 18.1 or later · No account required</p>
   </div>
@@ -327,22 +340,17 @@ footer{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--muted);f
     <div class="card">
       <span class="ic" aria-hidden="true">🛩️</span>
       <h3>Real-time pitch &amp; roll</h3>
-      <p>A live artificial horizon driven by the device motion sensors, with one-tap pitch and roll calibration for however your device is mounted.</p>
+      <p>A live artificial horizon driven by device motion sensors. Align near level to set a reference for the mounting position.</p>
     </div>
     <div class="card">
       <span class="ic" aria-hidden="true">📈</span>
       <h3>Speed &amp; altitude tapes</h3>
-      <p>Ground speed in knots and altitude in feet on classic vertical tapes, from the device's location and barometric sensors, or from your simulator.</p>
+      <p>Ground speed and altitude on vertical tapes, with selectable units and GPS or barometric altitude where supported. Available with Pro.</p>
     </div>
     <div class="card">
       <span class="ic" aria-hidden="true">🧭</span>
       <h3>Heading tape with markers</h3>
       <p>Mark any heading with a single tap and hold your reference. Off-screen cue arrows point back to a marker that has drifted out of view.</p>
-    </div>
-    <div class="card">
-      <span class="ic" aria-hidden="true">✳️</span>
-      <h3>Director mode</h3>
-      <p>Guidance bars driven by X-Plane's flight-director commands. Director Mode requires the matching X-Plane data output; it is not available from Condor 3.</p>
     </div>
     <div class="card">
       <span class="ic" aria-hidden="true">🌙</span>
@@ -354,6 +362,32 @@ footer{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--muted);f
       <h3>Visual &amp; audio variometer</h3>
       <p>See vertical speed and hear optional climb and descent cues. Use device sensors or external readings from X-Plane or Condor 3. <a href="#variometer">Explore the variometer</a>.</p>
     </div>
+    <div class="card">
+      <span class="ic" aria-hidden="true">✳️</span>
+      <h3>Bonus: X-Plane Director Mode</h3>
+      <p>Guidance bars driven by X-Plane's flight-director commands. Director Mode requires the matching X-Plane data output; it is not available from Condor 3.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STANDALONE ============ -->
+<section class="wrap">
+  <h2>An artificial horizon on your iPhone or iPad</h2>
+  <p class="lead">
+    An attitude indicator is also called an artificial horizon. It shows pitch — how far the nose
+    points up or down — and roll, the bank angle to either side. AirHorizon puts that display
+    on your phone or tablet, with a heading tape, ground speed and altitude alongside it.
+  </p>
+  <p class="lead">
+    <strong>On its own, the app follows your device.</strong> Tilt your phone and the horizon responds
+    to its motion sensors. Speed and altitude depend on the location data and sensors available
+    on your device. You do not need a simulator or a separate receiver to try this mode.
+  </p>
+  <p class="lead"><a href="guides/iphone-attitude-indicator-in-flight.html">Read the flight reference guide</a> for setup, the meaning of each reading, and the limits of phone sensors.</p>
+  <div class="grid cols-3" style="margin-top:26px">
+    <div class="card"><h3>On-device processing</h3><p>Sensor data is processed on your device. There is no account to create and no telemetry to sign up for.</p></div>
+    <div class="card"><h3>Portrait or landscape</h3><p>Designed for the way people actually mount a phone — with calibration to zero out the mounting angle.</p></div>
+    <div class="card"><h3>iPhone and iPad</h3><p>One universal app, one free download, laid out natively for both screens — <a href="#ipad">see it on iPad</a>.</p></div>
   </div>
 </section>
 
@@ -440,9 +474,81 @@ footer{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--muted);f
   </p>
 </section>
 
+<!-- ============ GUIDES ============ -->
+<section class="wrap" id="guides" aria-labelledby="guides-heading">
+  <h2 id="guides-heading">Get to know your flight reference</h2>
+  <p class="lead">Understand the readings, set up your device, and explore what else AirHorizon can do.</p>
+  <article class="guide-feature">
+    <div>
+      <p class="guide-label">Start here · Flight reference</p>
+      <h3>An iPhone attitude indicator in flight: know your readings.</h3>
+      <p>Watch AirHorizon during a helicopter flight, then explore the sources behind pitch, roll, speed and altitude. A practical guide to setup and the limits of phone sensors.</p>
+      <a class="btn" href="guides/iphone-attitude-indicator-in-flight.html">Read the guide <span aria-hidden="true">→</span></a>
+    </div>
+    <figure class="guide-visual">
+      <a href="guides/iphone-attitude-indicator-in-flight.html" tabindex="-1" aria-hidden="true">
+        <img src="assets/shot-1.webp?v=62ec09afa7" alt="" width="620" height="1344" loading="lazy" />
+      </a>
+    </figure>
+  </article>
+  <article class="guide-feature">
+    <div>
+      <p class="guide-label">Bonus · X-Plane 12 setup</p>
+      <h3>Keep the scenery on your monitor. Put the instruments on your iPad.</h3>
+      <p>Watch AirHorizon with X-Plane, then connect your own display. A walkthrough of the network settings, the data to send, and what to check if a reading is missing.</p>
+      <p>Simulator telemetry requires AirHorizon Pro.</p>
+      <a class="btn" href="guides/x-plane-12-ipad-instruments.html">Read the setup guide <span aria-hidden="true">→</span></a>
+    </div>
+    <figure class="guide-visual">
+      <a href="guides/x-plane-12-ipad-instruments.html" tabindex="-1" aria-hidden="true">
+        <img src="assets/ipad-2.webp?v=0385fe4828" alt="" width="900" height="1201" loading="lazy" />
+      </a>
+    </figure>
+  </article>
+</section>
+
+<!-- ============ VIDEOS ============ -->
+<section class="wrap" id="videos">
+  <h2>AirHorizon in action</h2>
+  <p class="lead">Short clips from the simulator and from the real world.</p>
+  <div class="videos" style="margin-top:26px">
+
+
+
+    <div class="video-card">
+      <button class="video-thumb" data-yt="qDjKDRh2k0E" aria-label="Play: helicopter flight over Rio de Janeiro">
+        <img src="https://i.ytimg.com/vi/qDjKDRh2k0E/hqdefault.jpg" alt="AirHorizon running during a helicopter flight over Rio de Janeiro" loading="lazy" />
+      </button>
+      <p>Helicopter over Rio de Janeiro, past Christ the Redeemer</p>
+    </div>
+
+    <div class="video-card">
+      <button class="video-thumb" data-yt="WyRGYLwj9Mk" aria-label="Play: climb out from an airliner passenger seat">
+        <img src="https://i.ytimg.com/vi/WyRGYLwj9Mk/hqdefault.jpg" alt="AirHorizon tracking altitude and speed from an airliner passenger seat" loading="lazy" />
+      </button>
+      <p>Airliner passenger seat — watching altitude and speed build</p>
+    </div>
+
+    <div class="video-card">
+      <button class="video-thumb" data-yt="aWxjg-deUHE" aria-label="Play: sensor behaviour in a moving car">
+        <img src="https://i.ytimg.com/vi/aWxjg-deUHE/hqdefault.jpg" alt="AirHorizon sensor behaviour tested from the back seat of a car" loading="lazy" />
+      </button>
+      <p>Back seat of a car — how the sensors behave on the move</p>
+    </div>
+
+    <div class="video-card">
+      <button class="video-thumb" data-yt="Hcep4RRqKKI" aria-label="Play: AirHorizon with X-Plane 12">
+        <img src="https://i.ytimg.com/vi/Hcep4RRqKKI/hqdefault.jpg" alt="AirHorizon showing altitude, speed and Director Mode alongside X-Plane 12" loading="lazy" />
+      </button>
+      <p>X-Plane 12 — altitude, speed and Director Mode live</p>
+    </div>
+
+  </div>
+</section>
+
 <!-- ============ SIMULATOR SETUP ============ -->
 <section class="wrap" id="simulator">
-  <span class="eyebrow">External flight telemetry</span>
+  <span class="eyebrow">Bonus · Simulator connection</span>
   <h2>Connect X-Plane or Condor 3</h2>
   <p class="lead">
     Bring live flight data to the same HUD. Choose which readings come from an external source,
@@ -471,6 +577,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--muted);f
 
   <details class="setup-guide" id="xplane-setup" open>
     <summary>X-Plane 11 &amp; X-Plane 12</summary>
+    <p>Setting this up for the first time? <a href="guides/x-plane-12-ipad-instruments.html">Read the X-Plane 12 walkthrough with video</a>.</p>
     <p>No X-Plane plugin is needed. Open the network / data output settings, enable UDP output,
     enter your device IP, and set the destination port to <code>49000</code>.</p>
     <p>In <strong>Settings › Data Output</strong>, enable <strong>Network via UDP</strong> for the rows you need.
@@ -533,65 +640,12 @@ LogToFile=0</code></pre>
   </p>
 </section>
 
-<!-- ============ VIDEOS ============ -->
-<section class="wrap" id="videos">
-  <h2>AirHorizon in action</h2>
-  <p class="lead">Short clips from the simulator and from the real world.</p>
-  <div class="videos" style="margin-top:26px">
-
-    <div class="video-card">
-      <button class="video-thumb" data-yt="Hcep4RRqKKI" aria-label="Play: AirHorizon with X-Plane 12">
-        <img src="https://i.ytimg.com/vi/Hcep4RRqKKI/hqdefault.jpg" alt="AirHorizon showing altitude, speed and Director Mode alongside X-Plane 12" loading="lazy" />
-      </button>
-      <p>X-Plane 12 — altitude, speed and Director Mode live</p>
-    </div>
-
-    <div class="video-card">
-      <button class="video-thumb" data-yt="qDjKDRh2k0E" aria-label="Play: helicopter flight over Rio de Janeiro">
-        <img src="https://i.ytimg.com/vi/qDjKDRh2k0E/hqdefault.jpg" alt="AirHorizon running during a helicopter flight over Rio de Janeiro" loading="lazy" />
-      </button>
-      <p>Helicopter over Rio de Janeiro, past Christ the Redeemer</p>
-    </div>
-
-    <div class="video-card">
-      <button class="video-thumb" data-yt="WyRGYLwj9Mk" aria-label="Play: climb out from an airliner passenger seat">
-        <img src="https://i.ytimg.com/vi/WyRGYLwj9Mk/hqdefault.jpg" alt="AirHorizon tracking altitude and speed from an airliner passenger seat" loading="lazy" />
-      </button>
-      <p>Airliner passenger seat — watching altitude and speed build</p>
-    </div>
-
-    <div class="video-card">
-      <button class="video-thumb" data-yt="aWxjg-deUHE" aria-label="Play: sensor behaviour in a moving car">
-        <img src="https://i.ytimg.com/vi/aWxjg-deUHE/hqdefault.jpg" alt="AirHorizon sensor behaviour tested from the back seat of a car" loading="lazy" />
-      </button>
-      <p>Back seat of a car — how the sensors behave on the move</p>
-    </div>
-
-  </div>
-</section>
-
-<!-- ============ STANDALONE ============ -->
-<section class="wrap">
-  <h2>No simulator? It still works</h2>
-  <p class="lead">
-    With no external source connected, AirHorizon runs entirely on your device: the motion sensors drive
-    pitch and roll, location services provide ground speed and a true-north heading reference, and the barometric
-    sensor handles altitude. That is the same display, whether you are at a desk, in a car, or in a
-    passenger seat at 30,000 feet.
-  </p>
-  <div class="grid cols-3" style="margin-top:26px">
-    <div class="card"><h3>On-device processing</h3><p>Sensor data is processed on your device. There is no account to create and no telemetry to sign up for.</p></div>
-    <div class="card"><h3>Portrait or landscape</h3><p>Designed for the way people actually mount a phone — with calibration to zero out the mounting angle.</p></div>
-    <div class="card"><h3>iPhone and iPad</h3><p>One universal app, one free download, laid out natively for both screens — <a href="#ipad">see it on iPad</a>.</p></div>
-  </div>
-</section>
-
 <!-- ============ DISCLAIMER ============ -->
 <section class="wrap">
   <div class="notice">
     <h2>Important: not a certified instrument</h2>
     <p>
-      AirHorizon is a consumer application for flight simulation, training reference, and general interest.
+      AirHorizon is a consumer application for supplementary observation and reference, and for flight simulation.
       It is <strong>not a certified aviation instrument</strong>, it is not approved for navigation or for
       operating an aircraft, and it must not be used as a primary or backup attitude reference in a real
       aircraft.
@@ -608,6 +662,10 @@ LogToFile=0</code></pre>
 <section class="wrap" id="faq">
   <h2>Frequently asked questions</h2>
   <div style="margin-top:24px">
+    <details>
+      <summary>Is an artificial horizon the same as an attitude indicator?</summary>
+      <p>Yes. Both names describe a display of pitch and roll relative to the horizon. In standalone mode, AirHorizon uses your device's motion sensors for these readings: the horizon responds as your phone or tablet tilts.</p>
+    </details>
     <details>
       <summary>Which simulators have been tested?</summary>
       <p>External telemetry was tested on iOS and iPadOS with X-Plane 11 and X-Plane 12, and on iOS with Condor 3. All simulators ran on macOS; Condor 3 ran through CrossOver.</p>
@@ -634,15 +692,15 @@ LogToFile=0</code></pre>
     </details>
     <details>
       <summary>Can I use it without a flight simulator?</summary>
-      <p>Yes. Without an external source AirHorizon runs on the device&#x27;s own motion, location and barometric sensors, and shows pitch, roll, heading, ground speed and altitude on its own.</p>
+      <p>Yes. The standalone mode uses your device's motion sensors for pitch and roll. Heading, ground speed and altitude depend on the location data and sensors available on your device. No simulator or separate receiver is needed.</p>
     </details>
     <details>
       <summary>Can I use it in a real aircraft?</summary>
-      <p>AirHorizon is not a certified aviation instrument and is not approved for navigation or flight operations. Treat it as a simulation and reference tool only, and fly by your certified instruments.</p>
+      <p>AirHorizon can display device readings for supplementary observation and reference during a flight. Do not rely on it to fly or navigate, or as a backup if an aircraft instrument fails. It is not a certified aviation instrument; use the aircraft’s instruments and established procedures for flight decisions.</p>
     </details>
     <details>
       <summary>How much does it cost?</summary>
-      <p>The app is free to download from the App Store. Some display options are part of the optional Pro upgrade.</p>
+      <p>The app is free to download from the App Store. Heading, speed and altitude displays, the visual and audio variometer, and external simulator telemetry require AirHorizon Pro. The App Store and the in-app upgrade screen show the current pricing.</p>
     </details>
     <details>
       <summary>Data does not appear after setup. What should I check?</summary>
@@ -769,14 +827,14 @@ LogToFile=0</code></pre>
         "https://airhorizon.app/assets/ipad-1.webp?v=09f70c814a",
         "https://airhorizon.app/assets/ipad-2.webp?v=0385fe4828"
       ],
-      "description": "AirHorizon is an attitude indicator and flight HUD for iPhone and iPad, with a visual and audio variometer available through AirHorizon Pro. Use device motion with barometric or GPS altitude, or receive external flight telemetry from X-Plane 11, X-Plane 12 and Condor 3.",
+      "description": "AirHorizon is an attitude indicator app for iPhone and iPad, for supplementary observation and reference. Its artificial horizon shows pitch and roll from device motion sensors. AirHorizon Pro adds heading, ground speed, altitude and a visual and audio variometer. As an additional feature, Pro receives external telemetry from X-Plane 11, X-Plane 12 and Condor 3.",
       "featureList": [
         "Real-time pitch and roll artificial horizon",
         "Ground speed and altitude HUD tapes",
         "Heading tape with one-tap markers",
         "Flight director guidance from X-Plane (Director Mode)",
         "Night vision HUD palette",
-        "X-Plane 11, X-Plane 12 and Condor 3 UDP telemetry input",
+        "X-Plane 11, X-Plane 12 and Condor 3 UDP telemetry input (AirHorizon Pro)",
         "Visual and audio variometer using device sensors or external telemetry (AirHorizon Pro)"
       ],
       "author": {
@@ -830,6 +888,14 @@ LogToFile=0</code></pre>
       "mainEntity": [
         {
           "@type": "Question",
+          "name": "Is an artificial horizon the same as an attitude indicator?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Both names describe a display of pitch and roll relative to the horizon. In standalone mode, AirHorizon uses your device's motion sensors for these readings: the horizon responds as your phone or tablet tilts."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "Which simulators have been tested?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -881,7 +947,7 @@ LogToFile=0</code></pre>
           "name": "Can I use it without a flight simulator?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Without an external source AirHorizon runs on the device's own motion, location and barometric sensors, and shows pitch, roll, heading, ground speed and altitude on its own."
+            "text": "Yes. The standalone mode uses your device's motion sensors for pitch and roll. Heading, ground speed and altitude depend on the location data and sensors available on your device. No simulator or separate receiver is needed."
           }
         },
         {
@@ -889,7 +955,7 @@ LogToFile=0</code></pre>
           "name": "Can I use it in a real aircraft?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "AirHorizon is not a certified aviation instrument and is not approved for navigation or flight operations. Treat it as a simulation and reference tool only, and fly by your certified instruments."
+            "text": "AirHorizon can display device readings for supplementary observation and reference during a flight. Do not rely on it to fly or navigate, or as a backup if an aircraft instrument fails. It is not a certified aviation instrument; use the aircraft’s instruments and established procedures for flight decisions."
           }
         },
         {
@@ -897,7 +963,7 @@ LogToFile=0</code></pre>
           "name": "How much does it cost?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The app is free to download from the App Store. Some display options are part of the optional Pro upgrade."
+            "text": "The app is free to download from the App Store. Heading, speed and altitude displays, the visual and audio variometer, and external simulator telemetry require AirHorizon Pro. The App Store and the in-app upgrade screen show the current pricing."
           }
         },
         {
