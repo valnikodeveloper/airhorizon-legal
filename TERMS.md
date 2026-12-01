@@ -1,47 +1,59 @@
-# Terms of Use for AirHorizon
+# Terms of Service for AirHorizon
 
-Last updated: May 12, 2026
+**Last updated:** December 1, 2026
 
-> AirHorizon is not aviation-certified and must not be used as a primary flight, navigation, or other safety-critical instrument.
+> AirHorizon is an instrument simulator for familiarization. Do not use it for navigation, terrain avoidance, or other safety-critical decisions in real flight.
 
 ## Overview and Acceptance
-These Terms of Use ("Terms") govern your use of the AirHorizon iOS and iPadOS application and any related content, features, upgrades, and services made available through the application (collectively, the "App"). The App is provided by Valerii Nikolaev ("we," "us," "our," or the "developer").
+
+These Terms of Service ("Terms") govern your use of the AirHorizon iOS and iPadOS application and any related content, features, upgrades, and services made available through the application (collectively, the "App"). The App is provided by Valerii Nikolaev ("we," "us," "our," or the "developer").
 
 By downloading, installing, accessing, or using the App, you agree to be bound by these Terms. If you do not agree, do not use the App.
 
+These supplemental Terms cover your use of AirHorizon. The software license for the App is the [Apple Standard EULA](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/). You retain all rights that applicable law makes non-waivable.
+
 ## Eligibility and User Responsibility
+
 You represent that you are legally permitted to use the App in your jurisdiction and that you will use the App only in compliance with applicable laws, regulations, and operating procedures.
 
 You are solely responsible for:
+
 - your use of the App;
 - any decisions, actions, or omissions made in reliance on the App;
 - compliance with aviation, transportation, safety, and operational rules applicable to you;
 - maintaining any certified, legally required, or operationally required instruments, devices, procedures, and backups.
 
 ## Service Description
-AirHorizon is a utility application that may provide, among other things:
+
+AirHorizon simulates flight instruments using device sensors or compatible external telemetry. Its features include the following.
+
 - on-device visual horizon, pitch, roll, and heading-related display features;
 - speed and altitude display features, including GPS/GNSS-derived and barometric altitude where available;
+- variometer (vertical-speed) display features and optional climb and descent audio cues;
 - device motion, orientation, heading, pressure, and location-assisted reference features;
 - optional external telemetry features that may receive user-configured simulator or local-network data;
+- Synthetic Vision with offline maps, 3D terrain and runway depictions, an estimated terrain clearance indicator and optional voice warnings;
 - calibration and display customization tools;
 - optional premium features made available through auto-renewable subscriptions or one-time purchases, where offered.
 
 The App and any feature, content, product offering, or availability may change, be limited, suspended, or discontinued at any time, with or without notice.
 
 ## Critical Safety Notice
-THE APP IS NOT AVIATION-CERTIFIED, SAFETY-CERTIFIED, FAIL-SAFE, OR MISSION-CRITICAL SOFTWARE.
 
-THE APP IS NOT A CERTIFIED FLIGHT INSTRUMENT, ATTITUDE INDICATOR, STANDBY INSTRUMENT, HEADING INDICATOR, NAVIGATION DEVICE, OR OPERATIONAL AVIONICS EQUIPMENT.
+**The app is not aviation-certified, safety-certified, fail-safe, or mission-critical software.**
 
-THE APP IS PROVIDED ONLY AS A SUPPLEMENTAL, CONVENIENCE, INFORMATIONAL, AND REFERENCE TOOL. IT IS NOT INTENDED TO REPLACE, AND MUST NOT BE USED AS A SUBSTITUTE FOR, CERTIFIED INSTRUMENTS, APPROVED AVIONICS, REQUIRED SAFETY EQUIPMENT, OFFICIAL NAVIGATION DATA, OR PROFESSIONAL JUDGMENT.
+**The app is not a certified flight instrument, attitude indicator, standby instrument, heading indicator, variometer, navigation device, or operational avionics equipment.**
 
-YOU MUST NOT RELY ON THE APP AS A PRIMARY BASIS FOR FLIGHT, TAXI, TAKEOFF, LANDING, IFR, VFR, NAVIGATION, TERRAIN CLEARANCE, SEPARATION, ATTITUDE RECOVERY, EMERGENCY RESPONSE, OR ANY OTHER SAFETY-CRITICAL OR TIME-CRITICAL DECISION.
+**The App is for simulation and familiarization only. It must not replace certified instruments, approved avionics, required safety equipment, official navigation data, or professional judgment.**
+
+**You must not rely on the App for flight, taxi, takeoff, landing, IFR, VFR, navigation, terrain clearance, separation, attitude recovery, emergency response, or any other safety-critical or time-critical decision.**
 
 If you choose to use the App in or around an aircraft, vehicle, vessel, simulator, machinery environment, or any other setting involving risk of injury, death, property damage, or environmental damage, you do so entirely at your own risk.
 
 ## Sensor, Heading, Location, and Calibration Limitations
-The App depends on consumer hardware, operating-system services, and device sensors and system services, which may include the accelerometer, gyroscope, device-motion processing, compass or heading services, location services, barometric or pressure sensors, and user-configured external telemetry sources. These inputs may be unavailable, interrupted, degraded, delayed, drifting, noisy, misaligned, or inaccurate for many reasons, including:
+
+The App depends on consumer hardware, device sensors, and operating-system services, which may include the accelerometer, gyroscope, device-motion processing, compass or heading services, location services, barometric or pressure sensors, and user-configured external telemetry sources. These inputs may be unavailable, interrupted, degraded, delayed, drifting, noisy, misaligned, or inaccurate for many reasons, including:
+
 - sensor limitations or hardware faults;
 - magnetic interference;
 - signal obstruction or degraded location conditions;
@@ -56,95 +68,66 @@ Altitude, speed, barometric pressure, GPS/GNSS, and external telemetry data may 
 
 You are solely responsible for verifying the accuracy, suitability, calibration status, and fitness of any App output before and during any use. The developer does not guarantee that any displayed value or visual representation corresponds to actual aircraft attitude, heading, orientation, position, or safe operating conditions.
 
+## Variometer and Audio Limitations
+
+The variometer estimates vertical speed (climb or descent) from device motion combined with barometric or GPS/GNSS altitude data, or uses compatible external telemetry. Readings depend on the selected source, data quality, filtering, sensitivity and response settings. Pressure changes, including changes in cabin pressure, do not necessarily represent the vertical movement of an aircraft.
+
+Displayed values and optional audio cues may be delayed, inaccurate, interrupted or unavailable. Audio cues are not certified warnings or alarms. Silence does not establish level flight or safe conditions. It may reflect configured thresholds, unavailable data, an audio interruption, volume or output routing.
+
+When the variometer and its sound are enabled, operation may continue with the screen locked or while another app is in use, subject to device permissions and operating-system restrictions. Continuous operation and audible delivery are not guaranteed, and background use may increase battery consumption. Turn off variometer sound or the variometer in App settings to stop this background operation.
+
+## Synthetic Vision, Terrain and Offline Maps
+
+You can save map areas for offline use. Map downloads are free. Viewing those areas in 3D requires AirHorizon Pro. Terrain elevations, surface features and runways come from datasets collected at different times and resolutions. Features may be missing, misplaced or out of date. A saved area reflects the data available when downloaded.
+
+The Terrain Proximity Indicator estimates clearance using the selected source's position and altitude and available terrain or simulator data. Device location accuracy, telemetry delays and elevation errors affect the estimate. Without suitable data, the indicator may be empty and voice warnings may stay silent. Warnings may be false, late or missed. Silence does not establish safe clearance. Do not use this feature for navigation or terrain avoidance in real flight.
+
+Individual datasets and other third-party materials, including those in offline map areas, remain subject to their respective licenses or public-domain notices. Your rights under those licenses continue to apply. A Pro purchase provides access to App features and conveys no ownership of the underlying datasets. See [Map Data Credits and Licenses](map-data-credits.html).
+
 ## No Professional, Aviation, Navigation, or Safety Advice
+
 The App does not provide aviation advice, flight instruction, navigation advice, airworthiness advice, safety assurance, dispatch approval, regulatory compliance advice, legal advice, engineering advice, or any other professional advice.
 
 Any information or output presented by the App is for general informational purposes only. You remain solely responsible for all operational and safety decisions.
 
 ## Subscriptions, Trials, Billing, Purchases, and Refunds
+
 Certain App features may require a paid entitlement, including an auto-renewable subscription or a one-time in-app purchase, if and when offered.
 
-Where applicable:
-- payment is charged by Apple to your Apple ID account;
-- subscription renewal, billing cadence, pricing, taxes, trials, and transaction handling are managed by Apple under Apple's terms and policies;
-- subscriptions renew automatically unless cancelled in accordance with Apple's rules;
-- you can manage or cancel subscriptions in your Apple account settings;
-- refund requests must be submitted through Apple, and Apple determines refund eligibility;
-- any purchase, entitlement, or subscription status shown inside the App is provided for convenience only and may be delayed, incomplete, or temporarily incorrect.
+Review the price, billing period, renewal terms and any trial conditions on the purchase screen before confirming. AirHorizon uses StoreKit to request purchases and check access. Restore Purchases asks the App Store for your existing purchases. The status shown in the App can be delayed if purchase information is unavailable.
 
-We do not control Apple's billing systems and are not responsible for billing errors, renewal failures, payment processing issues, App Store outages, regional pricing differences, tax handling, or refund decisions made by Apple.
-
-## License and Acceptable Use
-Subject to these Terms, we grant you a limited, personal, non-exclusive, non-transferable, non-sublicensable, revocable license to use the App for lawful use on Apple-branded devices that you own or control, as permitted by applicable platform rules.
-
-You agree not to:
-- use the App in violation of any law, regulation, or third-party right;
-- use the App as a certified or primary operational instrument or for any prohibited safety-critical reliance;
-- copy, reverse engineer, decompile, disassemble, modify, or create derivative works from the App, except as permitted by applicable law;
-- interfere with the App's integrity, security, performance, or availability;
-- attempt unauthorized access to systems, data, transactions, or services related to the App;
-- use the App in a manner that could create liability, injury, death, property damage, or regulatory violations for us or others.
+For App Store billing, subscriptions and refund requests, consult the options for your Apple Account and region. We cannot change an App Store billing decision or promise a refund, approval time or restoration outcome on Apple's behalf. See Apple's instructions for [managing a subscription](https://support.apple.com/en-us/118428) and [requesting a refund](https://support.apple.com/en-us/118223).
 
 ## Third-Party Services and Platform Dependencies
-The App may depend on Apple services and other third-party services, frameworks, devices, or data sources, including StoreKit, location services, motion frameworks, compass services, operating-system features, and external websites opened from the App.
 
-Those third-party services and components are outside our control. They may change, fail, become unavailable, produce inaccurate data, or be subject to separate terms, privacy practices, fees, and restrictions.
+Place search, map selection, offline map downloads and purchases may involve services provided by Apple or other providers. Their own terms and privacy policies describe their services. We do not control their availability, coverage, data quality or policies.
 
 References to third-party simulators, products, or services are for setup, compatibility, or informational guidance only and do not imply affiliation, endorsement, certification, support, sponsorship, or approval by those third parties.
 
-To the maximum extent permitted by law, we are not responsible for third-party acts, omissions, interruptions, data quality, outages, security incidents, pricing changes, policy changes, or service failures.
-
-## Intellectual Property
-The App, including its original source code, original design, text, branding, and other original content and materials, and all related intellectual property rights, is owned by the developer or licensed to the developer and is protected by applicable intellectual property laws.
-
-Apple-provided software, frameworks, fonts, SF Symbols, system icons, system user-interface elements, and other third-party materials are owned by Apple or their respective owners/licensors and are used subject to applicable licenses, terms, and platform rules.
-
-These Terms do not transfer any ownership rights to you. All rights not expressly granted are reserved.
-
-## Disclaimer of Warranties
-TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE APP, ALL OUTPUTS, ALL VISUALIZATIONS, ALL DATA, ALL FEATURES, AND ALL RELATED SERVICES ARE PROVIDED "AS IS," "AS AVAILABLE," AND "WITH ALL FAULTS."
-
-TO THE MAXIMUM EXTENT PERMITTED BY LAW, WE DISCLAIM ALL WARRANTIES AND CONDITIONS OF ANY KIND, WHETHER EXPRESS, IMPLIED, STATUTORY, OR OTHERWISE, INCLUDING ANY IMPLIED WARRANTIES OF MERCHANTABILITY, SATISFACTORY QUALITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, NON-INFRINGEMENT, ACCURACY, RELIABILITY, QUIET ENJOYMENT, AVAILABILITY, COMPATIBILITY, SECURITY, AND NON-INTERRUPTION.
-
-WITHOUT LIMITING THE FOREGOING, WE DO NOT WARRANT THAT THE APP WILL BE ACCURATE, CURRENT, COMPLETE, SAFE, OR FIT FOR FLIGHT OR ANY PARTICULAR USE; THAT THE APP WILL FUNCTION WITHOUT INTERRUPTION, LATENCY, ERROR, DRIFT, OR FAILURE; THAT ANY SENSOR, HEADING, LOCATION, OR ATTITUDE OUTPUT WILL MATCH REAL-WORLD CONDITIONS; THAT ANY DEFECT WILL BE FOUND OR CORRECTED; OR THAT THE APP WILL BE COMPATIBLE WITH YOUR DEVICE, MOUNTING SETUP, AIRCRAFT, OR OPERATING ENVIRONMENT.
-
 ## Assumption of Risk and Release
-YOU KNOWINGLY AND VOLUNTARILY ASSUME ALL RISKS ARISING FROM OR RELATED TO YOUR INSTALLATION, ACCESS, OR USE OF THE APP.
 
-TO THE MAXIMUM EXTENT PERMITTED BY LAW, YOU RELEASE, WAIVE, AND DISCHARGE THE DEVELOPER FROM CLAIMS, DEMANDS, CAUSES OF ACTION, DAMAGES, LOSSES, COSTS, AND EXPENSES ARISING OUT OF OR RELATED TO YOUR USE OF THE APP IN ANY AIRCRAFT, VEHICLE, VESSEL, SIMULATOR, OR OTHER POTENTIALLY HAZARDOUS CONTEXT.
+**You knowingly and voluntarily assume all risks arising from or related to your installation, access, or use of the app.**
 
-THIS INCLUDES CLAIMS BASED ON SENSOR ERROR, DISPLAY ERROR, HEADING ERROR, LOCATION ERROR, CALIBRATION ERROR, DELAY, INTERRUPTION, UNAVAILABILITY, USER MISJUDGMENT, THIRD-PARTY FAILURE, OR RELIANCE ON APP OUTPUTS.
+**To the maximum extent permitted by law, you release, waive, and discharge the developer from claims, demands, causes of action, damages, losses, costs, and expenses arising out of or related to your use of the app in any aircraft, vehicle, vessel, simulator, or other potentially hazardous context.**
 
-## Limitation of Liability
-TO THE MAXIMUM EXTENT PERMITTED BY LAW, IN NO EVENT SHALL THE DEVELOPER BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, PUNITIVE, OR CONSEQUENTIAL DAMAGES WHATSOEVER, OR FOR ANY LOSS OF PROFITS, LOSS OF REVENUE, LOSS OF DATA, LOSS OF GOODWILL, BUSINESS INTERRUPTION, DEVICE DAMAGE, PROPERTY DAMAGE, PERSONAL INJURY, WRONGFUL DEATH, AVIATION INCIDENT, TRANSPORTATION INCIDENT, OR OTHER COMMERCIAL OR NON-COMMERCIAL LOSS, ARISING OUT OF OR RELATED TO THE APP OR THESE TERMS, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
-
-TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE DEVELOPER SHALL NOT BE LIABLE FOR ANY CLAIM, DAMAGE, OR LOSS ARISING FROM OR RELATED TO USE OF THE APP IN ANY FLIGHT, GROUND, NAVIGATION, OR SAFETY-RELATED CONTEXT; RELIANCE ON THE APP AS A PRIMARY OR SUPPLEMENTAL OPERATIONAL TOOL; SENSOR, MOTION, HEADING, LOCATION, CALIBRATION, OR DISPLAY ERROR; DEVICE OR OPERATING-SYSTEM FAILURE; THIRD-PARTY DATA, PLATFORM, OR SERVICE FAILURE; PURCHASE, BILLING, RENEWAL, RESTORE, OR ENTITLEMENT ISSUES; OR YOUR FAILURE TO VERIFY, MONITOR, OR MAINTAIN INDEPENDENT CERTIFIED OR OTHERWISE SUITABLE INSTRUMENTS AND PROCEDURES.
-
-TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE DEVELOPER'S TOTAL AGGREGATE LIABILITY FOR ANY AND ALL CLAIMS ARISING OUT OF OR RELATED TO THE APP OR THESE TERMS SHALL NOT EXCEED, IF YOU PAID FOR THE APP'S PAID FEATURES, THE TOTAL AMOUNT YOU PAID FOR THOSE FEATURES DURING THE TWELVE (12) MONTHS IMMEDIATELY PRECEDING THE EVENT GIVING RISE TO THE CLAIM, OR IF YOU PAID NOTHING, ZERO, OR THE MINIMUM AMOUNT REQUIRED BY APPLICABLE LAW.
-
-SOME JURISDICTIONS DO NOT ALLOW CERTAIN DISCLAIMERS, EXCLUSIONS, OR LIMITATIONS. IN SUCH JURISDICTIONS, OUR LIABILITY SHALL BE LIMITED TO THE GREATEST EXTENT PERMITTED BY APPLICABLE LAW.
+**This includes claims based on sensor error, display error, heading error, location error, calibration error, delay, interruption, unavailability, user misjudgment, third-party failure, or reliance on app outputs.**
 
 ## Indemnification
+
 To the maximum extent permitted by law, you agree to defend, indemnify, and hold harmless the developer from and against any claims, actions, demands, proceedings, liabilities, damages, judgments, settlements, penalties, fines, losses, costs, and expenses, including reasonable legal fees, arising out of or related to your use or misuse of the App, your breach of these Terms, your violation of law, regulation, or third-party rights, your use of the App in any aircraft, vehicle, vessel, simulator, or other hazardous or regulated environment, or any injury, death, property damage, operational event, or regulatory matter connected to your use of the App.
 
-## Suspension and Termination
-We may suspend, restrict, or terminate the App or your access to some or all App features at any time, with or without notice, including where reasonably necessary for maintenance, updates, abuse prevention, legal compliance, security, technical issues, or product changes.
-
-Termination or suspension does not limit any right or remedy otherwise available to us. Sections that by their nature should survive termination will survive termination, including safety notices, disclaimers, limitation of liability, indemnification, intellectual property, governing law, and dispute provisions.
-
 ## Changes to Terms
+
 We may revise these Terms from time to time. Updated Terms may be posted within the App, on a website, or otherwise made available to users. Your continued use of the App after updated Terms are made available constitutes your acceptance of the updated Terms.
 
-## Governing Law and Disputes
-These Terms and any dispute, claim, or controversy arising out of or relating to the App or these Terms are subject to applicable law, including any mandatory consumer protection laws that apply in your jurisdiction.
-
-Nothing in these Terms limits any non-waivable rights or remedies you may have under applicable law or prevents any claim from being brought in a forum required by applicable law.
-
 ## Severability and Waiver
+
 If any provision of these Terms is held unlawful, invalid, or unenforceable, that provision shall be enforced to the maximum extent permitted and the remaining provisions shall remain in full force and effect.
 
 Our failure to enforce any provision of these Terms shall not constitute a waiver of that provision or any other provision.
 
 ## Contact
+
 Developer: Valerii Nikolaev
+
 Contact email: valnikodeveloper@gmail.com

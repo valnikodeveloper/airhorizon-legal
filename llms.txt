@@ -7,6 +7,7 @@ App Store: https://apps.apple.com/app/id1532431166
 Support: https://valnikodeveloper.github.io/support/?app=airhorizon
 Privacy Policy: https://airhorizon.app/privacy.html
 Terms of Service: https://airhorizon.app/terms-of-service.html
+Map and terrain data credits: https://airhorizon.app/map-data-credits.html
 
 ## Main capabilities
 

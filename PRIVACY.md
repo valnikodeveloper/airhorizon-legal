@@ -1,77 +1,51 @@
 # Privacy Policy for AirHorizon
 
-Last updated: September 7, 2026
+Last updated: December 1, 2026
 
-This Privacy Policy explains how Valerii Nikolaev ("we," "us," "our," or the "developer") handles information in connection with the AirHorizon iOS and iPadOS application (the "App"). AirHorizon is designed to process flight display data on your device. We do not require an account, do not sell personal information, and do not use third-party advertising or third-party analytics SDKs in the App.
+This policy explains how Valerii Nikolaev (the developer) handles information in AirHorizon for iPhone and iPad. You can use AirHorizon without an account. We do not sell personal information or display third-party ads. Online maps, purchases and optional analytics each use different data, as described below.
 
-## Information Processed by the App
-AirHorizon may process the following information on your device to provide its features:
+## Instruments and external telemetry
 
-- device motion and orientation data, including accelerometer, gyroscope, and device-motion output;
-- heading or compass data when heading features are used;
-- location-derived data, such as course, speed, altitude, and related accuracy values, when flight data or heading features require it and permission is granted;
-- barometric or pressure-sensor data where supported by the device and selected by the user;
-- local-network telemetry received from a simulator or other user-configured source, which may include pitch, roll, heading, speed, altitude, vertical speed, and flight-director cues;
-- App settings and preferences, such as calibration, display style, units, trims, night-vision settings, variometer source and sound settings, and premium feature preferences;
-- purchase and entitlement status provided by Apple StoreKit.
+AirHorizon processes motion, compass, barometer and permitted location readings on your device. Depending on the feature, these can include position, course, speed, altitude, accuracy and vertical speed. When External Source is enabled, the app can receive UDP telemetry over a Wi-Fi or wired network. This can include a simulated aircraft’s position, attitude, instrument readings and flight-director commands. AirHorizon uses the selected inputs to draw the instruments and Synthetic Vision, estimate terrain clearance and play optional alerts.
 
-The sensor, telemetry, and settings data listed above is used to operate App features and is not sent to the developer's servers. Purchase and entitlement status is described separately under "Purchases and Subscriptions" and "Subscription and Purchase Events" below.
+AirHorizon does not send the raw sensor or simulator stream to the developer or to Firebase. Online map requests can reveal the area being viewed, as explained below. You can manage Location, Motion & Fitness and Local Network permissions in system Settings. Turning off a permission may limit the features that need it.
 
-## Location, Motion, Barometer, and Local Network Permissions
-AirHorizon requests permissions only when needed for features that use those capabilities. You can allow or deny permissions in iOS Settings.
+## Variometer and background operation
 
-Location and heading services may be used for heading, speed, altitude, vertical speed, course, and related flight-data displays. Motion and barometric data may be used for attitude, calibration, and altitude and variometer displays. Local Network access may be used to receive simulator telemetry from a source configured by you on your local network.
+When the variometer and its sound are enabled, AirHorizon may continue processing measurements or external telemetry while the screen is locked or another app is open. With location permission, background location updates may continue even when barometric or external input is selected. The variometer uses temporary measurement buffers and generates its tones on-device. It does not use the microphone or save an audio recording or flight track. Turn off variometer sound or the variometer itself to stop this background operation.
 
-If a permission is denied or unavailable, the related feature may be limited, unavailable, or less accurate.
+## Synthetic Vision, search and offline maps
 
-## Variometer, Audio, and Background Operation
-The variometer processes motion, barometric and GPS/GNSS altitude data on your device to estimate vertical speed. Depending on your source selection, it may instead use vertical-speed or altitude data from compatible external telemetry. It uses these readings for the visual display and optional climb and descent tones. The tones are generated on your device; the variometer does not use the microphone or record surrounding audio.
+As you view terrain or download a saved area, AirHorizon may request tiles for the displayed or selected area, including around your device or a simulated aircraft. Tile identifiers reveal the geographic area. The host you connect to also receives your IP address. Depending on the data, requests go to the AirHorizon map service or directly to a source such as OpenFreeMap, AWS, Terrascope or GitHub. For data sources and credits, see [Map Data Credits](map-data-credits.html).
 
-When the variometer and its sound are enabled, AirHorizon may continue processing sensor data and selected external telemetry with the screen locked or while you use another app. With location permission, location updates may also continue to support background variometer operation, including when a barometric or external source is selected. iOS may display a background location indicator. This processing does not send your location or variometer readings to the developer.
+The offline area picker displays an Apple Maps basemap. For city search, the AirHorizon map service receives the text you enter and searches its own copy of the GeoNames index. To suggest a name for an area, the service receives the selected center coordinates, which can be your device’s location. Our map service does not record these search terms or coordinates in its application logs. Choosing **Search Apple Maps** sends the search text and displayed region to Apple. In configurations that use Apple for city lookup, the app also uses Apple services for city search and reverse geocoding. See [Apple Maps & Privacy](https://www.apple.com/legal/privacy/data/en/apple-maps/).
 
-You can stop this variometer background operation by turning off variometer sound or the variometer in App settings. You can also manage Location, Motion & Fitness, and Local Network permissions in iOS Settings. Disabling a permission may limit the related features.
+Our map service uses Cloudflare to receive connections and Apple App Attest to verify installations. For access control and abuse prevention, we store verification key identifiers and public keys, attestation receipts, verification counters, short-lived session records and usage quotas. IP-based quotas use a keyed hash of the address. We expire temporary sessions and quota records and retain registration and verification records to validate later requests.
 
-## External Telemetry and Simulators
-When you enable external telemetry features, AirHorizon may listen for data on the local network from a simulator or other user-configured source. The App processes that telemetry locally for display and guidance features. AirHorizon does not transmit that telemetry to the developer.
+Your device caches streamed data and stores the areas you save until you delete them in Offline Terrain. The app marks saved map packages for exclusion from device backups. **Use Downloaded Terrain Only** restricts the terrain display to saved coverage. The city picker keeps up to three recently selected GeoNames cities on-device and lets you clear them. Map features operate independently of analytics consent.
 
-Your simulator, router, operating system, local network, or other third-party tools may process network data under their own terms and privacy practices. Those systems are outside the developer's control.
+## Optional analytics and Apple Ads attribution
 
-## Purchases and Subscriptions
-Purchases, subscriptions, trials, renewals, cancellations, refunds, and payment details are handled by Apple through the App Store and StoreKit. AirHorizon receives entitlement information from Apple so it can unlock or lock paid features. We do not receive your full payment card details.
+You can use the app with analytics off. AirHorizon enables Google Firebase Analytics and checks Apple Ads attribution only when you enable **both App Usage and Apple Ads Attribution**. You can change either choice in Settings → Analytics. Turning either one off stops optional analytics reporting by AirHorizon and clears the attribution result saved on your device. The app discards usage events while collection is off.
 
-## Subscription and Purchase Events
+With both choices on, we use Firebase to understand feature use, performance, settings and purchases. For example, AirHorizon can report a map download outcome, a terrain indicator or voice-alert setting, how someone responds to the terrain warning prompt, or whether the app recognized a Condor or X-Plane packet format. The reports exclude GPS coordinates, routes, search text, area names, live readings, raw packets and local-network addresses.
 
-Apple sends the developer an App Store Server Notification when there is activity on a purchase or subscription for the App — for example a trial, a renewal, a cancellation, a billing problem, an expiry, or a refund. This is a server-to-server message from Apple; the App itself does not transmit this information from your device.
+Firebase Analytics can process app and session events, purchase events, app and OS versions, device information, an approximate region derived from the connection, and a pseudonymous analytics identifier. AirHorizon does not set an account ID for analytics or enable advertising storage, ad personalization or cross-app tracking. Turning off analytics does not delete events already reported. Retention of those events depends on the settings of our analytics property. See [Firebase privacy information](https://firebase.google.com/support/privacy) and [Google Privacy Policy](https://policies.google.com/privacy).
 
-These notifications describe the transaction, not your identity. They contain details such as the product identifier, the price and currency, the App Store storefront country, the app build number, relevant dates, how long a subscription has been active, whether the purchase is Family Shared, and a pseudonymous Apple transaction identifier. They do not contain your name, email address, Apple Account, payment card details, device model, or location.
+To measure which Apple Ads lead to downloads and purchases, AirHorizon sends an AdServices token to Apple and reports the attribution result to Firebase. It may include campaign, ad group and keyword IDs and the download type. With your consent, AirHorizon can also report a qualifying product purchase verified by StoreKit, including whether it occurred before or after you enabled analytics. See [Apple Advertising & Privacy](https://www.apple.com/legal/privacy/data/en/apple-advertising/).
 
-The developer receives these notifications on a serverless endpoint hosted by Cloudflare, which processes them in transit without storing them, and forwards a summary to a private Telegram chat with a bot that only the developer can read. The Apple transaction identifier is truncated before it is forwarded, so the message keeps only enough of it to connect events belonging to the same subscription. This information is used solely for the developer's own purposes, primarily analytics: how many subscriptions start, renew, or end, and the overall health of the App's paid features. It is never used for advertising, never combined with data from other sources, never sold, and never shared with data brokers.
+## Purchases and subscription notifications
 
-Cloudflare and Telegram act as service providers for this data and may process it outside your country of residence. We share it with them only to the extent described above, and we require that they provide the same or equal protection of user data as set out in this Privacy Policy. We do not authorize them to use it for their own purposes.
+AirHorizon uses Apple StoreKit to check purchase entitlements and unlock paid features. The developer does not receive your full payment card details. Separately from optional analytics, our server can receive App Store Server Notifications for purchases, trials, renewals, cancellations, expirations, billing issues and refunds.
 
-These messages are not linked to an account, an email address, or any identifier you could give us. We deliberately do not collect anything that would let us connect them to you — which also means we are not able to locate your records if you ask us to. We will not delete records on the basis of an unverified description, because responding to such a request would itself confirm to whoever asked that a matching purchase exists. Where a controller cannot identify a data subject, data protection law does not require it to collect additional information for the sole purpose of enabling such requests.
+We process these notifications through a Cloudflare Worker and forward a summary through a bot to the developer’s private Telegram chat to monitor purchases and subscriptions. The summary can include the event type, product, price, currency, storefront country, dates, app build, Family Sharing status and a shortened transaction identifier. We use these summaries for as long as needed to monitor purchase activity and investigate billing issues. For the services involved, see the privacy policies of [Apple](https://www.apple.com/legal/privacy/), [Cloudflare](https://www.cloudflare.com/privacypolicy/) and [Telegram](https://telegram.org/privacy).
 
-We keep these messages only for as long as they are useful for monitoring the App's paid features. Cancelling your subscription in your Apple Account settings stops any further events from being generated.
+## Other storage, support and privacy requests
 
-## Data Storage and Retention
-AirHorizon stores App settings and preferences locally on your device. These settings may be included in device backups depending on your Apple and iOS backup settings. Deleting the App generally removes locally stored App data from the device, subject to Apple backup and restore behavior.
+AirHorizon stores instrument settings, calibration, units, sound preferences and analytics choices on your device. Some settings may be included in backups depending on your system configuration. If you contact the developer, we use the contact details and information you choose to share to respond and follow up. When you open our website or a support or documentation link, the host receives your web request. Our website uses [GitHub Pages](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). We require third parties with whom we share app user data to protect it at least to the standard described in this policy. External services describe their own handling and retention of data in their privacy policies and may process data outside your country.
 
-Variometer calculations use temporary measurement buffers in memory; the feature does not create a saved flight track, measurement log or audio recording. Variometer source, units, sensitivity, response and sound preferences are saved locally as App settings.
+For questions or to request access, correction or deletion of information the developer holds about you, email Valerii Nikolaev at [valnikodeveloper@gmail.com](mailto:valnikodeveloper@gmail.com). We may need information to verify a request or identify a record. Some pseudonymous records cannot be linked to a person using the information we hold.
 
-## Sharing of Information
-We do not sell personal information. We do not use third-party advertising networks. We do not intentionally share your sensor, location, barometer, or external telemetry data with the developer or third parties.
+## Children and policy updates
 
-Information may be processed by Apple or other third-party platform providers when you use operating-system services, App Store purchases, Safari or web links, GitHub Pages-hosted legal pages, device backups, or other platform features. Those services are governed by their own terms and privacy policies.
-
-## Links to External Websites
-The App may open external websites, including legal pages, support links, App Store subscription management, or third-party documentation. We are not responsible for the content, security, or privacy practices of external websites.
-
-## Children's Privacy
-AirHorizon is not directed to children under 13. We do not knowingly collect personal information from children.
-
-## Changes to This Privacy Policy
-We may update this Privacy Policy from time to time. Updated versions may be posted in the App, on our website, or otherwise made available. Your continued use of the App after an updated Privacy Policy is made available means you acknowledge the updated policy.
-
-## Contact
-Developer: Valerii Nikolaev
-Contact email: valnikodeveloper@gmail.com
+AirHorizon is not directed to children under 13. We do not knowingly collect personal information from children under 13. We will post revisions to this policy here and update the date above.

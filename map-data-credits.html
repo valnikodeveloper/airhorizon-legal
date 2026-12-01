@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Map and Terrain Data Credits - AirHorizon</title>
+  <link rel="canonical" href="https://airhorizon.app/map-data-credits.html" />
+  <style>
+    :root {
+      --bg: #eef3f8;
+      --card: #ffffff;
+      --text: #102033;
+      --muted: #526273;
+      --line: #d8e1ea;
+      --accent: #0c5f8f;
+      --ok: #1f6f4a;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background:
+        radial-gradient(circle at top, rgba(12, 95, 143, 0.10), transparent 28%),
+        linear-gradient(180deg, #f4f8fb 0%, #eaf1f7 100%);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 28px 16px 48px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 24px;
+      box-shadow: 0 18px 50px rgba(16, 32, 51, 0.08);
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.95rem;
+      line-height: 1.2;
+    }
+    h2 {
+      margin-top: 28px;
+      margin-bottom: 10px;
+      color: var(--accent);
+      font-size: 1.14rem;
+    }
+    p, li {
+      color: var(--text);
+    }
+    .muted {
+      color: var(--muted);
+    }
+    ul {
+      padding-left: 1.2rem;
+    }
+    .notice {
+      border: 1px solid rgba(31, 111, 74, 0.16);
+      background: rgba(31, 111, 74, 0.06);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-top: 14px;
+    }
+    .notice p {
+      margin: 0;
+      color: var(--ok);
+      font-weight: 700;
+    }
+    h3 { margin-bottom: 4px; font-size: 1rem; }
+    h3 + p { margin-top: 0; }
+    .sources { padding-left: 1.5rem; }
+    .sources li { margin: 1rem 0; }
+    .sources p { margin: .25rem 0; }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <article class="card">
+      <h1>Map and terrain data credits</h1>
+      <p class="muted">AirHorizon · Updated December 1, 2026</p>
+      <p>These credits apply to Synthetic Vision, the offline map packages and images of the rendered terrain. Each source retains its own licence or public-domain status. The AirHorizon Pro purchase gives access to app features. The source licences continue to govern use of the underlying data.</p>
+      <div class="notice"><p>For simulation and cartographic visualization only. Do not use Synthetic Vision, the terrain proximity indicator or its voice alerts for navigation or terrain avoidance in real flight.</p></div>
+
+      <h2>Map features and imagery</h2>
+      <h3>Water, roads and airport geometry</h3>
+      <p>Map data © OpenStreetMap contributors, available under the Open Data Commons Open Database License (ODbL 1.0). Vector tile schema © OpenMapTiles, licensed under CC BY 4.0. OpenFreeMap supplies the vector tiles. AirHorizon smooths water outlines, estimates widths for mapped roads and taxiway lines, and draws these features over the elevation surface. Offline packages include the original vector tiles and record their source snapshot and coordinates. <a href="https://www.openstreetmap.org/copyright">OpenStreetMap copyright and contributors</a> · <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a> · <a href="https://openmaptiles.org/">OpenMapTiles</a> · <a href="https://github.com/openmaptiles/openmaptiles/blob/master/LICENSE.md">OpenMapTiles licence</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="https://openfreemap.org/">OpenFreeMap</a> · <a href="https://openfreemap.org/tos/">OpenFreeMap terms</a>.</p>
+
+      <h3>Land cover</h3>
+      <p>© ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium. AirHorizon samples the 2021 WorldCover legend imagery delivered by Terrascope, recolours it and drapes it over the terrain. Dataset citation: Zanaga et al. (2022), ESA WorldCover 10 m 2021 v200. <a href="https://doi.org/10.5281/zenodo.7254221">Dataset and citation</a> · <a href="https://esa-worldcover.org/en/data-access">WorldCover data access</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+
+      <h3>Runways</h3>
+      <p>OurAirports provides public-domain runway records. AirHorizon selects records with sufficient geometry for display and uses a matching OpenStreetMap runway centreline when available. Runway numbers and widths come from OurAirports. Runway markings are illustrative and records may be incomplete or out of date. <a href="https://github.com/davidmegginson/ourairports-data">OurAirports data</a> · <a href="https://github.com/davidmegginson/ourairports-data/blob/main/LICENSE">OurAirports public-domain notice</a>.</p>
+
+      <h3>Surface textures</h3>
+      <p>AirHorizon resizes and blends the ambientCG materials Rock030, Ground054, Grass004 and Snow003 according to land cover and slope. These decorative textures leave terrain heights unchanged. <a href="https://docs.ambientcg.com/license/">ambientCG licence</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0 Universal</a>.</p>
+
+      <h3>Place search and map selection</h3>
+      <p>AirHorizon indexes selected city names and coordinates from GeoNames under CC BY 4.0. Apple Maps supplies the online basemap and the optional Apple Maps search. The map picker displays Apple’s attribution and Legal link. <a href="https://www.geonames.org/">GeoNames</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+
+      <h2>Elevation data</h2>
+      <p>Mapzen / Tilezen Terrain Tiles are hosted by the AWS Open Data program. The source for a point depends on the region and zoom level. The notices below cover the datasets in Tilezen’s published inventory, including the licences and credits for the releases it used. <a href="https://registry.opendata.aws/terrain-tiles/">Terrain Tiles</a> · <a href="https://github.com/tilezen/joerd/blob/master/docs/data-sources.md">Tilezen source inventory</a> · <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md">Tilezen attribution</a>.</p>
+      <p>Tilezen merges, resamples, projects and encodes source elevations. AirHorizon decodes the tiles, interpolates heights, builds a 3D mesh and applies an approximate Earth-curvature correction, colour, lighting and fog. Offline elevation PNGs retain the downloaded encoding. Elevation references, sampling intervals and survey dates vary across datasets.</p>
+      <ol class="sources">
+        <li id="3dep">
+          <h3>United States — USGS 3DEP / NED (including NED Topobathy)</h3>
+          <p>3DEP data courtesy of the U.S. Geological Survey.</p>
+          <p>USGS government-produced data: U.S. public domain. 3DEP products are available without use restrictions.</p>
+          <p><a href="https://www.usgs.gov/3d-elevation-program/about-3dep-products-services">Source</a> · <a href="https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits">Licence and use terms</a>.</p>
+        </li>
+        <li id="arcticdem">
+          <h3>Arctic — ArcticDEM</h3>
+          <p>ArcticDEM terrain data DEM(s) were created from DigitalGlobe, Inc., imagery and funded under National Science Foundation awards 1043681, 1559691, and 1542736.<br>DEMs provided by the Polar Geospatial Center under NSF-OPP awards 1043681, 1559691, 1542736, 1810976, and 2129685.</p>
+          <p>Legacy public ArcticDEM inputs with attribution retained. PGC's current public ArcticDEM products are published under CC BY 4.0. These credits are for the public ArcticDEM inputs identified by Tilezen. Restricted satellite imagery and separately restricted products have their own terms.</p>
+          <p><a href="https://www.pgc.umn.edu/data/arcticdem/">Source</a> · <a href="https://creativecommons.org/licenses/by/4.0/">Licence and use terms</a> · <a href="https://doi.org/10.7910/DVN/OHHUKH">Porter et al. (2018), ArcticDEM</a> · <a href="https://www.pgc.umn.edu/guides/user-services/acknowledgement-policy/">PGC acknowledgement policy</a> · <a href="https://www.pgc.umn.edu/guides/stereo-derived-elevation-models/pgc-dem-products-arcticdem-rema-and-earthdem/">PGC product terms</a>.</p>
+        </li>
+        <li id="cdem">
+          <h3>Canada — Canadian Digital Elevation Model (CDEM)</h3>
+          <p>Contains information licensed under the Open Government Licence – Canada.<br>Source: Natural Resources Canada, Canadian Digital Elevation Model, 1945–2011.</p>
+          <p>Open Government Licence – Canada, version 2.0.</p>
+          <p><a href="https://open.canada.ca/data/en/dataset/7f245e4d-76c2-4caa-951a-45d1d2051333">Source</a> · <a href="https://open.canada.ca/en/open-government-licence-canada">Licence and use terms</a>.</p>
+        </li>
+        <li id="uk">
+          <h3>United Kingdom — Environment Agency LIDAR Composite DTM</h3>
+          <p>© Environment Agency copyright and/or database right 2015. All rights reserved.<br>Contains public sector information licensed under the Open Government Licence v3.0.</p>
+          <p>Open Government Licence v3.0.</p>
+          <p><a href="https://www.data.gov.uk/dataset/e529ca2f-b4ce-403e-8cef-ab821061c4f3/lidar-composite-digital-terrain-model-dtm-2m">Source</a> · <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Licence and use terms</a>.</p>
+        </li>
+        <li id="austria">
+          <h3>Austria — Digitales Geländemodell (DGM) Österreich</h3>
+          <p>© offene Daten Österreichs – Digitales Geländemodell (DGM) Österreich.<br>Additional source credit: geoland.at / Land Kärnten, via data.gv.at.</p>
+          <p>Tilezen's legacy notice identifies Creative Commons Attribution 3.0 Austria (CC BY 3.0 AT). The current source catalogue lists CC BY 4.0.</p>
+          <p><a href="https://www.data.gv.at/datasets/b5de6975-417b-4320-afdb-eb2a9e2a1dbf">Source</a> · <a href="https://creativecommons.org/licenses/by/3.0/at/">Licence and use terms</a> · <a href="https://creativecommons.org/licenses/by/4.0/">Current catalogue licence</a>.</p>
+        </li>
+        <li id="etopo1">
+          <h3>Global relief / ocean bathymetry — NOAA ETOPO1</h3>
+          <p>Global ETOPO1 terrain data U.S. National Oceanic and Atmospheric Administration.<br>Credit: DOC/NOAA/NESDIS/NCEI — National Centers for Environmental Information, NESDIS, NOAA, U.S. Department of Commerce.</p>
+          <p>NOAA government-produced material is not subject to copyright protection within the United States. ETOPO1 must not be used for navigation. NOAA National Geophysical Data Center (2009), ETOPO1 1 Arc-Minute Global Relief Model, NOAA National Centers for Environmental Information.</p>
+          <p><a href="https://www.ncei.noaa.gov/metadata/geoportal/rest/metadata/item/gov.noaa.ngdc.mgg.dem:316/html">Source</a> · <a href="https://www.ncei.noaa.gov/sites/default/files/2023-01/Frequently%20Asked%20Questions.pdf">Licence and use terms</a> · <a href="https://doi.org/10.7289/V5C8276M">Amante and Eakins (2009), ETOPO1 methods and sources</a>.</p>
+        </li>
+        <li id="eudem">
+          <h3>Europe — European Digital Elevation Model (EU-DEM)</h3>
+          <p>Produced using Copernicus data and information funded by the European Union - EU-DEM layers.<br>Generated using European Union's Copernicus Land Monitoring Service information.</p>
+          <p>Copernicus full, open and free data and information policy; Commission Delegated Regulation (EU) No 1159/2013.</p>
+          <p><a href="https://www.eea.europa.eu/en/datahub/datahubitem-view/d08852bc-7b5f-4835-a776-08362e2fbf4b">Source</a> · <a href="https://land.copernicus.eu/en/data-policy">Licence and use terms</a>.</p>
+        </li>
+        <li id="australia">
+          <h3>Australia — DEM derived from LiDAR 5 Metre Grid</h3>
+          <p>© Commonwealth of Australia (Geoscience Australia) 2017.</p>
+          <p>Creative Commons Attribution 4.0 International (CC BY 4.0).</p>
+          <p><a href="https://ecat.ga.gov.au/geonetwork/srv/api/records/22be4b55-2465-4320-e053-10a3070a5236">Source</a> · <a href="https://creativecommons.org/licenses/by/4.0/">Licence and use terms</a> · <a href="https://doi.org/10.26186/89644">Geoscience Australia dataset DOI</a>.</p>
+        </li>
+        <li id="gmted">
+          <h3>Global land — USGS / NGA GMTED2010</h3>
+          <p>GMTED2010 data courtesy of the U.S. Geological Survey. Produced by the USGS and the National Geospatial-Intelligence Agency.</p>
+          <p>Public-domain government elevation data; credit and disclosure of modifications are retained.</p>
+          <p><a href="https://www.usgs.gov/centers/eros/science/usgs-eros-archive-digital-elevation-global-multi-resolution-terrain-elevation">Source</a> · <a href="https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits">Licence and use terms</a> · <a href="https://doi.org/10.5066/F7J38R2N">GMTED2010 dataset DOI</a>.</p>
+        </li>
+        <li id="inegi">
+          <h3>Mexico — INEGI continental relief</h3>
+          <p>Source: INEGI, Continental relief, 2016.<br>Fuente: INEGI, Relieve continental, 2016.</p>
+          <p>Términos de Libre Uso de la Información del INEGI.</p>
+          <p><a href="https://www.inegi.org.mx/temas/relieve/continental/">Source</a> · <a href="https://www.inegi.org.mx/inegi/terminos.html">Licence and use terms</a>.</p>
+        </li>
+        <li id="kartverket">
+          <h3>Norway — Kartverket Digital Terrain Model</h3>
+          <p>© Kartverket.</p>
+          <p>Creative Commons Attribution 4.0 International (CC BY 4.0).</p>
+          <p><a href="https://www.kartverket.no/en/api-and-data/terms-of-use">Source</a> · <a href="https://creativecommons.org/licenses/by/4.0/">Licence and use terms</a>.</p>
+        </li>
+        <li id="linz">
+          <h3>New Zealand — NZ 8m Digital Elevation Model (2012)</h3>
+          <p>Copyright 2011 Crown copyright (c) Land Information New Zealand and the New Zealand Government (All rights reserved).<br>Source: Land Information New Zealand; model originally created by Geographx from LINZ Topo50 contours.</p>
+          <p>Tilezen's legacy notice identifies Creative Commons Attribution 3.0 New Zealand (CC BY 3.0 NZ). The current LINZ catalogue lists CC BY 4.0. LINZ describes this model as suitable for cartographic visualization only and unsuitable for terrain analysis. Do not rely on it for terrain clearance or obstacle avoidance.</p>
+          <p><a href="https://data.linz.govt.nz/layer/51768-nz-8m-digital-elevation-model-2012/">Source</a> · <a href="https://creativecommons.org/licenses/by/3.0/nz/">Licence and use terms</a> · <a href="https://creativecommons.org/licenses/by/4.0/">Current catalogue licence</a>.</p>
+        </li>
+        <li id="srtm">
+          <h3>Global land — NASA / NGA / USGS SRTM</h3>
+          <p>SRTM data courtesy of the U.S. Geological Survey. Shuttle Radar Topography Mission: NASA / NGA.</p>
+          <p>Publicly released government elevation data. Original U.S. Government material is not subject to copyright protection within the United States; applicable rights outside the United States are retained.</p>
+          <p><a href="https://www.usgs.gov/centers/eros/science/usgs-eros-archive-digital-elevation-shuttle-radar-topography-mission-srtm">Source</a> · <a href="https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits">Licence and use terms</a> · <a href="https://www.earthdata.nasa.gov/engage/open-data-services-software/data-use-policy">NASA data-use policy</a>.</p>
+        </li>
+      </ol>
+      <h2>Using these materials</h2>
+      <p>When sharing data or derived material, retain the notices, credits, links and identification of changes required by the applicable source licences. Those licences and their disclaimers continue to apply to offline copies. AirHorizon’s processing is independent of the source providers. Attribution does not imply their endorsement. The app provides its rendered terrain as is, without a warranty of accuracy, completeness, currency or suitability for flight decisions.</p>
+      <p><a href="terms-of-service.html">AirHorizon Terms of Service</a> · <a href="privacy.html">AirHorizon Privacy Policy</a></p>
+    </article>
+  </main>
+</body>
+</html>
