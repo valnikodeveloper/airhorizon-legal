@@ -324,7 +324,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--muted);f
   <div class="hero-demo">
     <div class="phone-frame">
       <video id="synthetic-vision" src="assets/synthetic-vision.mp4" poster="assets/synthetic-vision.jpg"
-             width="664" height="1438" controls muted loop playsinline preload="metadata"
+             width="664" height="1438" controls autoplay muted loop playsinline
              aria-label="Synthetic Vision demo showing 3D terrain beneath the flight instruments"></video>
       <img src="assets/phone-frame.png" alt="" width="800" height="1640" aria-hidden="true" />
     </div>
@@ -343,7 +343,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--muted);f
   <div class="hero-demo">
     <div class="phone-frame">
       <video id="classic-hud" src="assets/classic-hud.mp4" poster="assets/classic-hud.jpg"
-             width="664" height="1438" controls muted loop playsinline preload="none"
+             width="664" height="1438" controls autoplay muted loop playsinline
              aria-label="Classic HUD demo showing the artificial horizon, ground speed, altitude and variometer"></video>
       <img src="assets/phone-frame.png" alt="" width="800" height="1640" aria-hidden="true" />
     </div>
@@ -797,7 +797,7 @@ LogToFile=0</code></pre>
   document.getElementById('year').textContent = new Date().getFullYear();
 
   const demos = document.querySelectorAll('.hero-demo video');
-  demos.forEach(function (video, index) {
+  demos.forEach(function (video) {
     const controls = video.closest('.hero-demo').querySelector('.demo-controls');
     const play = controls.querySelector('[data-play]');
     const sound = controls.querySelector('[data-sound]');
@@ -808,10 +808,7 @@ LogToFile=0</code></pre>
     function start() {
       video.play().catch(syncControls);
     }
-    video.addEventListener('play', function () {
-      demos.forEach(function (other) { if (other !== video) other.pause(); });
-      syncControls();
-    });
+    video.addEventListener('play', syncControls);
     video.addEventListener('pause', syncControls);
     video.addEventListener('volumechange', syncControls);
     play.addEventListener('click', function () { if (video.paused) start(); else video.pause(); });
@@ -819,6 +816,7 @@ LogToFile=0</code></pre>
       const enable = video.muted || video.volume === 0;
       video.muted = !enable;
       if (enable) {
+        demos.forEach(function (other) { if (other !== video) other.muted = true; });
         video.volume = 1;
         if (video.paused) start();
       }
@@ -826,7 +824,6 @@ LogToFile=0</code></pre>
     controls.hidden = false;
     video.controls = false;
     syncControls();
-    if (index === 0 && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) start();
   });
 
   // Links to a setup guide must also reveal it if the visitor collapsed it.
