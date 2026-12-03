@@ -368,7 +368,7 @@ def forward(args):
         state['state'] = 'listening'
         save_status(args.status, state)
         print(f"Condor UDP: {state['listen']} -> {state['destination']}", flush=True)
-        print('Keep this Terminal window open. ChatGPT can be closed. Stop with Control-C.', flush=True)
+        print('Keep this Terminal window open. Stop with Control-C.', flush=True)
         print('This relay never changes UDP.ini. Waiting for simulator packets...', flush=True)
         try:
             while True:
