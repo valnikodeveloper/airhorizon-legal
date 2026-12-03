@@ -12,6 +12,7 @@ Map and terrain data credits: https://airhorizon.app/map-data-credits.html
 ## Main capabilities
 
 - Real-time pitch and roll artificial horizon.
+- AirHorizon Pro adds Synthetic Vision with 3D terrain and downloadable offline areas.
 - Heading tape with one-tap markers and off-screen marker cues.
 - Ground-speed and altitude tapes.
 - Flight director guidance in Director Mode when supported X-Plane data is available. Condor 3 does not provide these commands.
@@ -27,13 +28,14 @@ Map and terrain data credits: https://airhorizon.app/map-data-credits.html
 ## External telemetry
 
 - Tested on iOS and iPadOS with X-Plane 11 and X-Plane 12, and on iOS with Condor 3. All simulators ran on macOS; Condor 3 ran through CrossOver.
+- On a Mac, connect over USB with Personal Hotspot and use the Router address of the device’s USB network service. Over Wi-Fi, use the device’s Wi-Fi IP on the same local network.
 - Receives standard X-Plane DATA packets over UDP on local network port 49000.
 - Does not require an X-Plane plugin or additional desktop software.
 - Uses X-Plane data rows 3, 4, 17, 20, and 108 for speed, variometer, attitude, altitude, and flight-director information.
 
 ### Condor 3 setup
 
-- Receives Condor 3 Generic UDP output on port 49000; NMEA is a separate feature.
+- Receives Condor 3 Generic UDP instrument output on port 49000. For Synthetic Vision, the AirHorizon Condor relay combines Generic UDP and NMEA from the same flight.
 - Close Condor, edit Settings/UDP.ini, set Enabled=1, Host to the receiving device IP, and Port=49000.
 - Use SendIntervalMs=50, ExtendedData=0, ExtendedData1=0, and LogToFile=0. Save, restart Condor and start a flight.
 - Receives pitch, bank, compass heading, altitude, horizontal ground speed and variometer data.

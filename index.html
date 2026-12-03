@@ -128,6 +128,11 @@ header{
 }
 .phone-frame img{position:relative;z-index:1;width:100%;height:auto;pointer-events:none}
 .hero-demo{min-width:0;text-align:center}
+@media(max-width:899px){
+  .hero:first-of-type .hero-demo{order:-1}
+  .phone-frame{max-width:min(340px,31svh)}
+}
+.demo-title{font-size:clamp(1.8rem,4vw,2.8rem)}
 .demo-controls{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:16px}
 .demo-controls[hidden]{display:none}
 .demo-toggle{
@@ -304,13 +309,11 @@ footer{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--muted);f
   <div>
     <span class="eyebrow">Free on the App Store</span>
     <h1>AirHorizon: Attitude Indicator App</h1>
-    <p class="hero-sub">Your pocket flight reference</p>
+    <p class="hero-sub">Synthetic Vision in AirHorizon Pro</p>
     <p class="lead">
-      Explore pitch and roll on an artificial horizon powered by your iPhone or iPad's sensors.
-      AirHorizon brings flight readings together in a clear head-up display for supplementary
-      observation and reference, in portrait or landscape.
+      Watch the HUD follow a bank through a canyon. Synthetic Vision shows the terrain beneath the pitch ladder
+      as the aircraft turns. Download an area in advance to see its terrain offline.
     </p>
-    <p class="lead">Add heading, ground speed, altitude and the <a href="#variometer">visual and audio variometer</a> with AirHorizon Pro.</p>
     <p class="hero-meta">For reference only. Use aircraft instruments for flight decisions; do not rely on the phone as a backup.</p>
     <div class="hero-actions">
       <a class="btn" href="https://apps.apple.com/app/apple-store/id1532431166?pt=119355156&amp;mt=8&amp;ct=landing_hero">Download on the App Store</a>
@@ -320,14 +323,33 @@ footer{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--muted);f
   </div>
   <div class="hero-demo">
     <div class="phone-frame">
-      <video id="hero-video" src="assets/hero.mp4" poster="assets/hero-poster.jpg"
-             width="724" height="1574" autoplay muted loop playsinline preload="metadata"
-             aria-label="AirHorizon demo showing live pitch, roll, heading, ground speed and altitude"></video>
+      <video id="synthetic-vision" src="assets/synthetic-vision.mp4" poster="assets/synthetic-vision.jpg"
+             width="664" height="1438" controls muted loop playsinline preload="metadata"
+             aria-label="Synthetic Vision demo showing 3D terrain beneath the flight instruments"></video>
       <img src="assets/phone-frame.png" alt="" width="800" height="1640" aria-hidden="true" />
     </div>
-    <div class="demo-controls" id="demo-controls" hidden>
-      <button class="demo-toggle" id="demo-toggle" type="button" aria-controls="hero-video">Play demo</button>
-      <button class="demo-toggle" id="demo-sound" type="button" aria-controls="hero-video">Turn sound on</button>
+    <div class="demo-controls" hidden>
+      <button class="demo-toggle" data-play type="button" aria-controls="synthetic-vision">Play demo</button>
+      <button class="demo-toggle" data-sound type="button" aria-controls="synthetic-vision">Turn sound on</button>
+    </div>
+  </div>
+</section>
+
+<section class="wrap hero" aria-labelledby="classic-title">
+  <div>
+    <h2 class="demo-title" id="classic-title">The classic flight display</h2>
+    <p class="lead">Follow pitch and roll on the artificial horizon. The speed and altitude tapes show ground speed and altitude, while the variometer shows how quickly the aircraft climbs or descends.</p>
+  </div>
+  <div class="hero-demo">
+    <div class="phone-frame">
+      <video id="classic-hud" src="assets/classic-hud.mp4" poster="assets/classic-hud.jpg"
+             width="664" height="1438" controls muted loop playsinline preload="none"
+             aria-label="Classic HUD demo showing the artificial horizon, ground speed, altitude and variometer"></video>
+      <img src="assets/phone-frame.png" alt="" width="800" height="1640" aria-hidden="true" />
+    </div>
+    <div class="demo-controls" hidden>
+      <button class="demo-toggle" data-play type="button" aria-controls="classic-hud">Play demo</button>
+      <button class="demo-toggle" data-sound type="button" aria-controls="classic-hud">Turn sound on</button>
     </div>
   </div>
 </section>
@@ -421,6 +443,9 @@ footer{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--muted);f
   <h2>See it in the cockpit</h2>
   <p class="lead">Swipe through the display modes.</p>
   <div class="shots" style="margin-top:26px">
+    <figure><img src="assets/iphone-terrain.webp" alt="3D terrain behind the iPhone flight instruments" width="620" height="1348" loading="lazy" /><figcaption>Synthetic Vision</figcaption></figure>
+    <figure><img src="assets/iphone-offline-map.webp" alt="Map picker on iPhone with an area selected for download" width="620" height="1348" loading="lazy" /><figcaption>Offline maps</figcaption></figure>
+    <figure><img src="assets/iphone-telemetry.webp" alt="Landscape iPhone showing simulator telemetry over terrain" width="620" height="1348" loading="lazy" /><figcaption>Live flight telemetry</figcaption></figure>
     <figure><img src="assets/shot-1.webp?v=62ec09afa7" alt="AirHorizon on iPhone showing pitch, roll, ground speed, altitude and variometer" width="620" height="1344" loading="lazy" /><figcaption>Pitch, roll, speed, altitude &amp; variometer</figcaption></figure>
     <figure><img src="assets/shot-2.webp?v=2cd73af460" alt="AirHorizon heading tape with a marked heading reference" width="620" height="1344" loading="lazy" /><figcaption>Heading tape &amp; markers</figcaption></figure>
     <figure><img src="assets/shot-3.webp?v=95fb688e28" alt="AirHorizon on iPhone displaying external flight telemetry, tested with X-Plane 11, X-Plane 12 and Condor 3" width="620" height="1344" loading="lazy" /><figcaption>Live flight telemetry</figcaption></figure>
@@ -442,6 +467,9 @@ footer{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--muted);f
   </p>
 
   <div class="grid cols-3" style="margin-top:26px">
+    <figure class="ipad-shot"><img src="assets/ipad-terrain.webp" alt="iPad showing the pitch ladder over 3D terrain" width="900" height="1201" loading="lazy" /><figcaption>Synthetic Vision</figcaption></figure>
+    <figure class="ipad-shot"><img src="assets/ipad-instruments.webp" alt="iPad showing the artificial horizon, speed and altitude tapes and variometer" width="900" height="1201" loading="lazy" /><figcaption>Real-time pitch and roll</figcaption></figure>
+    <figure class="ipad-shot"><img src="assets/ipad-telemetry.webp" alt="Landscape iPad displaying simulator telemetry over terrain" width="900" height="1201" loading="lazy" /><figcaption>Live flight telemetry</figcaption></figure>
     <figure class="ipad-shot">
       <img src="assets/ipad-1.webp?v=09f70c814a" alt="AirHorizon on iPad showing pitch, roll, speed, altitude and variometer" width="900" height="1201" loading="lazy" />
       <figcaption>Pitch, roll, speed, altitude and variometer</figcaption>
@@ -558,9 +586,8 @@ footer{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--muted);f
 
   <div class="steps" style="margin-top:26px">
     <div class="step">
-      <h3>Join the same network</h3>
-      <p>Connect your iPhone or iPad and the simulator computer to the same local network. Find the device IP in
-      <strong>Settings › Wi-Fi › current network info › IP Address</strong>.</p>
+      <h3>Choose USB or Wi-Fi</h3>
+      <p>For a Mac and a device with Personal Hotspot, use the <a href="#usb-setup">USB setup</a> for a steadier connection. For Wi-Fi, join the same local network and copy the device’s <strong>Settings › Wi-Fi › ⓘ › IP Address</strong>.</p>
     </div>
     <div class="step">
       <h3>Set up your simulator</h3>
@@ -574,6 +601,13 @@ footer{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--muted);f
       For the variometer, also turn on <strong>Show Variometer</strong>.</p>
     </div>
   </div>
+
+  <details class="setup-guide" id="usb-setup" open>
+    <summary>USB from a Mac (recommended)</summary>
+    <p>On an iPhone or iPad with Personal Hotspot, open <strong>Settings › Personal Hotspot</strong> and enable <strong>Allow Others to Join</strong>. Unlock the device, connect it to the Mac with a USB data cable and tap <strong>Trust</strong> if prompted. Downloads, including offline maps, can use cellular data if the device or Mac uses the hotspot for internet access.</p>
+    <p>On the Mac, open <strong>System Settings › Network</strong> and select the USB service named for your iPhone or iPad. Once connected, copy <strong>Router</strong> under <strong>Details › TCP/IP</strong>. This is the simulator’s UDP destination over the cable. If the service stays disconnected, unlock the device, reconnect it and turn off <strong>Disable Unless Needed</strong> if enabled.</p>
+    <p>On an iPad without Personal Hotspot, use the Wi-Fi steps above.</p>
+  </details>
 
   <details class="setup-guide" id="xplane-setup" open>
     <summary>X-Plane 11 &amp; X-Plane 12</summary>
@@ -597,6 +631,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--muted);f
     <p>Row <code>4</code> is required for the variometer even when the other tapes already work.
     Enable Director Mode only when flight-director data is being sent. Some X-Plane versions expose
     similar flight-director data under a nearby row number.</p>
+    <p>For 3D terrain, enable <strong>Network via UDP</strong> for rows <strong>17</strong> (attitude and heading) and <strong>20</strong> (position and altitude). In AirHorizon Pro, choose <strong>External</strong> for Pitch, Roll, Heading and Altitude. Then enable <strong>Settings › Synthetic Vision › Synthetic View</strong>. The terrain view pauses if the sources are mixed or required data stops arriving.</p>
   </details>
 
   <details class="setup-guide" id="condor-setup" open>
@@ -620,7 +655,17 @@ LogToFile=0</code></pre>
     <p>The HUD receives pitch, bank, compass heading, altitude, ground speed and variometer data.
     The speed tape shows <strong>horizontal ground speed</strong>, which can differ from Condor's airspeed indicator.
     AirHorizon converts Condor's pitch and bank from radians and altitude from meters.</p>
+    <p>For Synthetic Vision in CrossOver, send Generic UDP to <code>127.0.0.1:49000</code> and forward it to the device using the <a href="assets/condor-relay.py" download>AirHorizon Condor relay</a>. From the download folder, run the following command with your device’s destination IP in place of <code>DEVICE_IP</code>.</p>
+    <pre><code>python3 condor-relay.py --host DEVICE_IP --nmea-pty "$HOME/condor-nmea"</code></pre>
+    <p>In the Condor CrossOver bottle, open <code>regedit</code>. Under <code>HKEY_LOCAL_MACHINE\Software\Wine\Ports</code>, add a string named for an unused COM port and set its value to the absolute serial link path printed by the relay. Keep the relay running and restart the bottle if the port is missing. In <strong>Condor Setup › Options › NMEA output</strong>, enable that port. Use both feeds from the same flight with PDA enabled. Check the relay for a fresh GGA fix and an LXWP0 nose heading.</p>
+    <p>Align the glider with a runway of known true bearing. Subtract the reported nose heading from that bearing and enter the signed correction in the running relay, including <code>0</code> if they agree. Select External for Pitch, Roll, Heading and Altitude in AirHorizon and turn on Synthetic View.</p>
     <p><strong>Leave Director Mode off:</strong> Condor does not supply X-Plane flight-director commands.</p>
+  </details>
+
+  <details class="setup-guide">
+    <summary>Offline terrain, map position and proximity alerts</summary>
+    <p>Enable <strong>Use External for Map Position</strong> to center the area picker on the simulated aircraft. In <strong>Synthetic Vision › Offline Terrain › Choose Area</strong>, download the area around your airfield and wait for <strong>Saved on this device</strong>. Keep the local connection to the simulator during the flight.</p>
+    <p>For simulator terrain alerts, enable <strong>Synthetic View</strong>, <strong>Use External for Terrain Awareness</strong> and <strong>Terrain Proximity Indicator</strong>. Voice warnings are optional. The simulator must supply position and altitude. Each HUD instrument keeps its own source.</p>
   </details>
 
   <p class="setup-note">
@@ -672,7 +717,7 @@ LogToFile=0</code></pre>
     </details>
     <details>
       <summary>Do I need to install a simulator plugin?</summary>
-      <p>No simulator plugin is required for these setups. Use the built-in UDP data output in X-Plane or the Generic UDP output configured in Condor 3’s Settings/UDP.ini.</p>
+      <p>X-Plane uses its built-in Data Output. Condor 3 uses Generic UDP for the instruments. For Synthetic Vision with Condor 3, use the AirHorizon relay to combine Generic UDP and NMEA from the same flight.</p>
     </details>
     <details>
       <summary>Which port and X-Plane data rows does it use?</summary>
@@ -704,7 +749,7 @@ LogToFile=0</code></pre>
     </details>
     <details>
       <summary>Data does not appear after setup. What should I check?</summary>
-      <p>Check the device IP, port 49000, Local Network permission and that both devices are on the same local network. In X-Plane, tick Network via UDP for each required row. In Condor, check Enabled=1 in UDP.ini and start a flight. VPNs, guest Wi-Fi and router client isolation can block local UDP traffic.</p>
+      <p>Check port 49000 and Local Network permission. Over USB, use the Router address of the connected device’s USB service on the Mac. Over Wi-Fi, use the device’s Wi-Fi IP and join the same local network. In X-Plane, tick Network via UDP for each required row. In Condor, check Enabled=1 in UDP.ini and start a flight. VPNs, guest Wi-Fi and router client isolation can block local UDP traffic.</p>
     </details>
     <p style="color:var(--muted);margin-top:22px">
       Still stuck, or want to suggest a feature?
@@ -751,43 +796,41 @@ LogToFile=0</code></pre>
 <script>
   document.getElementById('year').textContent = new Date().getFullYear();
 
-  // Start the demo muted and keep manual controls available if autoplay is blocked.
-  var demo = document.getElementById('hero-video');
-  var demoToggle = document.getElementById('demo-toggle');
-  var demoSound = document.getElementById('demo-sound');
-  demo.muted = true;
-  function updateDemoSound() {
-    demoSound.textContent = demo.muted || demo.volume === 0 ? 'Turn sound on' : 'Mute sound';
-  }
-  function updateDemoToggle() {
-    demoToggle.textContent = demo.paused ? 'Play demo' : 'Pause demo';
-  }
-  function playDemo() {
-    var playback = demo.play();
-    if (playback) playback.catch(updateDemoToggle);
-  }
-  document.getElementById('demo-controls').hidden = false;
-  demo.addEventListener('volumechange', updateDemoSound);
-  demoSound.addEventListener('click', function () {
-    if (demo.muted || demo.volume === 0) {
-      demo.muted = false;
-      demo.volume = 1;
-      if (demo.paused) playDemo();
-    } else {
-      demo.muted = true;
+  const demos = document.querySelectorAll('.hero-demo video');
+  demos.forEach(function (video, index) {
+    const controls = video.closest('.hero-demo').querySelector('.demo-controls');
+    const play = controls.querySelector('[data-play]');
+    const sound = controls.querySelector('[data-sound]');
+    function syncControls() {
+      play.textContent = video.paused ? 'Play demo' : 'Pause demo';
+      sound.textContent = video.muted || video.volume === 0 ? 'Turn sound on' : 'Mute sound';
     }
-    updateDemoSound();
+    function start() {
+      video.play().catch(syncControls);
+    }
+    video.addEventListener('play', function () {
+      demos.forEach(function (other) { if (other !== video) other.pause(); });
+      syncControls();
+    });
+    video.addEventListener('pause', syncControls);
+    video.addEventListener('volumechange', syncControls);
+    play.addEventListener('click', function () { if (video.paused) start(); else video.pause(); });
+    sound.addEventListener('click', function () {
+      const enable = video.muted || video.volume === 0;
+      video.muted = !enable;
+      if (enable) {
+        video.volume = 1;
+        if (video.paused) start();
+      }
+    });
+    controls.hidden = false;
+    video.controls = false;
+    syncControls();
+    if (index === 0 && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) start();
   });
-  demo.addEventListener('play', updateDemoToggle);
-  demo.addEventListener('pause', updateDemoToggle);
-  demoToggle.addEventListener('click', function () {
-    if (demo.paused) playDemo(); else demo.pause();
-  });
-  updateDemoToggle();
-  playDemo();
 
   // Links to a setup guide must also reveal it if the visitor collapsed it.
-  document.querySelectorAll('a[href="#xplane-setup"], a[href="#condor-setup"]').forEach(function (link) {
+  document.querySelectorAll('a[href="#usb-setup"], a[href="#xplane-setup"], a[href="#condor-setup"]').forEach(function (link) {
     link.addEventListener('click', function () {
       document.querySelector(link.getAttribute('href')).open = true;
     });
@@ -823,6 +866,8 @@ LogToFile=0</code></pre>
       "downloadUrl": "https://apps.apple.com/app/id1532431166",
       "installUrl": "https://apps.apple.com/app/id1532431166",
       "screenshot": [
+        "https://airhorizon.app/assets/iphone-terrain.webp",
+        "https://airhorizon.app/assets/ipad-terrain.webp",
         "https://airhorizon.app/assets/shot-1.webp?v=62ec09afa7",
         "https://airhorizon.app/assets/shot-3.webp?v=95fb688e28",
         "https://airhorizon.app/assets/ipad-1.webp?v=09f70c814a",
@@ -908,7 +953,7 @@ LogToFile=0</code></pre>
           "name": "Do I need to install a simulator plugin?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No simulator plugin is required for these setups. Use the built-in UDP data output in X-Plane or the Generic UDP output configured in Condor 3’s Settings/UDP.ini."
+            "text": "X-Plane uses its built-in Data Output. Condor 3 uses Generic UDP for the instruments. For Synthetic Vision with Condor 3, use the AirHorizon relay to combine Generic UDP and NMEA from the same flight."
           }
         },
         {
@@ -972,7 +1017,7 @@ LogToFile=0</code></pre>
           "name": "Data does not appear after setup. What should I check?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Check the device IP, port 49000, Local Network permission and that both devices are on the same local network. In X-Plane, tick Network via UDP for each required row. In Condor, check Enabled=1 in UDP.ini and start a flight. VPNs, guest Wi-Fi and router client isolation can block local UDP traffic."
+            "text": "Check port 49000 and Local Network permission. Over USB, use the Router address of the connected device’s USB service on the Mac. Over Wi-Fi, use the device’s Wi-Fi IP and join the same local network. In X-Plane, tick Network via UDP for each required row. In Condor, check Enabled=1 in UDP.ini and start a flight. VPNs, guest Wi-Fi and router client isolation can block local UDP traffic."
           }
         }
       ]

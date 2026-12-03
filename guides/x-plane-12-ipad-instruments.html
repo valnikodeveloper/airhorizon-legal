@@ -39,7 +39,7 @@
           <h1>Give your X-Plane 12 instruments their own screen.</h1>
           <p class="intro">Look around the cockpit. Switch to an outside view. Keep pitch, roll, speed and altitude in sight on the iPad beside you.</p>
           <p>AirHorizon receives flight data from X-Plane and draws it as a HUD on your iPad or iPhone. Here’s how to connect the two, and how to tell when the readings are coming through.</p>
-          <p class="byline">By Valerii Nikolaev, AirHorizon developer<br /><time datetime="2026-10-14">October 14, 2026</time></p>
+          <p class="byline">By Valerii Nikolaev, AirHorizon developer<br />Updated <time datetime="2026-12-03">December 3, 2026</time></p>
           <a class="text-link" href="#before-you-start">Let’s connect it <span aria-hidden="true">↓</span></a>
         </div>
         <figure class="demo">
@@ -76,7 +76,7 @@
                 <li>X-Plane 12 on your computer.</li>
                 <li>An iPad or iPhone with iPadOS / iOS 18.1 or later.</li>
                 <li><strong>AirHorizon Pro</strong> for external simulator telemetry. The app is free to download; this connection is a Pro feature.</li>
-                <li>Both devices connected to the same local network. The computer may use Ethernet while the iPad uses Wi-Fi.</li>
+                <li>A USB data cable for a Mac and a device with Personal Hotspot, or a shared local network for Wi-Fi.</li>
               </ul>
               <p>No X-Plane plugin is required. The setup described here has been tested with X-Plane 12 on macOS and AirHorizon on iPhone and iPad.</p>
             </div>
@@ -84,8 +84,11 @@
           <section id="network">
             <p class="step-label">Step 01</p>
             <h2>Tell X-Plane where your iPad is</h2>
-            <p>On the iPad, open <strong>Settings → Wi-Fi</strong>, tap the information button beside your connected network, and find <strong>IP Address</strong>. On iPhone, follow the same steps.</p>
-            <p>That is the destination for the readings. Use the tablet’s address, not the computer’s address or the router address.</p>
+            <h3>USB from a Mac (recommended)</h3>
+            <p>On an iPhone or iPad with Personal Hotspot, open <strong>Settings › Personal Hotspot</strong> and enable <strong>Allow Others to Join</strong>. Unlock the device, connect it to the Mac with a USB data cable and tap <strong>Trust</strong> if prompted. Downloads, including offline maps, can use cellular data if the device or Mac uses the hotspot for internet access.</p>
+            <p>On the Mac, open <strong>System Settings › Network</strong> and select the USB service named for your iPhone or iPad. Once connected, copy <strong>Router</strong> under <strong>Details › TCP/IP</strong>. This is the simulator’s UDP destination over the cable. If the service stays disconnected, unlock the device, reconnect it and turn off <strong>Disable Unless Needed</strong> if enabled.</p>
+            <h3>Wi-Fi</h3>
+            <p>Connect your iPhone or iPad and simulator computer to the same local network. Open <strong>Settings → Wi-Fi</strong> on the device, tap the information button beside the connected network and copy <strong>IP Address</strong>. Use this method on an iPad without Personal Hotspot.</p>
             <div class="connection" aria-label="Connection: X-Plane sends readings over your local network to AirHorizon on port 49000">
               <div><strong>X-Plane 12</strong><span>Your computer</span></div>
               <span class="connection-arrow" aria-hidden="true">→</span>
@@ -118,6 +121,7 @@
             <h2>Switch AirHorizon to the simulator</h2>
             <p>Open AirHorizon and allow <strong>Local Network</strong> access when iOS asks. In the app, go to <strong>Settings → External Source</strong> and enable <strong>Use External for All</strong>, or select only the signals you want from X-Plane.</p>
             <p>For vertical speed, also enable <strong>Show Variometer</strong> under <strong>Settings → Variometer</strong>. If you select sources individually, turn on <strong>Use External for Variometer</strong> as well.</p>
+            <p>For 3D terrain, enable <strong>Network via UDP</strong> for rows <strong>17</strong> (attitude and heading) and <strong>20</strong> (position and altitude). In AirHorizon Pro, choose <strong>External</strong> for Pitch, Roll, Heading and Altitude. Then enable <strong>Settings › Synthetic Vision › Synthetic View</strong>. The terrain view pauses if the sources are mixed or required data stops arriving.</p>
             <p>Start or resume a flight in X-Plane, then return to AirHorizon’s instrument screen.</p>
           </section>
           <section id="first-flight">
@@ -189,7 +193,7 @@
       "description": "Set up an iPad or iPhone as an AirHorizon instrument display for X-Plane 12.",
       "mainEntityOfPage": "https://airhorizon.app/guides/x-plane-12-ipad-instruments.html",
       "datePublished": "2026-10-14",
-      "dateModified": "2026-10-14",
+      "dateModified": "2026-12-03",
       "inLanguage": "en",
       "author": {
         "@type": "Person",
