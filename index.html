@@ -116,21 +116,11 @@ header{
 }
 .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 18px}
 .hero-meta{color:var(--muted);font-size:.9rem;margin:0}
-.phone-frame{
-  position:relative;margin-inline:auto;max-width:340px;width:100%;
-  aspect-ratio:800/1640;isolation:isolate;
-  filter:drop-shadow(0 22px 30px rgba(0,0,0,.45))
-}
-/* Screen coordinates match the transparent frame asset (800 × 1640). */
-.phone-frame video{
-  position:absolute;left:4.75%;top:2.012195%;width:90.5%;height:95.97561%;
-  border-radius:11.60221% / 5.336722%;object-fit:fill;background:#000
-}
-.phone-frame img{position:relative;z-index:1;width:100%;height:auto;pointer-events:none}
+.demo-phone{margin-inline:auto;max-width:340px;width:100%;height:auto}
 .hero-demo{min-width:0;text-align:center}
 @media(max-width:899px){
   .hero:first-of-type .hero-demo{order:-1}
-  .phone-frame{max-width:min(340px,31svh)}
+  .demo-phone{max-width:min(340px,31svh)}
 }
 .demo-title{font-size:clamp(1.8rem,4vw,2.8rem)}
 .demo-controls{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:16px}
@@ -322,12 +312,9 @@ footer{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--muted);f
     <p class="hero-meta">Free to download · iOS 18.1 or later · No account required</p>
   </div>
   <div class="hero-demo">
-    <div class="phone-frame">
-      <video id="synthetic-vision" src="assets/synthetic-vision.mp4" poster="assets/synthetic-vision.jpg"
-             width="664" height="1438" controls autoplay muted loop playsinline
-             aria-label="Synthetic Vision demo showing 3D terrain beneath the flight instruments"></video>
-      <img src="assets/phone-frame.png" alt="" width="800" height="1640" aria-hidden="true" />
-    </div>
+    <video class="demo-phone" id="synthetic-vision" src="assets/synthetic-vision.mp4?v=2" poster="assets/synthetic-vision.jpg?v=2"
+           width="756" height="1546" controls autoplay muted loop playsinline
+           aria-label="Synthetic Vision demo showing 3D terrain beneath the flight instruments"></video>
     <div class="demo-controls" hidden>
       <button class="demo-toggle" data-play type="button" aria-controls="synthetic-vision">Play demo</button>
       <button class="demo-toggle" data-sound type="button" aria-controls="synthetic-vision">Turn sound on</button>
@@ -341,12 +328,9 @@ footer{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--muted);f
     <p class="lead">Follow pitch and roll on the artificial horizon. The speed and altitude tapes show ground speed and altitude, while the variometer shows how quickly the aircraft climbs or descends.</p>
   </div>
   <div class="hero-demo">
-    <div class="phone-frame">
-      <video id="classic-hud" src="assets/classic-hud.mp4" poster="assets/classic-hud.jpg"
-             width="664" height="1438" controls autoplay muted loop playsinline
-             aria-label="Classic HUD demo showing the artificial horizon, ground speed, altitude and variometer"></video>
-      <img src="assets/phone-frame.png" alt="" width="800" height="1640" aria-hidden="true" />
-    </div>
+    <video class="demo-phone" id="classic-hud" src="assets/classic-hud.mp4?v=2" poster="assets/classic-hud.jpg?v=2"
+           width="756" height="1546" controls autoplay muted loop playsinline
+           aria-label="Classic HUD demo showing the artificial horizon, ground speed, altitude and variometer"></video>
     <div class="demo-controls" hidden>
       <button class="demo-toggle" data-play type="button" aria-controls="classic-hud">Play demo</button>
       <button class="demo-toggle" data-sound type="button" aria-controls="classic-hud">Turn sound on</button>
