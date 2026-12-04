@@ -94,6 +94,15 @@ header{
 .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 18px}
 .hero-meta{color:var(--muted);font-size:.9rem;margin:0}
 .demo-phone{margin-inline:auto;max-width:340px;width:100%;height:auto}
+.app-store-qr{display:none}
+@media(min-width:900px){
+  .app-store-qr{
+    display:inline-flex;align-items:center;gap:16px;margin-top:20px;
+    color:var(--muted);font-size:.9rem;line-height:1.45
+  }
+  .app-store-qr img{flex:none}
+  .app-store-qr span{max-width:22ch}
+}
 .hero-demo{min-width:0;text-align:center}
 @media(max-width:899px){
   .hero:first-of-type .hero-demo{order:-1}
