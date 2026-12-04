@@ -90,6 +90,8 @@ footer p{max-width:90ch;margin:0}
 .terrain-intro{padding:44px 0 30px;max-width:720px}
 .terrain-intro h1{max-width:22ch}
 .terrain-shot{margin:24px 0 0;max-width:280px}
+.terrain-progress-shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,225px),280px));gap:24px;margin:24px 0}
+.terrain-progress-shots .terrain-shot{margin:0}
 .terrain-shot img{width:100%;height:auto;border:1px solid var(--line);border-radius:14px}
 .guide-language{margin-left:auto}
 @media(min-width:681px){.top-nav .back-link+.guide-language{margin-left:0}}
