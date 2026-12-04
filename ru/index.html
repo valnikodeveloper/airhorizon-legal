@@ -1,0 +1,721 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Авиагоризонт для iPhone и iPad | AirHorizon</title>
+<meta name="description" content="Авиагоризонт для iPhone и iPad. Узнай, как читать тангаж, крен и другие показания, как настроить приложение и что учитывать при работе с датчиками устройства.">
+<link rel="canonical" href="https://airhorizon.app/ru/">
+<link rel="alternate" hreflang="en" href="https://airhorizon.app/">
+<link rel="alternate" hreflang="fr" href="https://airhorizon.app/fr/">
+<link rel="alternate" hreflang="es" href="https://airhorizon.app/es/">
+<link rel="alternate" hreflang="ru" href="https://airhorizon.app/ru/" />
+<link rel="alternate" hreflang="x-default" href="https://airhorizon.app/">
+<meta name="theme-color" content="#0a0e13">
+
+<!-- Smart App Banner: shows an install strip when the page is opened in Safari on iOS -->
+<meta name="apple-itunes-app" content="app-id=1532431166">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AirHorizon">
+<meta property="og:title" content="Авиагоризонт для iPhone и iPad | AirHorizon">
+<meta property="og:description" content="Авиагоризонт для iPhone и iPad. Узнай, как читать тангаж, крен и другие показания, как настроить приложение и что учитывать при работе с датчиками устройства.">
+<meta property="og:url" content="https://airhorizon.app/ru/">
+<meta property="og:image" content="https://airhorizon.app/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Авиагоризонт для iPhone и iPad | AirHorizon">
+<meta name="twitter:description" content="Авиагоризонт для iPhone и iPad. Узнай, как читать тангаж, крен и другие показания, как настроить приложение и что учитывать при работе с датчиками устройства.">
+<meta name="twitter:image" content="https://airhorizon.app/assets/og.jpg">
+
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
+<link rel="apple-touch-icon" href="../assets/icon-180.png">
+
+<link rel="stylesheet" href="../assets/landing.css">
+<link rel="stylesheet" href="../assets/languages.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top">
+      <img src="../assets/icon-180.png" alt="Значок приложения AirHorizon" width="28" height="28">
+      AirHorizon
+    </a>
+    <nav class="nav-links">
+      <a href="#features">Возможности</a>
+      <a href="#ipad">iPad</a>
+      <a href="#videos">В деле</a>
+      <a href="#guides">Гайды</a>
+      <a href="blog/index.html">Блог</a>
+      <a href="#simulator">Симуляторы</a>
+      <a href="#faq">Вопросы</a>
+    </nav>
+    <details class="site-language">
+      <summary aria-label="Выбрать язык (русский)">RU</summary>
+      <div class="site-language-options">
+        <a href="../index.html" lang="en" hreflang="en">English</a>
+        <a href="../fr/index.html" lang="fr" hreflang="fr">Français</a>
+        <a href="../es/index.html" lang="es" hreflang="es">Español</a>
+        <a href="index.html" lang="ru" hreflang="ru" aria-current="page">Русский</a>
+      </div>
+    </details>
+    <a class="btn small cta" href="https://apps.apple.com/app/apple-store/id1532431166?pt=119355156&amp;mt=8&amp;ct=landing_header">В App Store</a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============ HERO ============ -->
+<section class="wrap hero">
+  <div>
+    <span class="eyebrow">Бесплатно в App Store</span>
+    <h1>AirHorizon — авиагоризонт для iPhone и iPad</h1>
+    <p class="hero-sub">Синтетическое зрение в AirHorizon Pro</p>
+    <p class="lead">
+      Посмотри, как меняется крен на HUD, когда самолёт поворачивает в каньоне. За шкалой тангажа виден рельеф. Скачай нужный район заранее, и рельеф будет доступен без интернета.
+    </p>
+    <p class="hero-meta">Только для справки. Принимай решения в полёте по бортовым приборам. Телефон нельзя использовать как резервный авиагоризонт.</p>
+    <div class="hero-actions">
+      <a class="btn" href="https://apps.apple.com/app/apple-store/id1532431166?pt=119355156&amp;mt=8&amp;ct=landing_hero">Скачать в App Store</a>
+      <a class="btn ghost" href="#features">Посмотреть возможности</a>
+    </div>
+    <p class="hero-meta">Бесплатная загрузка · iOS 18.1 и новее · Без регистрации</p>
+  </div>
+  <div class="hero-demo">
+    <video class="demo-phone" id="synthetic-vision" src="../assets/synthetic-vision.mp4?v=2" poster="../assets/synthetic-vision.jpg?v=2" width="756" height="1546" controls autoplay muted loop playsinline aria-label="Демонстрация синтетического зрения с трёхмерным рельефом за полётными приборами"></video>
+    <div class="demo-controls" hidden>
+      <button class="demo-toggle" data-play data-pause="Пауза" type="button" aria-controls="synthetic-vision">Смотреть</button>
+      <button class="demo-toggle" data-sound data-mute="Выключить звук" type="button" aria-controls="synthetic-vision">Включить звук</button>
+    </div>
+  </div>
+</section>
+
+<section class="wrap hero" aria-labelledby="classic-title">
+  <div>
+    <h2 class="demo-title" id="classic-title">Классический авиагоризонт</h2>
+    <p class="lead">Следи за тангажом и креном по авиагоризонту. На вертикальных шкалах видны путевая скорость и высота, а на вариометре — как быстро самолёт набирает высоту или снижается.</p>
+  </div>
+  <div class="hero-demo">
+    <video class="demo-phone" id="classic-hud" src="../assets/classic-hud.mp4?v=2" poster="../assets/classic-hud.jpg?v=2" width="756" height="1546" controls autoplay muted loop playsinline aria-label="Классический HUD с авиагоризонтом, путевой скоростью, высотой и вариометром"></video>
+    <div class="demo-controls" hidden>
+      <button class="demo-toggle" data-play data-pause="Пауза" type="button" aria-controls="classic-hud">Смотреть</button>
+      <button class="demo-toggle" data-sound data-mute="Выключить звук" type="button" aria-controls="classic-hud">Включить звук</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FEATURES ============ -->
+<section class="wrap" id="features">
+  <h2>Все приборы на одном экране</h2>
+  <p class="lead">Показания на HUD можно считать одним взглядом — днём, ночью и в движении.</p>
+  <div class="grid cols-3" style="margin-top:26px">
+    <div class="card">
+      <span class="ic" aria-hidden="true">🛩️</span>
+      <h3>Тангаж и крен в реальном времени</h3>
+      <p>Авиагоризонт реагирует на движение устройства. Когда оно установлено почти горизонтально, выполни выравнивание, чтобы задать исходное положение.</p>
+    </div>
+    <div class="card">
+      <span class="ic" aria-hidden="true">📈</span>
+      <h3>Шкалы скорости и высоты</h3>
+      <p>Путевая скорость и высота на вертикальных шкалах. Единицы можно менять. Высоту даёт GPS или барометр, если он есть в устройстве. Доступно в Pro.</p>
+    </div>
+    <div class="card">
+      <span class="ic" aria-hidden="true">🧭</span>
+      <h3>Шкала курса с метками</h3>
+      <p>Коснись шкалы, чтобы отметить нужный курс. Если метка уйдёт за край экрана, стрелка подскажет, с какой стороны её искать.</p>
+    </div>
+    <div class="card">
+      <span class="ic" aria-hidden="true">🌙</span>
+      <h3>Ночной режим HUD</h3>
+      <p>Приглушённая ночная палитра помогает сохранить темновую адаптацию. Контраст HUD и земли можно настроить отдельно.</p>
+    </div>
+    <div class="card">
+      <span class="ic" aria-hidden="true">📐</span>
+      <h3>Вариометр со звуком</h3>
+      <p>Смотри вертикальную скорость и при желании включи звуковые сигналы набора и снижения. Источником могут быть датчики устройства, X-Plane или Condor 3. <a href="#variometer">Подробнее о вариометре</a>.</p>
+    </div>
+    <div class="card">
+      <span class="ic" aria-hidden="true">✳️</span>
+      <h3>Директорный режим X-Plane</h3>
+      <p>Командные планки следуют сигналам директорного прибора X-Plane. Для Director Mode нужно включить передачу соответствующих данных в X-Plane. Condor 3 эти команды не передаёт.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STANDALONE ============ -->
+<section class="wrap">
+  <h2>Авиагоризонт на твоём iPhone или iPad</h2>
+  <p class="lead">
+    Авиагоризонт показывает тангаж — насколько поднят или опущен нос самолёта — и крен, то есть наклон влево или вправо. В AirHorizon рядом с горизонтом видны шкала курса, путевая скорость и высота.
+  </p>
+  <p class="lead">
+    <strong>В автономном режиме авиагоризонт реагирует на движение самого устройства.</strong> Наклони телефон и посмотри, как по данным датчиков движения сместится горизонт. Показания скорости и высоты зависят от доступных данных геолокации и датчиков. Попробовать этот режим можно без симулятора и отдельного приёмника.
+  </p>
+  <p class="lead"><a href="guides/iphone-attitude-indicator-in-flight.html">В гайде по авиагоризонту</a> разобраны настройка, показания приборов и ограничения датчиков телефона.</p>
+  <div class="grid cols-3" style="margin-top:26px">
+    <div class="card"><h3>Обработка на устройстве</h3><p>Данные датчиков обрабатываются на устройстве. Создавать аккаунт или регистрироваться в сервисе телеметрии не требуется.</p></div>
+    <div class="card"><h3>Вертикально и горизонтально</h3><p>Установи телефон как удобно и выполни калибровку, чтобы учесть угол крепления.</p></div>
+    <div class="card"><h3>iPhone и iPad</h3><p>Одно бесплатное приложение с интерфейсом для обоих устройств. <a href="#ipad">Посмотреть на iPad</a>.</p></div>
+  </div>
+</section>
+
+<!-- ============ VARIOMETER ============ -->
+<section class="wrap" id="variometer">
+  <span class="eyebrow">Вариометр · AirHorizon Pro</span>
+  <h2>Набор высоты и снижение видно и слышно</h2>
+  <p class="lead">Следи за вертикальной скоростью на HUD и при желании включи звуковые сигналы набора и снижения. Источник данных, единицы, чувствительность и отклик настраиваются в разделе Settings › Variometer.</p>
+  <div class="grid cols-3" style="margin-top:26px">
+    <div class="card">
+      <h3>Датчики устройства</h3>
+      <p>Вариометр использует данные движения и барометрическую высоту или высоту по GPS. В режиме Auto предпочтение отдаётся барометру. Если данные давления недоступны, включается GPS.</p>
+    </div>
+    <div class="card">
+      <h3>Внешние полётные данные</h3>
+      <p>Получай показания вариометра из X-Plane 11, X-Plane 12 или Condor 3 по локальной сети.
+      <a href="#simulator">Гайд по подключению</a>.</p>
+    </div>
+    <div class="card">
+      <h3>Звуковые сигналы</h3>
+      <p>Включи звук, чтобы слышать набор высоты и снижение. В этом режиме вариометр может продолжать работу при заблокированном экране и при открытом другом приложении, если позволяют разрешения и ограничения системы.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SCREENSHOTS ============ -->
+<section class="wrap">
+  <h2>Как это выглядит в кабине</h2>
+  <p class="lead">Листай, чтобы посмотреть разные режимы.</p>
+  <div class="shots" style="margin-top:26px">
+    <figure><img src="../assets/iphone-terrain.webp" alt="Трёхмерный рельеф за приборами на iPhone" width="620" height="1348" loading="lazy"><figcaption>Синтетическое зрение</figcaption></figure>
+    <figure><img src="../assets/iphone-offline-map.webp" alt="Выбор района для скачивания на карте на iPhone" width="620" height="1348" loading="lazy"><figcaption>Офлайн-карты</figcaption></figure>
+    <figure><img src="../assets/iphone-telemetry.webp" alt="Телеметрия симулятора поверх рельефа на iPhone в горизонтальной ориентации" width="620" height="1348" loading="lazy"><figcaption>Телеметрия в реальном времени</figcaption></figure>
+    <figure><img src="../assets/shot-1.webp?v=62ec09afa7" alt="AirHorizon на iPhone показывает тангаж, крен, путевую скорость, высоту и показания вариометра" width="620" height="1344" loading="lazy"><figcaption>Тангаж, крен, скорость, высота и вариометр</figcaption></figure>
+    <figure><img src="../assets/shot-2.webp?v=2cd73af460" alt="На шкале курса AirHorizon отмечен выбранный курс" width="620" height="1344" loading="lazy"><figcaption>Шкала курса и метки</figcaption></figure>
+    <figure><img src="../assets/shot-3.webp?v=95fb688e28" alt="AirHorizon на iPhone с внешней телеметрией. Режим проверен с X-Plane 11, X-Plane 12 и Condor 3" width="620" height="1344" loading="lazy"><figcaption>Телеметрия в реальном времени</figcaption></figure>
+    <figure><img src="../assets/shot-4.webp?v=82e590134e" alt="Ночная палитра HUD AirHorizon с регулируемым контрастом" width="620" height="1344" loading="lazy"><figcaption>Ночной режим HUD</figcaption></figure>
+    <figure><img src="../assets/shot-5.webp?v=8365347a6d" alt="Расширенная шкала тангажа на вертикальном экране iPhone" width="620" height="1344" loading="lazy"><figcaption>Настраиваемая шкала тангажа</figcaption></figure>
+    <figure><img src="../assets/shot-6.webp?v=f71494a9a6" alt="Стрелки AirHorizon указывают на метки за краем экрана" width="620" height="1344" loading="lazy"><figcaption>Указатели меток за краем экрана</figcaption></figure>
+  </div>
+</section>
+
+<!-- ============ IPAD ============ -->
+<section class="wrap" id="ipad">
+  <span class="eyebrow">iPad</span>
+  <h2>Те же приборы на большом экране</h2>
+  <p class="lead">
+    AirHorizon — универсальное приложение для iPhone и iPad. Достаточно скачать его один раз. На iPad у горизонта, шкал тангажа, скорости и высоты больше места. Показания легче читать издалека — например, когда планшет стоит на столе рядом с твоим авиасимулятором.
+  </p>
+
+  <div class="grid cols-3" style="margin-top:26px">
+    <figure class="ipad-shot"><img src="../assets/ipad-terrain.webp" alt="Шкала тангажа на фоне трёхмерного рельефа на iPad" width="900" height="1201" loading="lazy"><figcaption>Синтетическое зрение</figcaption></figure>
+    <figure class="ipad-shot"><img src="../assets/ipad-instruments.webp" alt="Авиагоризонт, шкалы скорости и высоты и вариометр на iPad" width="900" height="1201" loading="lazy"><figcaption>Тангаж и крен в реальном времени</figcaption></figure>
+    <figure class="ipad-shot"><img src="../assets/ipad-telemetry.webp" alt="Телеметрия симулятора на фоне рельефа на iPad в горизонтальной ориентации" width="900" height="1201" loading="lazy"><figcaption>Телеметрия в реальном времени</figcaption></figure>
+    <figure class="ipad-shot">
+      <img src="../assets/ipad-1.webp?v=09f70c814a" alt="AirHorizon на iPad показывает тангаж, крен, скорость, высоту и показания вариометра" width="900" height="1201" loading="lazy">
+      <figcaption>Тангаж, крен, скорость, высота и вариометр</figcaption>
+    </figure>
+    <figure class="ipad-shot">
+      <img src="../assets/ipad-2.webp?v=0385fe4828" alt="Внешняя полётная телеметрия в AirHorizon на iPad" width="900" height="1201" loading="lazy">
+      <figcaption>Телеметрия в реальном времени</figcaption>
+    </figure>
+    <figure class="ipad-shot">
+      <img src="../assets/ipad-3.webp?v=1b6ad96cd8" alt="Ночной режим HUD в AirHorizon на iPad" width="900" height="1201" loading="lazy">
+      <figcaption>Ночная палитра для тёмной кабины</figcaption>
+    </figure>
+    <figure class="ipad-shot">
+      <img src="../assets/ipad-4.webp?v=b2434d74d0" alt="Расширенная шкала тангажа на вертикальном экране iPad" width="900" height="1201" loading="lazy">
+      <figcaption>Ширина шкалы тангажа под большой экран</figcaption>
+    </figure>
+    <figure class="ipad-shot">
+      <img src="../assets/ipad-5.webp?v=7430d6964a" alt="AirHorizon на iPad с меткой на шкале курса" width="900" height="1201" loading="lazy">
+      <figcaption>Метки курса одним касанием</figcaption>
+    </figure>
+    <figure class="ipad-shot">
+      <img src="../assets/ipad-6.webp?v=605bc4faf6" alt="Указатели меток за краем экрана в AirHorizon на iPad" width="900" height="1201" loading="lazy">
+      <figcaption>Стрелки помогают найти метку за краем экрана</figcaption>
+    </figure>
+  </div>
+
+  <p style="margin-top:26px;color:var(--muted);font-size:.94rem">
+    Телеметрию X-Plane 11 и X-Plane 12 проверили на iPhone и iPad. <a href="#simulator">Порядок подключения</a> одинаков. Укажи IP-адрес устройства, которое будет принимать данные.
+  </p>
+</section>
+
+<!-- ============ GUIDES ============ -->
+<section class="wrap" id="guides" aria-labelledby="guides-heading">
+  <h2 id="guides-heading">Как пользоваться AirHorizon</h2>
+  <p class="lead">Разберись в показаниях, настрой устройство и узнай, что ещё умеет AirHorizon.</p>
+  <article class="guide-feature">
+    <div>
+      <p class="guide-label">AirHorizon Pro</p>
+      <h3>Как пользоваться вариометром в AirHorizon</h3>
+      <p>Узнай, как читать скорость набора и снижения, выбирать источник и единицы, настраивать чувствительность, отклик и звук в AirHorizon Pro.</p>
+      <a class="btn" href="guides/use-the-variometer.html">Открыть гайд</a>
+    </div>
+    <figure class="guide-visual unit-preview"><img src="../assets/variometer/flight-display.webp" alt="" width="1656" height="810" loading="lazy"></figure>
+  </article>
+  <article class="guide-feature">
+    <div>
+      <p class="guide-label">AirHorizon Pro</p>
+      <h3>Меняй единицы прямо на экране приборов</h3>
+      <p>Переключай высоту между метрами и футами, выбирай одну из трёх единиц путевой скорости и меняй единицы вариометра между м/с и фут/мин.</p>
+      <a class="btn" href="guides/switch-hud-units.html">Открыть гайд <span aria-hidden="true">→</span></a>
+    </div>
+    <figure class="guide-visual unit-preview"><img src="../assets/fast-units/hud-landscape.webp" alt="" width="1656" height="810" loading="lazy"></figure>
+  </article>
+  <article class="guide-feature">
+    <div>
+      <p class="guide-label">Синтетическое зрение</p>
+      <h3>Как скачать рельеф для просмотра без интернета</h3>
+      <p>Найди место на карте, сохрани район на устройство и посмотри его в 3D в AirHorizon Pro.</p>
+      <a class="btn" href="guides/download-offline-terrain.html">Открыть гайд по офлайн-рельефу</a>
+    </div>
+    <figure class="guide-visual">
+      <img src="../assets/iphone-offline-map.webp" alt="" width="620" height="1348" loading="lazy">
+    </figure>
+  </article>
+  <article class="guide-feature">
+    <div>
+      <p class="guide-label">С чего начать · Авиагоризонт</p>
+      <h3>Как читать показания авиагоризонта на iPhone в полёте</h3>
+      <p>Посмотри, как работает AirHorizon в вертолёте и откуда берутся тангаж, крен, скорость и высота. В гайде разобраны настройка и ограничения датчиков телефона.</p>
+      <a class="btn" href="guides/iphone-attitude-indicator-in-flight.html">Открыть гайд <span aria-hidden="true">→</span></a>
+    </div>
+    <figure class="guide-visual">
+      <a href="guides/iphone-attitude-indicator-in-flight.html" tabindex="-1" aria-hidden="true">
+        <img src="../assets/shot-1.webp?v=62ec09afa7" alt="" width="620" height="1344" loading="lazy">
+      </a>
+    </figure>
+  </article>
+  <article class="guide-feature">
+    <div>
+      <p class="guide-label">Подключение X-Plane 12</p>
+      <h3>Оставь пейзаж на мониторе, а приборы выведи на iPad</h3>
+      <p>Посмотри AirHorizon в связке с X-Plane и подключи своё устройство. В гайде — настройки сети, выбор данных и подсказки на случай, если какого-то показания нет.</p>
+      <p>Для приёма телеметрии симулятора нужен AirHorizon Pro.</p>
+      <a class="btn" href="guides/x-plane-12-ipad-instruments.html">Гайд по подключению <span aria-hidden="true">→</span></a>
+    </div>
+    <figure class="guide-visual">
+      <a href="guides/x-plane-12-ipad-instruments.html" tabindex="-1" aria-hidden="true">
+        <img src="../assets/ipad-2.webp?v=0385fe4828" alt="" width="900" height="1201" loading="lazy">
+      </a>
+    </figure>
+  </article>
+  <aside class="blog-teaser">
+    <a class="blog-teaser-photo" href="blog/how-paragliding-changed-my-life.html" aria-label="Как парапланы радикально повлияли на мою жизнь?"><img src="../assets/variometer/launch.webp" width="1892" height="1064" alt="" loading="lazy"></a>
+    <div><a href="blog/index.html">Из блога</a>
+      <h3><a href="blog/how-paragliding-changed-my-life.html">Как парапланы радикально повлияли на мою жизнь?</a></h3>
+      <a href="blog/how-high-is-that-in-feet.html">Как на устройстве супербыстро посмотреть высоту и скорость в других единицах?</a>
+    </div>
+  </aside>
+</section>
+
+<!-- ============ VIDEOS ============ -->
+<section class="wrap" id="videos">
+  <h2>AirHorizon в деле</h2>
+  <p class="lead">Короткие видео из симулятора и реальных полётов.</p>
+  <div class="videos" style="margin-top:26px">
+
+
+
+    <div class="video-card">
+      <button class="video-thumb" data-yt="qDjKDRh2k0E" aria-label="Смотреть полёт на вертолёте над Рио-де-Жанейро">
+        <img src="https://i.ytimg.com/vi/qDjKDRh2k0E/hqdefault.jpg" alt="AirHorizon во время полёта на вертолёте над Рио-де-Жанейро" loading="lazy">
+      </button>
+      <p>На вертолёте над Рио-де-Жанейро мимо статуи Христа-Искупителя</p>
+    </div>
+
+    <div class="video-card">
+      <button class="video-thumb" data-yt="WyRGYLwj9Mk" aria-label="Смотреть набор высоты из пассажирского кресла">
+        <img src="https://i.ytimg.com/vi/WyRGYLwj9Mk/hqdefault.jpg" alt="AirHorizon показывает высоту и скорость с пассажирского места в авиалайнере" loading="lazy">
+      </button>
+      <p>Из пассажирского кресла видно, как растут высота и скорость</p>
+    </div>
+
+    <div class="video-card">
+      <button class="video-thumb" data-yt="aWxjg-deUHE" aria-label="Смотреть, как ведут себя датчики в движущейся машине">
+        <img src="https://i.ytimg.com/vi/aWxjg-deUHE/hqdefault.jpg" alt="Проверка датчиков AirHorizon с заднего сиденья автомобиля" loading="lazy">
+      </button>
+      <p>С заднего сиденья машины наблюдаю за датчиками в движении</p>
+    </div>
+
+    <div class="video-card">
+      <button class="video-thumb" data-yt="Hcep4RRqKKI" aria-label="Смотреть AirHorizon в связке с X-Plane 12">
+        <img src="https://i.ytimg.com/vi/Hcep4RRqKKI/hqdefault.jpg" alt="AirHorizon показывает высоту, скорость и директорный режим рядом с X-Plane 12" loading="lazy">
+      </button>
+      <p>X-Plane 12 — высота, скорость и директорный режим в реальном времени</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============ SIMULATOR SETUP ============ -->
+<section class="wrap" id="simulator">
+  <span class="eyebrow">Подключение симулятора</span>
+  <h2>Как подключить X-Plane или Condor 3</h2>
+  <p class="lead">
+    Выведи на тот же HUD данные симулятора. Выбери, какие показания получать извне, включая вариометр. Оба симулятора передают их по локальной сети на UDP-порт <code>49000</code>.
+  </p>
+
+  <div class="steps" style="margin-top:26px">
+    <div class="step">
+      <h3>Выбери USB или Wi-Fi</h3>
+      <p>Для Mac и устройства с режимом модема подойдёт <a href="#usb-setup">подключение по USB</a> — так соединение стабильнее. Для Wi-Fi подключись к той же локальной сети и скопируй IP-адрес устройства в разделе <strong>Настройки › Wi-Fi › ⓘ › IP-адрес</strong>.</p>
+    </div>
+    <div class="step">
+      <h3>Настрой симулятор</h3>
+      <p>Ниже есть инструкции для <a href="#xplane-setup">X-Plane</a> и <a href="#condor-setup">Condor 3</a>. Укажи IP-адрес устройства как адрес назначения и используй порт <code>49000</code>. Запусти полёт, чтобы начать передачу показаний.</p>
+    </div>
+    <div class="step">
+      <h3>Выбери внешние показания</h3>
+      <p>Разреши приложению доступ к <strong>локальной сети</strong>. В AirHorizon открой <strong>Settings › External Source</strong> и выбери нужные сигналы или включи <strong>Use External for All</strong>. Для вариометра также включи <strong>Show Variometer</strong>.</p>
+    </div>
+  </div>
+
+  <details class="setup-guide" id="usb-setup" open>
+    <summary>Подключение Mac по USB (рекомендуется)</summary>
+    <p>На iPhone или iPad с поддержкой режима модема открой <strong>Настройки › Режим модема</strong> и включи <strong>Разрешать другим</strong>. Разблокируй устройство, подключи его к Mac кабелем USB с поддержкой передачи данных и нажми <strong>Доверять</strong>, если появится запрос. Загрузки, включая офлайн-карты, могут расходовать мобильный трафик, если устройство или Mac выходит в интернет через режим модема.</p>
+    <p>На Mac открой <strong>Системные настройки › Сеть</strong> и выбери USB-подключение с именем твоего iPhone или iPad. Когда соединение установится, скопируй адрес из поля <strong>Маршрутизатор</strong> в разделе <strong>Подробнее › TCP/IP</strong>. На этот адрес симулятор отправляет UDP-пакеты по кабелю. Если связь не появилась, разблокируй устройство, переподключи кабель и выключи <strong>Disable Unless Needed</strong>, если эта опция была включена.</p>
+    <p>На iPad без режима модема используй инструкцию для Wi-Fi выше.</p>
+  </details>
+
+  <details class="setup-guide" id="xplane-setup" open>
+    <summary>X-Plane 11 и X-Plane 12</summary>
+    <p>Подключаешь впервые? <a href="guides/x-plane-12-ipad-instruments.html">Гайд по X-Plane 12 с видео</a>.</p>
+    <p>Плагин для X-Plane не нужен. В настройках сети и вывода данных включи передачу по UDP, укажи IP своего устройства и порт назначения <code>49000</code>.</p>
+    <p>В разделе <strong>Settings › Data Output</strong> включи <strong>Network via UDP</strong> для нужных строк.
+    <em>Show in Cockpit</em> сам по себе не отправляет данные в AirHorizon.</p>
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th scope="col">Строка</th><th scope="col">Группа</th><th scope="col">Что передаёт</th></tr></thead>
+        <tbody>
+          <tr><td><code>3</code></td><td>Speeds</td><td>Путевая скорость в узлах</td></tr>
+          <tr><td><code>4</code></td><td>Mach, VVI, G-load</td><td>Вертикальная скорость для вариометра</td></tr>
+          <tr><td><code>17</code></td><td>Pitch, roll, headings</td><td>Тангаж, крен и курс в градусах</td></tr>
+          <tr><td><code>20</code></td><td>Latitude, longitude, altitude</td><td>Высота над средним уровнем моря в футах</td></tr>
+          <tr><td><code>108</code></td><td>Autopilot, flight director, HUD</td><td>Режим директорного прибора и команды по тангажу и крену для Director Mode</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Строка <code>4</code> нужна вариометру, даже если остальные шкалы уже работают. Включай Director Mode, только когда симулятор передаёт директорные команды. В некоторых версиях X-Plane похожие данные находятся в соседней строке.</p>
+    <p>Для трёхмерного рельефа включи <strong>Network via UDP</strong> для строк <strong>17</strong> (пространственное положение и курс) и <strong>20</strong> (координаты и высота). В AirHorizon Pro выбери <strong>External</strong> для Pitch, Roll, Heading и Altitude. Затем включи <strong>Settings › Synthetic Vision › Synthetic View</strong>. Отображение рельефа приостановится, если выбраны разные типы источников или перестанут поступать нужные данные.</p>
+  </details>
+
+  <details class="setup-guide" id="condor-setup" open>
+    <summary>Condor 3</summary>
+    <p>Закрой Condor 3 и открой <code>Settings/UDP.ini</code> в папке установки Condor. Укажи настройки, как в примере, заменив <code>&lt;device IP address&gt;</code> на IP своего iPhone или iPad.</p>
+    <pre><code>[General]
+Enabled=1
+
+[Connection]
+Host=&lt;device IP address&gt;
+Port=49000
+
+[Misc]
+SendIntervalMs=50
+ExtendedData=0
+ExtendedData1=0
+LogToFile=0</code></pre>
+    <p>Сохрани файл, перезапусти Condor 3 и начни полёт. Здесь используется <strong>вывод Generic UDP</strong>. Вывод NMEA настраивается отдельно. Оставь параметры <code>ExtendedData</code> и <code>ExtendedData1</code> равными <code>0</code>.</p>
+    <p>На HUD поступают тангаж, крен, компасный курс, высота, путевая и вертикальная скорость. Шкала скорости показывает <strong>горизонтальную путевую скорость</strong>. Она может отличаться от воздушной скорости в Condor. AirHorizon пересчитывает тангаж и крен из радиан, а высоту — из метров.</p>
+    <p>Для синтетического зрения в CrossOver направь поток Generic UDP на <code>127.0.0.1:49000</code> и перешли его на устройство через <a href="../assets/condor-relay.py" download>ретранслятор AirHorizon для Condor</a>. В папке загрузки выполни команду ниже, подставив IP устройства вместо <code>DEVICE_IP</code>.</p>
+    <pre><code>python3 condor-relay.py --host DEVICE_IP --nmea-pty "$HOME/condor-nmea"</code></pre>
+    <p>В bottle (окружении) Condor в CrossOver открой <code>regedit</code>. В разделе <code>HKEY_LOCAL_MACHINE\Software\Wine\Ports</code> создай строковый параметр с именем свободного COM-порта. Присвой ему полный путь к последовательному порту, который выведет ретранслятор. Оставь ретранслятор запущенным. Если порт не появился, перезапусти bottle. В разделе <strong>Condor Setup › Options › NMEA output</strong> включи этот порт. Оба потока должны поступать из одного полёта с включённым PDA. Проверь, что ретранслятор получает свежие координаты GGA и курс носа планера из LXWP0.</p>
+    <p>Установи планер вдоль полосы с известным истинным курсом. Вычти из этого курса полученное значение курса носа планера. Введи полученную поправку со знаком в работающий ретранслятор, в том числе <code>0</code>, если курсы совпадают. В AirHorizon выбери External для Pitch, Roll, Heading и Altitude и включи Synthetic View.</p>
+    <p><strong>Оставь Director Mode выключенным.</strong> Condor не передаёт директорные команды X-Plane.</p>
+  </details>
+
+  <details class="setup-guide">
+    <summary>Офлайн-рельеф, положение на карте и предупреждения о сближении</summary>
+    <p>Включи <strong>Use External for Map Position</strong>, чтобы карта выбора района открылась в точке, где находится самолёт в симуляторе. В разделе <strong>Synthetic Vision › Offline Terrain › Choose Area</strong> скачай район вокруг аэродрома и дождись сообщения <strong>Saved on this device</strong>. Во время полёта сохраняй локальное соединение с симулятором.</p>
+    <p>Чтобы получать предупреждения о сближении с рельефом в симуляторе, включи <strong>Synthetic View</strong>, <strong>Use External for Terrain Awareness</strong> и <strong>Terrain Proximity Indicator</strong>. Голосовые предупреждения можно включить отдельно. Симулятор должен передавать координаты и высоту. У каждого прибора на HUD остаётся свой источник данных.</p>
+  </details>
+
+  <p class="setup-note">
+    <strong>Проверено в таких конфигурациях.</strong> X-Plane 11 и X-Plane 12 с AirHorizon на iOS и iPadOS, Condor 3 с AirHorizon на iOS. Все симуляторы работали на macOS, Condor 3 запускался через CrossOver.
+  </p>
+  <p class="setup-note">
+    Другие источники могут подойти, если они передают полётные данные в формате, который понимает AirHorizon. Сам по себе UDP не гарантирует совместимость.
+  </p>
+  <p class="setup-note">
+    <strong>Состояние подключения.</strong> <code>EXT</code> показывает каналы со свежими данными. S — скорость, A — высота, H — курс, V — вариометр, P — тангаж, R — крен. Если буквы нет, канал ждёт данные. <code>WAIT</code> означает, что все выбранные каналы ждут данных. При задержке тангаж, крен, курс, скорость и высота сохраняют последние показания. Чтобы вернуться к датчикам устройства, выбери их как источник вручную.
+  </p>
+</section>
+
+<!-- ============ DISCLAIMER ============ -->
+<section class="wrap">
+  <div class="notice">
+    <h2>Ограничения авиагоризонта</h2>
+    <p>
+      AirHorizon — потребительское приложение для наблюдений, справки и авиасимуляторов. У приложения <strong>нет сертификации авиационного прибора</strong>. Приложение не одобрено для навигации или управления воздушным судном. Его нельзя использовать в реальном полёте в качестве основного или резервного авиагоризонта.
+    </p>
+    <p>
+      На датчики потребительских устройств влияют ускорение, вибрация, температура, магнитные помехи и потеря сигнала. В полёте всегда руководствуйся сертифицированными бортовыми приборами и соблюдай действующие правила. За способ использования приложения отвечаешь ты.
+    </p>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="wrap" id="faq">
+  <h2>Частые вопросы</h2>
+  <div style="margin-top:24px">
+    <details>
+      <summary>Авиагоризонт и указатель пространственного положения — это одно и то же?</summary>
+      <p>Да. Оба названия относятся к прибору, который показывает тангаж и крен относительно горизонта. В автономном режиме AirHorizon получает эти данные от датчиков движения устройства, так что горизонт реагирует на наклон телефона или планшета.</p>
+    </details>
+    <details>
+      <summary>С какими симуляторами проверяли подключение?</summary>
+      <p>Внешнюю телеметрию проверили с X-Plane 11 и X-Plane 12 на iOS и iPadOS, а с Condor 3 — на iOS. Все симуляторы работали на macOS, Condor 3 запускался через CrossOver.</p>
+    </details>
+    <details>
+      <summary>Нужно устанавливать плагин для симулятора?</summary>
+      <p>X-Plane использует встроенный Data Output, а Condor 3 передаёт показания приборов через Generic UDP. Для синтетического зрения в Condor 3 ретранслятор AirHorizon объединяет потоки Generic UDP и NMEA из одного полёта.</p>
+    </details>
+    <details>
+      <summary>Какой порт и какие строки данных X-Plane выбрать?</summary>
+      <p>Для обоих симуляторов используется UDP-порт 49000. В X-Plane включи Network via UDP для строк 3 (скорость), 4 (вариометр), 17 (тангаж, крен и курс), 20 (высота) и 108 (Director Mode). В Condor вместо строк данных используются настройки UDP.ini, приведённые выше.</p>
+    </details>
+    <details>
+      <summary>Работает ли Director Mode с Condor 3?</summary>
+      <p>Нет. Для Director Mode нужны директорные команды X-Plane. Condor 3 их не передаёт. При работе с Condor оставь Director Mode выключенным.</p>
+    </details>
+    <details>
+      <summary>Почему вариометр не показывает внешние данные?</summary>
+      <p>Включи Show Variometer и Use External for Variometer. В X-Plane отметь Network via UDP для строки 4 (Mach, VVI, G-load). В Condor 3 проверь, что включён вывод Generic UDP, запущен полёт и симулятор снят с паузы.</p>
+    </details>
+    <details>
+      <summary>Можно ли подключить другой источник телеметрии?</summary>
+      <p>Да, если источник передаёт полётные данные в формате, который поддерживает AirHorizon. Совпадения названий параметров или самой передачи по UDP недостаточно.</p>
+    </details>
+    <details>
+      <summary>Можно ли пользоваться AirHorizon без симулятора?</summary>
+      <p>Да. В автономном режиме тангаж и крен берутся с датчиков движения устройства. Курс, путевая скорость и высота зависят от доступных датчиков и данных геолокации. Для этого не нужен симулятор или отдельный приёмник.</p>
+    </details>
+    <details>
+      <summary>Можно ли использовать AirHorizon в реальном самолёте?</summary>
+      <p>В полёте можно наблюдать за показаниями датчиков устройства. AirHorizon нельзя использовать для пилотирования, навигации или как резерв при отказе бортового прибора. Это не сертифицированный авиационный прибор. Для принятия решений в полёте используй бортовые приборы и установленные процедуры.</p>
+    </details>
+    <details>
+      <summary>Сколько стоит приложение?</summary>
+      <p>Приложение можно бесплатно скачать в App Store. Для отображения курса, скорости и высоты, работы вариометра со звуком и приёма телеметрии симулятора нужен AirHorizon Pro. Актуальные цены есть в App Store и на экране покупки Pro в приложении.</p>
+    </details>
+    <details>
+      <summary>Всё настроил, но данных нет. Что проверить?</summary>
+      <p>Проверь порт 49000 и доступ к локальной сети. Для USB укажи на Mac адрес «Маршрутизатор» из параметров USB-подключения устройства. Для Wi-Fi подключи оба устройства к одной локальной сети и укажи Wi-Fi IP-адрес принимающего устройства. В X-Plane отметь Network via UDP для каждой нужной строки. В Condor проверь Enabled=1 в UDP.ini и начни полёт. VPN, гостевая Wi-Fi-сеть и изоляция клиентов на роутере могут блокировать локальный UDP-трафик.</p>
+    </details>
+    <p style="color:var(--muted);margin-top:22px">
+      Остались вопросы или есть идея для приложения?
+      <a href="https://valnikodeveloper.github.io/support/?app=airhorizon">Напиши через форму поддержки</a> — сообщение получит сам разработчик.
+    </p>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section class="wrap">
+  <div class="band">
+    <h2>Авиагоризонт у тебя в кармане</h2>
+    <p class="lead">Бесплатно в App Store для iPhone и iPad с iOS 18.1 и новее.</p>
+    <a class="btn" href="https://apps.apple.com/app/apple-store/id1532431166?pt=119355156&amp;mt=8&amp;ct=landing_cta" style="margin-top:10px">Скачать в App Store</a>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-links">
+      <a href="blog/index.html">Блог</a>
+      <a href="https://valnikodeveloper.github.io/support/?app=airhorizon">Поддержка и обратная связь</a>
+      <a href="privacy.html">Политика конфиденциальности</a>
+      <a href="terms-of-service.html">Условия использования</a>
+      <a href="map-data-credits.html">Источники карт и данных рельефа</a>
+      <a href="https://apps.apple.com/app/apple-store/id1532431166?pt=119355156&amp;mt=8&amp;ct=landing_footer">App Store</a>
+    </div>
+    <p style="margin:0 0 14px">
+      Об ошибке, вопросе или идее для приложения можно написать через
+      <a href="https://valnikodeveloper.github.io/support/?app=airhorizon">форму поддержки</a> или по электронной почте <a href="mailto:valnikodeveloper@gmail.com">valnikodeveloper@gmail.com</a>.
+    </p>
+    <p style="margin:0">
+      © <span id="year">2026</span> Валерий Николаев. AirHorizon — независимое приложение. X-Plane — товарный знак Laminar Research. AirHorizon и его разработчик не связаны с разработчиками X-Plane, Condor или CrossOver и не получили от них одобрения. Apple, iPhone и iPad — товарные знаки Apple Inc.
+    </p>
+  </div>
+</footer>
+
+<script src="../assets/landing.js" defer></script>
+
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "AirHorizon",
+      "operatingSystem": "iOS 18.1, iPadOS 18.1",
+      "applicationCategory": "UtilitiesApplication",
+      "url": "https://airhorizon.app/ru/",
+      "downloadUrl": "https://apps.apple.com/app/id1532431166",
+      "installUrl": "https://apps.apple.com/app/id1532431166",
+      "screenshot": [
+        "https://airhorizon.app/assets/iphone-terrain.webp",
+        "https://airhorizon.app/assets/ipad-terrain.webp",
+        "https://airhorizon.app/assets/shot-1.webp?v=62ec09afa7",
+        "https://airhorizon.app/assets/shot-3.webp?v=95fb688e28",
+        "https://airhorizon.app/assets/ipad-1.webp?v=09f70c814a",
+        "https://airhorizon.app/assets/ipad-2.webp?v=0385fe4828"
+      ],
+      "description": "AirHorizon — авиагоризонт для iPhone и iPad, который можно использовать для наблюдений и справки. Тангаж и крен рассчитываются по датчикам движения устройства. В AirHorizon Pro есть курс, путевая скорость, высота и вариометр со звуковыми сигналами. Pro также принимает внешнюю телеметрию из X-Plane 11, X-Plane 12 и Condor 3.",
+      "featureList": [
+        "Авиагоризонт с тангажом и креном в реальном времени",
+        "Вертикальные шкалы путевой скорости и высоты на HUD",
+        "Метки курса одним касанием",
+        "Команды директорного прибора X-Plane (Director Mode)",
+        "Ночная палитра HUD",
+        "Приём телеметрии X-Plane 11, X-Plane 12 и Condor 3 по UDP (AirHorizon Pro)",
+        "Вариометр со звуком по данным датчиков или внешней телеметрии (AirHorizon Pro)"
+      ],
+      "author": {
+        "@type": "Person",
+        "name": "Валерий Николаев"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "VideoObject",
+      "name": "AirHorizon и X-Plane 12 — высота, скорость и директорный режим",
+      "description": "AirHorizon работает рядом с X-Plane 12, показывает высоту и путевую скорость из симулятора и отображает команды директорного прибора в Director Mode.",
+      "uploadDate": "2026-05-16T00:00:00Z",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Hcep4RRqKKI/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/Hcep4RRqKKI",
+      "url": "https://www.youtube.com/shorts/Hcep4RRqKKI"
+    },
+    {
+      "@type": "VideoObject",
+      "name": "AirHorizon в вертолёте над Рио-де-Жанейро",
+      "description": "AirHorizon во время полёта на вертолёте над Рио-де-Жанейро мимо статуи Христа-Искупителя.",
+      "uploadDate": "2026-06-15T00:00:00Z",
+      "thumbnailUrl": "https://i.ytimg.com/vi/qDjKDRh2k0E/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/qDjKDRh2k0E",
+      "url": "https://www.youtube.com/shorts/qDjKDRh2k0E"
+    },
+    {
+      "@type": "VideoObject",
+      "name": "Набор высоты в AirHorizon с пассажирского места",
+      "description": "С пассажирского места в авиалайнере видно, как во время набора высоты растут показания высоты и путевой скорости в AirHorizon.",
+      "uploadDate": "2025-06-12T00:00:00Z",
+      "thumbnailUrl": "https://i.ytimg.com/vi/WyRGYLwj9Mk/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/WyRGYLwj9Mk",
+      "url": "https://www.youtube.com/shorts/WyRGYLwj9Mk"
+    },
+    {
+      "@type": "VideoObject",
+      "name": "Проверка датчиков AirHorizon в движущейся машине",
+      "description": "Проверяю с заднего сиденья автомобиля, как в движении ведут себя датчики устройства.",
+      "uploadDate": "2026-06-01T00:00:00Z",
+      "thumbnailUrl": "https://i.ytimg.com/vi/aWxjg-deUHE/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/aWxjg-deUHE",
+      "url": "https://www.youtube.com/shorts/aWxjg-deUHE"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Авиагоризонт и указатель пространственного положения — это одно и то же?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да. Оба названия относятся к прибору, который показывает тангаж и крен относительно горизонта. В автономном режиме AirHorizon получает эти данные от датчиков движения устройства, так что горизонт реагирует на наклон телефона или планшета."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "С какими симуляторами проверяли подключение?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Внешнюю телеметрию проверили с X-Plane 11 и X-Plane 12 на iOS и iPadOS, а с Condor 3 — на iOS. Все симуляторы работали на macOS, Condor 3 запускался через CrossOver."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Нужно устанавливать плагин для симулятора?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "X-Plane использует встроенный Data Output, а Condor 3 передаёт показания приборов через Generic UDP. Для синтетического зрения в Condor 3 ретранслятор AirHorizon объединяет потоки Generic UDP и NMEA из одного полёта."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Какой порт и какие строки данных X-Plane выбрать?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Для обоих симуляторов используется UDP-порт 49000. В X-Plane включи Network via UDP для строк 3 (скорость), 4 (вариометр), 17 (тангаж, крен и курс), 20 (высота) и 108 (Director Mode). В Condor вместо строк данных используются настройки UDP.ini, приведённые выше."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Работает ли Director Mode с Condor 3?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет. Для Director Mode нужны директорные команды X-Plane. Condor 3 их не передаёт. При работе с Condor оставь Director Mode выключенным."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Почему вариометр не показывает внешние данные?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Включи Show Variometer и Use External for Variometer. В X-Plane отметь Network via UDP для строки 4 (Mach, VVI, G-load). В Condor 3 проверь, что включён вывод Generic UDP, запущен полёт и симулятор снят с паузы."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Можно ли подключить другой источник телеметрии?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да, если источник передаёт полётные данные в формате, который поддерживает AirHorizon. Совпадения названий параметров или самой передачи по UDP недостаточно."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Можно ли пользоваться AirHorizon без симулятора?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да. В автономном режиме тангаж и крен берутся с датчиков движения устройства. Курс, путевая скорость и высота зависят от доступных датчиков и данных геолокации. Для этого не нужен симулятор или отдельный приёмник."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Можно ли использовать AirHorizon в реальном самолёте?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "В полёте можно наблюдать за показаниями датчиков устройства. AirHorizon нельзя использовать для пилотирования, навигации или как резерв при отказе бортового прибора. Это не сертифицированный авиационный прибор. Для принятия решений в полёте используй бортовые приборы и установленные процедуры."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Сколько стоит приложение?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Приложение можно бесплатно скачать в App Store. Для отображения курса, скорости и высоты, работы вариометра со звуком и приёма телеметрии симулятора нужен AirHorizon Pro. Актуальные цены есть в App Store и на экране покупки Pro в приложении."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Всё настроил, но данных нет. Что проверить?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Проверь порт 49000 и доступ к локальной сети. Для USB укажи на Mac адрес «Маршрутизатор» из параметров USB-подключения устройства. Для Wi-Fi подключи оба устройства к одной локальной сети и укажи Wi-Fi IP-адрес принимающего устройства. В X-Plane отметь Network via UDP для каждой нужной строки. В Condor проверь Enabled=1 в UDP.ini и начни полёт. VPN, гостевая Wi-Fi-сеть и изоляция клиентов на роутере могут блокировать локальный UDP-трафик."
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+
+</body>
+</html>

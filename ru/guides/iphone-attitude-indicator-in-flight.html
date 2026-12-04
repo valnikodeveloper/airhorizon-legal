@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Авиагоризонт на iPhone в полёте — настройка и ограничения | AirHorizon</title>
+  <meta name="description" content="Используй AirHorizon для дополнительных наблюдений в полёте. Узнай, откуда iPhone берёт тангаж, крен, путевую скорость и высоту, как его настроить и какие ограничения есть у датчиков.">
+  <link rel="canonical" href="https://airhorizon.app/ru/guides/iphone-attitude-indicator-in-flight.html">
+<link rel="alternate" hreflang="en" href="https://airhorizon.app/guides/iphone-attitude-indicator-in-flight.html">
+<link rel="alternate" hreflang="es" href="https://airhorizon.app/es/guias/horizonte-artificial-en-vuelo.html">
+<link rel="alternate" hreflang="ru" href="https://airhorizon.app/ru/guides/iphone-attitude-indicator-in-flight.html" />
+<link rel="alternate" hreflang="x-default" href="https://airhorizon.app/guides/iphone-attitude-indicator-in-flight.html">
+  <meta name="theme-color" content="#0a0e13">
+  <meta name="apple-itunes-app" content="app-id=1532431166, affiliate-data=pt=119355156&amp;ct=guide_reference_banner&amp;mt=8">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AirHorizon">
+  <meta property="og:title" content="Как читать показания авиагоризонта на iPhone в полёте">
+  <meta property="og:description" content="Гайд по экрану приборов AirHorizon с видео из полёта, подсказками по настройке и разбором ограничений датчиков телефона.">
+  <meta property="og:url" content="https://airhorizon.app/ru/guides/iphone-attitude-indicator-in-flight.html">
+  <meta property="og:image" content="https://airhorizon.app/assets/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="../../assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="../../assets/icon-180.png">
+  <link rel="stylesheet" href="../../assets/guides.css">
+  <script src="../../assets/guides.js" defer></script>
+<link rel="stylesheet" href="../../assets/languages.css">
+</head>
+<body>
+<a class="skip-link" href="#article">Перейти к гайду</a>
+<header class="site-header">
+  <nav class="wrap top-nav" aria-label="Основная навигация">
+    <a class="brand" href="../index.html"><img src="../../assets/icon-180.png" alt="" width="28" height="28">AirHorizon</a>
+    <a class="back-link" href="../index.html#guides">Все гайды</a>
+    <details class="site-language">
+      <summary aria-label="Выбрать язык (русский)">RU</summary>
+      <div class="site-language-options">
+        <a href="../../guides/iphone-attitude-indicator-in-flight.html" lang="en" hreflang="en">English</a>
+        <a href="../../es/guias/horizonte-artificial-en-vuelo.html" lang="es" hreflang="es">Español</a>
+        <a href="iphone-attitude-indicator-in-flight.html" lang="ru" hreflang="ru" aria-current="page">Русский</a>
+      </div>
+    </details>
+    <a class="button small" href="https://apps.apple.com/app/apple-store/id1532431166?pt=119355156&amp;mt=8&amp;ct=guide_reference_header">Открыть в App Store</a>
+  </nav>
+</header>
+<main id="article">
+  <article>
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Навигация по разделам"><a href="../index.html">AirHorizon</a><span aria-hidden="true">/</span><a href="../index.html#guides">Гайды</a><span aria-hidden="true">/</span><span>Приборы в полёте</span></nav>
+      <div class="guide-hero">
+        <div>
+          <p class="eyebrow">Приборы в полёте · iPhone и iPad</p>
+          <h1>Как читать показания авиагоризонта на iPhone в полёте</h1>
+          <p class="intro">Горизонт, курс, меняющаяся высота. AirHorizon собирает показания телефона на одном экране, чтобы за ними было удобно наблюдать.</p>
+          <p>Используй этот экран для дополнительных наблюдений. Разберём, что означает каждое показание, как установить телефон и почему цифры могут отличаться от показаний бортовых приборов.</p>
+          <p class="small-note">Только для наблюдений и справки. Нельзя полагаться на телефон при пилотировании, навигации или отказе бортового прибора.</p>
+          <p class="byline">Автор — Валерий Николаев, разработчик AirHorizon<br><time datetime="2026-10-14">14 октября 2026 года</time></p>
+          <a class="text-link" href="#readings">Разобраться в показаниях <span aria-hidden="true">↓</span></a>
+        </div>
+        <figure class="demo">
+          <div class="video-shell" id="flight-video">
+            <a class="video-launch" href="https://www.youtube.com/watch?v=qDjKDRh2k0E" data-video-id="qDjKDRh2k0E" data-video-title="AirHorizon в вертолёте над Рио-де-Жанейро" aria-label="Смотреть AirHorizon в полёте на вертолёте на YouTube">
+              <img src="https://i.ytimg.com/vi/qDjKDRh2k0E/hqdefault.jpg" alt="Превью AirHorizon в вертолёте над Рио-де-Жанейро" width="480" height="360">
+              <span class="play-mark" aria-hidden="true">▶</span>
+              <span class="play-label">Смотреть видео из полёта</span>
+            </a>
+          </div>
+          <figcaption>AirHorizon в вертолёте над Рио-де-Жанейро. Ролик показывает приложение в работе и не является проверкой точности. <a href="https://www.youtube.com/watch?v=qDjKDRh2k0E">Открыть на YouTube</a>.</figcaption>
+        </figure>
+      </div>
+      <div class="article-layout">
+        <aside class="contents">
+          <nav aria-label="На этой странице">
+            <p>В этом гайде</p>
+            <a href="#readings">Что означают показания</a>
+            <a href="#passenger-flight">Из пассажирского кресла</a>
+            <a href="#setup">Настройка на земле</a>
+            <a href="#limits">Почему показания расходятся</a>
+            <a href="#questions">Частые вопросы</a>
+            <a href="#try-it">Попробовать авиагоризонт</a>
+          </nav>
+        </aside>
+        <div class="prose">
+          <section id="readings">
+            <h2>Откуда берутся показания на экране</h2>
+            <p>Авиагоризонт показывает положение относительно горизонта. Он занимает середину экрана AirHorizon, а цифры вокруг него поступают от разных датчиков. Если знаешь источник, легче понять, что именно показывает прибор.</p>
+            <h3>Тангаж и крен — положение телефона</h3>
+            <p>Горизонт использует датчики движения устройства. Тангаж показывает продольный наклон вверх или вниз, крен — боковой наклон. Стоит сдвинуть телефон в руке, и показания изменятся. Поэтому важны неподвижное крепление и калибровка.</p>
+            <h3>Путевая скорость — движение относительно земли</h3>
+            <p>В автономном режиме скорость рассчитывается по данным геолокации устройства. Это путевая скорость. Она может отличаться от приборной воздушной скорости самолёта. По ней нельзя оценивать запас до сваливания.</p>
+            <h3>Высота зависит от выбранного источника</h3>
+            <p>AirHorizon может показывать высоту по GPS или барометру, если он есть в устройстве. При отсутствии барометрических данных возможен переход на GPS. <strong>Relative Altitude</strong> принимает выбранное показание за местный ноль. Этот режим не измеряет высоту над рельефом.</p>
+            <h3>Курс отсчитывается от истинного или магнитного севера</h3>
+            <p><strong>True (Auto)</strong> использует истинный север, когда он доступен, и переходит на магнитный, когда данных недостаточно. <strong>MAG</strong> обозначает такой переход. Режим <strong>Magnetic Only</strong> всегда использует магнитный север. На компас влияют находящиеся поблизости магниты и металл.</p>
+            <h3>Вариометр показывает набор высоты и снижение</h3>
+            <p>Вариометр сочетает данные движения с выбранным источником высоты. Сглаживание уменьшает шум, но добавляет задержку. Звуковые сигналы позволяют услышать набор и снижение. Чувствительность и отклик можно настроить.</p>
+            <p class="small-note">Приложение скачивается бесплатно. Для отображения курса, скорости и высоты, вариометра со звуком и приёма телеметрии симулятора нужен AirHorizon Pro. Доступность показаний также зависит от датчиков устройства и выданных разрешений.</p>
+          </section>
+          <section id="passenger-flight" class="flight-example">
+            <div>
+              <p class="step-label">Ещё одно видео из полёта</p>
+              <h2>Из пассажирского кресла</h2>
+              <p>Посмотри, как при наборе высоты меняются показания AirHorizon у иллюминатора пассажирского самолёта. По виду за окном легче соотнести цифры на экране с тем, что происходит вокруг.</p>
+              <p>Когда смотришь на высоту, учитывай выбранный источник. <a href="#limits">В разделе об источниках и ограничениях</a> разобрано, почему показания могут отличаться от бортового прибора.</p>
+            </div>
+            <figure class="demo">
+              <div class="video-shell" id="passenger-video">
+                <a class="video-launch" href="https://www.youtube.com/watch?v=WyRGYLwj9Mk" data-video-id="WyRGYLwj9Mk" data-video-title="Из пассажирского кресла видно, как растут высота и скорость" aria-label="Смотреть AirHorizon с пассажирского места в самолёте на YouTube">
+                  <img src="https://i.ytimg.com/vi/WyRGYLwj9Mk/hqdefault.jpg" alt="AirHorizon у иллюминатора самолёта во время набора высоты" width="480" height="360" loading="lazy">
+                  <span class="play-mark" aria-hidden="true">▶</span>
+                  <span class="play-label">Смотреть видео из пассажирского кресла</span>
+                </a>
+              </div>
+              <figcaption>Из пассажирского кресла видно, как растут высота и скорость. <a href="https://www.youtube.com/watch?v=WyRGYLwj9Mk">Открыть на YouTube</a>.</figcaption>
+            </figure>
+          </section>
+          <section id="setup">
+            <p class="step-label">Перед использованием</p>
+            <h2>Настрой приложение на земле</h2>
+            <p>Освойся с экраном до полёта. Расположи телефон так, как будешь его использовать, открой приложение и посмотри, что меняется при небольшом наклоне.</p>
+            <ol>
+              <li><strong>Выбери устойчивое положение.</strong> Закрепи устройство так, чтобы оно не закрывало обзор и органы управления. Перед калибровкой выбери вертикальную или горизонтальную ориентацию.</li>
+              <li><strong>Проверь разрешения и источники.</strong> Разреши доступ к движению и геолокации для нужных тебе показаний. Если до этого подключал симулятор, проверь <strong>Settings → External Source</strong> и верни нужные каналы на датчики устройства.</li>
+              <li><strong>Выполни выравнивание в положении, близком к горизонтальному.</strong> Нажми <strong>ALN</strong>, чтобы учесть угол крепления. Большой угол при калибровке может уменьшить точность. Калибровка задаёт точку отсчёта и не подтверждает точность в полёте.</li>
+              <li><strong>Проверь единицы и режим высоты.</strong> Выбери привычные единицы скорости и высоты. Прежде чем читать цифру, проверь <strong>Altitude Source</strong> и посмотри, включён ли режим <strong>Relative Altitude</strong>.</li>
+              <li><strong>Настрой читаемость экрана.</strong> Подбери расположение приборов, яркость и контраст. Если планируешь использовать звук вариометра, опробуй его на земле. Сигналы не должны отвлекать или заглушать радиообмен.</li>
+            </ol>
+            <p>Закончи настройку до вылета. Управление самолётом и обзор за бортом важнее взаимодействия с телефоном.</p>
+          </section>
+          <section id="limits">
+            <h2>Почему два прибора показывают разное</h2>
+            <p>Сначала проверь, сравниваешь ли ты одну и ту же величину. Путевая и воздушная скорость различаются. Относительная высота и бортовой высотомер используют разные точки отсчёта. Истинный и магнитный курсы тоже могут отличаться.</p>
+            <p>Даже одинаковые подписи не гарантируют одинаковой точности. На датчики телефона влияют ускорение, вибрация, магнитные помехи, потеря сигнала и смещение устройства. Барометр измеряет давление вокруг устройства, поэтому на показания может влиять изменение давления в салоне.</p>
+            <div class="note">
+              <h3>Для чего служит этот экран</h3>
+              <p>Наблюдай за показаниями и разбирайся, что они означают. Принимай решения в полёте по бортовым приборам и установленным процедурам. AirHorizon не сертифицирован как авиационный прибор и не может служить основным или резервным авиагоризонтом.</p>
+            </div>
+            <p>Совпадение показаний на одном этапе полёта не подтверждает точность телефона при других манёврах и условиях. Плавная анимация, калибровка или видеозапись не подтверждают надёжность в качестве резервного прибора.</p>
+          </section>
+          <section id="questions">
+            <h2>Практические вопросы</h2>
+            <details>
+              <summary>Нужен ли отдельный приёмник?</summary>
+              <p>Для автономного режима отдельный приёмник не нужен. AirHorizon использует доступные на iPhone или iPad датчики и геолокацию. Оснащение зависит от модели — например, у некоторых iPad нет встроенного GPS. Барометр тоже есть не везде.</p>
+            </details>
+            <details>
+              <summary>Можно ли использовать телефон при отказе бортового авиагоризонта?</summary>
+              <p>Полагаться на AirHorizon при отказе прибора нельзя. Приложение предназначено для наблюдений и не заменяет резервный авиагоризонт. Следуй процедурам своего воздушного судна и используй предусмотренное для этого оборудование.</p>
+            </details>
+            <details>
+              <summary>Почему горизонт меняется, когда я двигаю телефон?</summary>
+              <p>В автономном режиме положение определяется датчиками движения телефона. Если сдвинуть телефон, изменятся и показания, даже когда положение самолёта остаётся прежним. Проверь крепление и задай исходное положение на земле.</p>
+            </details>
+            <p class="support">Есть вопросы по настройке или показаниям? <a href="https://valnikodeveloper.github.io/support/?app=airhorizon">Напиши разработчику</a>. Укажи модель устройства, версию приложения и выбранный источник данных.</p>
+          </section>
+          <section class="finish" id="try-it">
+            <p class="eyebrow">Знакомство с приборами</p>
+            <h2>Попробуй авиагоризонт на своём устройстве</h2>
+            <p>Открой AirHorizon на земле, изучи расположение приборов и посмотри, какие показания доступны на твоём устройстве.</p>
+            <a class="button" href="https://apps.apple.com/app/apple-store/id1532431166?pt=119355156&amp;mt=8&amp;ct=guide_reference_footer">Скачать AirHorizon в App Store</a>
+            <p class="small-note">Бесплатная загрузка · Дополнительные приборы в Pro · Только для справки</p>
+          </section>
+          <div class="article-notes">
+            <p>Летаешь ещё и за компьютером? AirHorizon Pro умеет принимать телеметрию симулятора. Подключение разобрано в <a href="x-plane-12-ipad-instruments.html">гайде по X-Plane 12</a>.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+</main>
+<footer>
+  <div class="wrap">
+    <nav class="footer-links" aria-label="Нижняя часть страницы"><a href="../index.html">AirHorizon</a><a href="../index.html#guides">Гайды</a><a href="https://valnikodeveloper.github.io/support/?app=airhorizon">Поддержка</a><a href="../privacy.html">Политика конфиденциальности</a><a href="../terms-of-service.html">Условия использования</a></nav>
+    <p>© <span id="year">2026</span> Валерий Николаев. Apple, iPhone и iPad — товарные знаки Apple Inc.</p>
+  </div>
+</footer>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Как читать показания авиагоризонта на iPhone в полёте",
+      "description": "AirHorizon для дополнительных наблюдений в полёте — показания, настройка и ограничения датчиков телефона.",
+      "mainEntityOfPage": "https://airhorizon.app/ru/guides/iphone-attitude-indicator-in-flight.html",
+      "datePublished": "2026-10-14",
+      "dateModified": "2026-10-14",
+      "inLanguage": "ru",
+      "author": {
+        "@type": "Person",
+        "name": "Валерий Николаев",
+        "url": "https://airhorizon.app/ru/"
+      },
+      "image": "https://airhorizon.app/assets/og.jpg"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "AirHorizon",
+          "item": "https://airhorizon.app/ru/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Гайды",
+          "item": "https://airhorizon.app/ru/#guides"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Приборы в полёте",
+          "item": "https://airhorizon.app/ru/guides/iphone-attitude-indicator-in-flight.html"
+        }
+      ]
+    }
+  ]
+}</script>
+</body>
+</html>
