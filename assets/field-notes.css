@@ -82,3 +82,9 @@
   .notes-nav { gap: 12px; }
   .notes-nav > a:not(.brand) { font-size: .82rem; }
 }
+
+.blog-listing-text { grid-template-columns: minmax(0, 68ch); }
+.pilot-story { max-width: 72ch; margin-inline: auto; padding-block: clamp(32px, 6vw, 76px); }
+.pilot-story h1 { max-width: 24ch; }
+.shorts-links { padding-left: 1.3em; }
+.shorts-links li { margin-block: .6em; }
