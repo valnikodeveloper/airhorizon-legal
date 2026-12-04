@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://airhorizon.app/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://airhorizon.app/privacy.html</loc>
@@ -26,7 +26,7 @@
   </url>
   <url>
     <loc>https://airhorizon.app/fr/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://airhorizon.app/guides/download-offline-terrain.html</loc>
@@ -35,5 +35,29 @@
   <url>
     <loc>https://airhorizon.app/fr/guides/telecharger-le-relief-hors-ligne.html</loc>
     <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://airhorizon.app/guides/switch-hud-units.html</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://airhorizon.app/blog/</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://airhorizon.app/blog/how-high-is-that-in-feet.html</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://airhorizon.app/fr/guides/changer-les-unites-du-hud.html</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://airhorizon.app/fr/blog/</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://airhorizon.app/fr/blog/et-en-pieds.html</loc>
+    <lastmod>2026-12-04</lastmod>
   </url>
 </urlset>
