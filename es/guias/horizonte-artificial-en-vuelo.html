@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>El horizonte artificial del iPhone en vuelo: ajustes y límites | AirHorizon</title>
+  <meta name="description" content="Usa AirHorizon como referencia de vuelo complementaria. Aprende a interpretar el cabeceo, el alabeo, la velocidad sobre el suelo y la altitud del iPhone, a configurarlo y a reconocer los límites de sus sensores.">
+  <link rel="canonical" href="https://airhorizon.app/es/guias/horizonte-artificial-en-vuelo.html">
+<link rel="alternate" hreflang="en" href="https://airhorizon.app/guides/iphone-attitude-indicator-in-flight.html" />
+<link rel="alternate" hreflang="es" href="https://airhorizon.app/es/guias/horizonte-artificial-en-vuelo.html" />
+<link rel="alternate" hreflang="x-default" href="https://airhorizon.app/guides/iphone-attitude-indicator-in-flight.html" />
+  <meta name="theme-color" content="#0a0e13">
+  <meta name="apple-itunes-app" content="app-id=1532431166, affiliate-data=pt=119355156&amp;ct=guide_reference_banner&amp;mt=8">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AirHorizon">
+  <meta property="og:title" content="Cómo leer el horizonte artificial del iPhone en vuelo">
+  <meta property="og:description" content="Una guía práctica con imágenes de vuelo, consejos para configurar la pantalla de AirHorizon y una explicación de los límites de los sensores del teléfono.">
+  <meta property="og:url" content="https://airhorizon.app/es/guias/horizonte-artificial-en-vuelo.html">
+  <meta property="og:image" content="https://airhorizon.app/assets/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="../../assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="../../assets/icon-180.png">
+  <link rel="stylesheet" href="../../assets/guides.css">
+  <script src="../../assets/guides.js" defer></script>
+<link rel="stylesheet" href="../../assets/languages.css" />
+</head>
+<body>
+<a class="skip-link" href="#article">Ir a la guía</a>
+<header class="site-header">
+  <nav class="wrap top-nav" aria-label="Navegación principal">
+    <a class="brand" href="../index.html"><img src="../../assets/icon-180.png" alt="" width="28" height="28">AirHorizon</a>
+    <a class="back-link" href="../index.html#guides">Todas las guías</a>
+    <details class="site-language">
+      <summary aria-label="Elegir idioma (Español)">ES</summary>
+      <div class="site-language-options">
+        <a href="../../guides/iphone-attitude-indicator-in-flight.html" lang="en" hreflang="en">English</a>
+        <a href="horizonte-artificial-en-vuelo.html" lang="es" hreflang="es" aria-current="page">Español</a>
+      </div>
+    </details>
+    <a class="button small" href="https://apps.apple.com/app/apple-store/id1532431166?pt=119355156&amp;mt=8&amp;ct=guide_reference_header">Ver en el App Store</a>
+  </nav>
+</header>
+<main id="article">
+  <article>
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Ruta de navegación"><a href="../index.html">AirHorizon</a><span aria-hidden="true">/</span><a href="../index.html#guides">Guías</a><span aria-hidden="true">/</span><span>Instrumentos de vuelo</span></nav>
+      <div class="guide-hero">
+        <div>
+          <p class="eyebrow">Instrumentos de vuelo · iPhone y iPad</p>
+          <h1>Cómo leer el horizonte artificial del iPhone durante un vuelo</h1>
+          <p class="intro">Un horizonte, un rumbo, una altitud que cambia. AirHorizon reúne las lecturas del teléfono en una sola pantalla para que puedas observarlas juntas.</p>
+          <p>Úsala como referencia complementaria. Aquí verás qué significa cada lectura, cómo configurar el teléfono y por qué los valores pueden diferir de los instrumentos de la aeronave.</p>
+          <p class="small-note">Solo para observación y referencia. No uses el teléfono para pilotar, navegar ni como respaldo si falla un instrumento de la aeronave.</p>
+          <p class="byline">Por Valerii Nikolaev, desarrollador de AirHorizon<br><time datetime="2026-10-14">14 de octubre de 2026</time></p>
+          <a class="text-link" href="#readings">Interpretar la pantalla <span aria-hidden="true">↓</span></a>
+        </div>
+        <figure class="demo">
+          <div class="video-shell" id="flight-video">
+            <a class="video-launch" href="https://www.youtube.com/watch?v=qDjKDRh2k0E" data-video-id="qDjKDRh2k0E" data-video-title="AirHorizon durante un vuelo en helicóptero sobre Río de Janeiro" aria-label="Ver en YouTube AirHorizon durante un vuelo en helicóptero">
+              <img src="https://i.ytimg.com/vi/qDjKDRh2k0E/hqdefault.jpg" alt="Vista previa de AirHorizon en un vuelo en helicóptero sobre Río de Janeiro" width="480" height="360">
+              <span class="play-mark" aria-hidden="true">▶</span>
+              <span class="play-label">Ver el video del vuelo</span>
+            </a>
+          </div>
+          <figcaption>AirHorizon durante un vuelo en helicóptero sobre Río de Janeiro. El video ilustra el uso de la app y no constituye una prueba de precisión. <a href="https://www.youtube.com/watch?v=qDjKDRh2k0E">Abrir en YouTube</a>.</figcaption>
+        </figure>
+      </div>
+      <div class="article-layout">
+        <aside class="contents">
+          <nav aria-label="En esta página">
+            <p>En esta guía</p>
+            <a href="#readings">Qué significan las lecturas</a>
+            <a href="#passenger-flight">Desde el asiento de un pasajero</a>
+            <a href="#setup">Configurar en tierra</a>
+            <a href="#limits">Cuando las lecturas difieren</a>
+            <a href="#questions">Preguntas habituales</a>
+            <a href="#try-it">Probar la pantalla</a>
+          </nav>
+        </aside>
+        <div class="prose">
+          <section id="readings">
+            <h2>Una pantalla, varias fuentes</h2>
+            <p>El indicador de actitud también se llama horizonte artificial. Aunque el horizonte ocupa el centro de la pantalla de AirHorizon, las cifras que lo rodean provienen de distintos sensores. Conocer la fuente ayuda a interpretar cada lectura.</p>
+            <h3>Cabeceo y alabeo del teléfono</h3>
+            <p>El horizonte utiliza los sensores de movimiento del dispositivo. El cabeceo muestra la inclinación hacia arriba o hacia abajo y el alabeo, la inclinación lateral. Si mueves el teléfono en la mano, cambia su referencia. Por eso importan un montaje fijo y la calibración.</p>
+            <h3>Velocidad sobre el suelo</h3>
+            <p>En modo autónomo, la velocidad se obtiene de los datos de ubicación del dispositivo. Es la velocidad sobre el suelo y no la velocidad indicada respecto al aire. No esperes que coincida con el anemómetro ni la uses para evaluar el margen de pérdida.</p>
+            <h3>Altitud según la fuente elegida</h3>
+            <p>AirHorizon ofrece altitud GPS y altitud barométrica en los dispositivos compatibles. La opción barométrica puede recurrir al GPS. <strong>Relative Altitude</strong> toma la lectura que elijas como cero local. No mide la altura libre sobre el terreno.</p>
+            <h3>La referencia del rumbo</h3>
+            <p><strong>True (Auto)</strong> usa el norte verdadero cuando está disponible y, en su defecto, el magnético. <strong>MAG</strong> identifica el uso de esa alternativa. <strong>Magnetic Only</strong> usa la referencia magnética. El metal y los imanes cercanos pueden alterar la lectura de la brújula.</p>
+            <h3>El variómetro y la tendencia de ascenso o descenso</h3>
+            <p>El variómetro combina el movimiento del dispositivo con la fuente de altitud seleccionada. El suavizado reduce el ruido e introduce un retraso en la respuesta. Con el sonido opcional puedes oír la tendencia. La respuesta y la sensibilidad determinan cómo se presenta.</p>
+            <p class="small-note">La descarga es gratuita. Los indicadores de rumbo, velocidad y altitud, el variómetro visual y sonoro y la telemetría externa requieren AirHorizon Pro. Las lecturas disponibles también dependen de los sensores y permisos del dispositivo.</p>
+          </section>
+          <section id="passenger-flight" class="flight-example">
+            <div>
+              <p class="step-label">Otra vista desde un vuelo</p>
+              <h2>Desde el asiento de un pasajero</h2>
+              <p>Mira AirHorizon junto a la ventanilla de un avión de pasajeros mientras aumentan la altitud y la velocidad sobre el suelo durante el ascenso. La vista exterior da contexto a las cifras.</p>
+              <p>Ten presente la fuente de altitud seleccionada. Las <a href="#limits">notas sobre fuentes y limitaciones</a> explican por qué la lectura puede diferir de la de un instrumento de la aeronave.</p>
+            </div>
+            <figure class="demo">
+              <div class="video-shell" id="passenger-video">
+                <a class="video-launch" href="https://www.youtube.com/watch?v=WyRGYLwj9Mk" data-video-id="WyRGYLwj9Mk" data-video-title="Desde el asiento de un pasajero, viendo cómo aumentan la altitud y la velocidad" aria-label="Ver en YouTube AirHorizon desde el asiento de un pasajero">
+                  <img src="https://i.ytimg.com/vi/WyRGYLwj9Mk/hqdefault.jpg" alt="AirHorizon junto a la ventanilla durante el ascenso" width="480" height="360" loading="lazy">
+                  <span class="play-mark" aria-hidden="true">▶</span>
+                  <span class="play-label">Ver el video desde el asiento del pasajero</span>
+                </a>
+              </div>
+              <figcaption>Así aumentan la altitud y la velocidad vistas desde el asiento de un pasajero. <a href="https://www.youtube.com/watch?v=WyRGYLwj9Mk">Abrir en YouTube</a>.</figcaption>
+            </figure>
+          </section>
+          <section id="setup">
+            <p class="step-label">Antes de usarlo</p>
+            <h2>Configura el dispositivo en tierra</h2>
+            <p>Familiarízate con la pantalla antes de volar. Coloca el teléfono en la orientación en la que lo usarás, abre la app e inclínalo suavemente para ver qué cambia.</p>
+            <ol>
+              <li><strong>Elige una posición estable.</strong> Fija el dispositivo donde no estorbe a los mandos ni a la vista. Elige la orientación vertical u horizontal antes de calibrar.</li>
+              <li><strong>Comprueba los permisos y las fuentes.</strong> Permite el acceso al movimiento y a la ubicación que requieran tus lecturas. Si antes usaste un simulador, comprueba <strong>Settings → External Source</strong> y vuelve a seleccionar el dispositivo en los canales que vayas a usar.</li>
+              <li><strong>Alinea el dispositivo cerca de la horizontal.</strong> Usa <strong>ALN</strong> para ajustar la referencia del horizonte a la posición de montaje. Un ángulo de calibración grande puede reducir la precisión. La calibración cambia la referencia y no verifica la precisión en vuelo.</li>
+              <li><strong>Revisa las unidades y el modo de altitud.</strong> Elige las unidades de velocidad y altitud que quieras utilizar. Comprueba <strong>Altitude Source</strong> y si <strong>Relative Altitude</strong> está activado antes de interpretar la cifra.</li>
+              <li><strong>Ajusta la pantalla para leerla bien.</strong> Ajusta la disposición, el brillo y el contraste. Si piensas usar el sonido del variómetro, pruébalo en tierra y evita que distraiga o dificulte oír las comunicaciones.</li>
+            </ol>
+            <p>Termina los ajustes antes de salir. Durante el vuelo, da prioridad al manejo de la aeronave y a la vista exterior.</p>
+          </section>
+          <section id="limits">
+            <h2>Cuando dos pantallas dan cifras distintas</h2>
+            <p>Comprueba primero si miden lo mismo. La velocidad sobre el suelo difiere de la velocidad respecto al aire. La altitud relativa y el altímetro del avión tienen referencias distintas. El rumbo verdadero y el magnético también pueden diferir.</p>
+            <p>Aunque las etiquetas coincidan, la precisión puede ser distinta. La aceleración, las vibraciones, las interferencias magnéticas, la pérdida de señal y el movimiento del teléfono afectan a las lecturas. El barómetro mide la presión alrededor del dispositivo, por lo que los cambios de presión en cabina pueden alterar la altitud mostrada.</p>
+            <div class="note">
+              <h3>Para qué sirve una pantalla de referencia</h3>
+              <p>Observa las lecturas y aprende qué representan. Para tomar decisiones de vuelo, utiliza los instrumentos de la aeronave y los procedimientos establecidos. AirHorizon no es un instrumento aeronáutico certificado ni debe usarse como referencia de actitud principal o de respaldo.</p>
+            </div>
+            <p>Que las cifras coincidan durante una parte del vuelo no valida el teléfono para cualquier maniobra o condición. Una animación fluida, una calibración o un video en vuelo tampoco demuestran que sea fiable como respaldo.</p>
+          </section>
+          <section id="questions">
+            <h2>Preguntas prácticas</h2>
+            <details>
+              <summary>¿Necesito un receptor aparte?</summary>
+              <p>En modo autónomo no hace falta un receptor aparte. AirHorizon utiliza los sensores y los datos de ubicación del iPhone o iPad. Las prestaciones varían. Algunos modelos de iPad no tienen GPS integrado y la disponibilidad del barómetro también varía.</p>
+            </details>
+            <details>
+              <summary>¿Puedo usar el teléfono si falla el indicador de actitud de la aeronave?</summary>
+              <p>No uses AirHorizon para esa función. La pantalla sirve como referencia complementaria de observación y no sustituye a un instrumento de emergencia. Sigue los procedimientos de la aeronave y usa el equipo previsto para ese fin.</p>
+            </details>
+            <details>
+              <summary>¿Por qué cambia el horizonte cuando muevo el teléfono?</summary>
+              <p>En modo autónomo, la actitud se obtiene de los sensores de movimiento del teléfono. Al moverlo, cambia lo que miden aunque la actitud del avión siga igual. Revisa el montaje y ajusta la referencia en tierra.</p>
+            </details>
+            <p class="support">¿Tienes dudas sobre una lectura o un ajuste? <a href="https://valnikodeveloper.github.io/support/?app=airhorizon">Pregúntale al desarrollador</a>. Indica tu modelo de dispositivo, la versión de la app y la fuente seleccionada.</p>
+          </section>
+          <section class="finish" id="try-it">
+            <p class="eyebrow">Empieza por la pantalla</p>
+            <h2>Conoce tus instrumentos de bolsillo</h2>
+            <p>Prueba AirHorizon en tierra, explora la interfaz y descubre qué lecturas ofrece tu dispositivo.</p>
+            <a class="button" href="https://apps.apple.com/app/apple-store/id1532431166?pt=119355156&amp;mt=8&amp;ct=guide_reference_footer">Descargar AirHorizon en el App Store</a>
+            <p class="small-note">Descarga gratuita · Los indicadores adicionales requieren Pro · Solo como referencia</p>
+          </section>
+          <div class="article-notes">
+            <p>¿También vuelas en simulador? AirHorizon Pro puede recibir su telemetría. Nuestra <a href="instrumentos-de-x-plane-12-en-el-ipad.html">guía de conexión con X-Plane 12</a> explica cómo configurarla.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+</main>
+<footer>
+  <div class="wrap">
+    <nav class="footer-links" aria-label="Pie de página"><a href="../index.html">AirHorizon</a><a href="../index.html#guides">Guías</a><a href="https://valnikodeveloper.github.io/support/?app=airhorizon">Soporte</a><a href="../privacidad.html">Política de privacidad</a><a href="../condiciones-de-uso.html">Condiciones de uso</a></nav>
+    <p>© <span id="year">2026</span> Valerii Nikolaev. Apple, iPhone y iPad son marcas de Apple Inc.</p>
+  </div>
+</footer>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Cómo leer el horizonte artificial del iPhone durante un vuelo",
+      "description": "AirHorizon como referencia complementaria en vuelo. Lecturas, configuración y límites de los sensores del teléfono.",
+      "mainEntityOfPage": "https://airhorizon.app/es/guias/horizonte-artificial-en-vuelo.html",
+      "datePublished": "2026-10-14",
+      "dateModified": "2026-10-14",
+      "inLanguage": "es",
+      "author": {
+        "@type": "Person",
+        "name": "Valerii Nikolaev",
+        "url": "https://airhorizon.app/es/"
+      },
+      "image": "https://airhorizon.app/assets/og.jpg"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "AirHorizon",
+          "item": "https://airhorizon.app/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guías",
+          "item": "https://airhorizon.app/es/#guides"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Instrumentos de vuelo",
+          "item": "https://airhorizon.app/es/guias/horizonte-artificial-en-vuelo.html"
+        }
+      ]
+    }
+  ]
+}</script>
+</body>
+</html>

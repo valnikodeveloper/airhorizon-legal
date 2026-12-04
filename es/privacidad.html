@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Política de privacidad | AirHorizon</title>
+  <link rel="canonical" href="https://airhorizon.app/es/privacidad.html">
+<link rel="alternate" hreflang="en" href="https://airhorizon.app/privacy.html" />
+<link rel="alternate" hreflang="es" href="https://airhorizon.app/es/privacidad.html" />
+<link rel="alternate" hreflang="x-default" href="https://airhorizon.app/privacy.html" />
+  <style>
+    :root {
+      --bg: #eef3f8;
+      --card: #ffffff;
+      --text: #102033;
+      --muted: #526273;
+      --line: #d8e1ea;
+      --accent: #0c5f8f;
+      --ok: #1f6f4a;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background:
+        radial-gradient(circle at top, rgba(12, 95, 143, 0.10), transparent 28%),
+        linear-gradient(180deg, #f4f8fb 0%, #eaf1f7 100%);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 28px 16px 48px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 24px;
+      box-shadow: 0 18px 50px rgba(16, 32, 51, 0.08);
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.95rem;
+      line-height: 1.2;
+    }
+    h2 {
+      margin-top: 28px;
+      margin-bottom: 10px;
+      color: var(--accent);
+      font-size: 1.14rem;
+    }
+    p, li {
+      color: var(--text);
+    }
+    .muted {
+      color: var(--muted);
+    }
+    ul {
+      padding-left: 1.2rem;
+    }
+    .notice {
+      border: 1px solid rgba(31, 111, 74, 0.16);
+      background: rgba(31, 111, 74, 0.06);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-top: 14px;
+    }
+    .notice p {
+      margin: 0;
+      color: var(--ok);
+      font-weight: 700;
+    }
+  </style>
+<link rel="stylesheet" href="../assets/languages.css" />
+</head>
+<body>
+  <main class="wrap">
+    <article class="card">
+      <details class="site-language">
+        <summary aria-label="Elegir idioma (Español)">ES</summary>
+        <div class="site-language-options">
+          <a href="../privacy.html" lang="en" hreflang="en">English</a>
+          <a href="privacidad.html" lang="es" hreflang="es" aria-current="page">Español</a>
+        </div>
+      </details>
+      <h1>Política de privacidad de AirHorizon</h1>
+
+      <p class="muted"><strong>Última actualización:</strong> 4 de diciembre de 2026</p>
+
+      <div class="notice">
+        <p>Esta política explica cómo Valerii Nikolaev (el desarrollador) trata la información en AirHorizon para iPhone y iPad. Puedes usar AirHorizon sin cuenta. No vendemos información personal ni mostramos anuncios de terceros. Los mapas en línea, las compras y el análisis opcional usan datos diferentes, como se explica a continuación.</p>
+      </div>
+
+      <h2>Instrumentos y telemetría externa</h2>
+
+      <p>AirHorizon procesa en tu dispositivo los datos de movimiento, brújula y barómetro, y los de ubicación para los que hayas dado permiso. Según la función, pueden incluir posición, trayectoria, velocidad, altitud, precisión y velocidad vertical. Cuando se activa External Source, la app puede recibir telemetría UDP por wifi o red cableada. Puede incluir posición y actitud de una aeronave simulada, lecturas de instrumentos y órdenes del director de vuelo. AirHorizon utiliza las fuentes seleccionadas para dibujar los instrumentos y la visión sintética, estimar la separación con el terreno y reproducir avisos opcionales.</p>
+
+      <p>AirHorizon no envía el flujo de datos sin procesar de los sensores o del simulador al desarrollador ni a Firebase. Las solicitudes de mapas en línea pueden revelar la zona que consultas, según se explica más abajo. Puedes gestionar los permisos de ubicación, actividad física y red local en los ajustes del sistema. Desactivar un permiso puede limitar las funciones que dependen de él.</p>
+
+      <h2>Variómetro y funcionamiento en segundo plano</h2>
+
+      <p>Con el variómetro y su sonido activados, AirHorizon puede seguir procesando mediciones o telemetría externa con la pantalla bloqueada o mientras usas otra app. Con permiso de ubicación, las actualizaciones en segundo plano pueden continuar aunque se haya elegido una fuente barométrica o externa. El variómetro usa búferes de medición temporales y genera los tonos en el dispositivo. No utiliza el micrófono ni guarda grabaciones de audio o trayectorias de vuelo. Desactiva el sonido del variómetro o el propio variómetro para detener este funcionamiento en segundo plano.</p>
+
+      <h2>Visión sintética, búsquedas y mapas sin conexión</h2>
+
+      <p>Al consultar el terreno o descargar una zona, AirHorizon puede solicitar teselas del área mostrada o seleccionada, incluido el entorno de tu dispositivo o de una aeronave simulada. Los identificadores de las teselas revelan la zona geográfica. El servidor al que te conectas también recibe tu dirección IP. Según los datos, las solicitudes se envían al servicio de mapas de AirHorizon o directamente a fuentes como OpenFreeMap, AWS, Terrascope o GitHub. Para conocer las fuentes y las atribuciones, consulta los <a href="creditos-de-los-datos-cartograficos.html">créditos de los datos cartográficos</a>.</p>
+
+      <p>El selector de zonas sin conexión muestra un mapa base de Apple Maps. Al buscar ciudades, el servicio de mapas de AirHorizon recibe el texto introducido y busca en su propia copia del índice de GeoNames. Para sugerir un nombre de zona, recibe las coordenadas del centro seleccionado, que pueden coincidir con tu ubicación. Nuestro servicio de mapas no registra estas búsquedas ni coordenadas en los registros de la aplicación. Si eliges <strong>Search Apple Maps</strong>, se envían a Apple el texto de búsqueda y la región mostrada. En las configuraciones que recurren a Apple para localizar ciudades, la app también utiliza sus servicios de búsqueda y geocodificación inversa. Consulta <a href="https://www.apple.com/legal/privacy/data/en/apple-maps/">Apple Maps y la privacidad</a>.</p>
+
+      <p>Nuestro servicio de mapas usa Cloudflare para recibir conexiones y Apple App Attest para verificar instalaciones. Para controlar el acceso y prevenir abusos almacenamos identificadores de claves de verificación y claves públicas, comprobantes de atestación, contadores de verificación, registros de sesión de corta duración y cuotas de uso. Para las cuotas por IP usamos un hash de la dirección calculado con clave. Las sesiones y los registros de cuotas temporales caducan. Conservamos los registros de alta y verificación para validar solicitudes posteriores.</p>
+
+      <p>El dispositivo almacena temporalmente los datos recibidos y conserva las zonas guardadas hasta que las elimines en Offline Terrain. La app marca los paquetes de mapas guardados para excluirlos de las copias de seguridad del dispositivo. <strong>Use Downloaded Terrain Only</strong> limita la visualización del terreno a las zonas guardadas. El selector conserva en el dispositivo hasta tres ciudades de GeoNames seleccionadas recientemente y permite borrar esa lista. Las funciones de mapas operan con independencia del consentimiento para el análisis.</p>
+
+      <h2>Análisis opcional y atribución de Apple Ads</h2>
+
+      <p>Puedes usar la app con el análisis desactivado. AirHorizon activa Google Firebase Analytics y comprueba la atribución de Apple Ads solo cuando habilitas a la vez <strong>App Usage y Apple Ads Attribution</strong>. Puedes cambiar ambas opciones en Settings → Analytics. Si desactivas cualquiera de ellas, AirHorizon deja de enviar informes opcionales y borra el resultado de atribución guardado en el dispositivo. La app descarta los eventos de uso mientras la recopilación está desactivada.</p>
+
+      <p>Con ambas opciones activadas, usamos Firebase para entender el uso de funciones, el rendimiento, los ajustes y las compras. Por ejemplo, AirHorizon puede informar del resultado de una descarga de mapa, de un ajuste del indicador de terreno o los avisos de voz, de la respuesta al mensaje de advertencia del terreno o del reconocimiento del formato de paquetes Condor o X-Plane. Los informes excluyen las coordenadas GPS, rutas, textos de búsqueda, nombres de zonas, lecturas en directo, paquetes sin procesar y direcciones de red local.</p>
+
+      <p>Firebase Analytics puede procesar eventos de la app y de sesión, eventos de compra, las versiones de la app y del sistema, datos del dispositivo, una región aproximada deducida de la conexión y un identificador de análisis seudónimo. AirHorizon no establece un identificador de cuenta para el análisis ni habilita el almacenamiento publicitario, los anuncios personalizados o el seguimiento entre apps. Desactivar el análisis no elimina los eventos ya enviados. El plazo de conservación depende de la configuración de nuestra propiedad de Analytics. Consulta la <a href="https://firebase.google.com/support/privacy">información de privacidad de Firebase</a> y <a href="https://policies.google.com/privacy">política de privacidad de Google</a>.</p>
+
+      <p>Para medir qué anuncios de Apple Ads generan descargas y compras, AirHorizon envía a Apple un token de AdServices y comunica a Firebase el resultado de la atribución. Puede incluir identificadores de campaña, grupo de anuncios y palabra clave, además del tipo de descarga. Con tu consentimiento, AirHorizon también puede comunicar una compra de un producto que cumpla los requisitos y que StoreKit haya verificado, incluso si se realizó antes de que activaras el análisis. Consulta <a href="https://www.apple.com/legal/privacy/data/en/apple-advertising/">Publicidad de Apple y privacidad</a>.</p>
+
+      <h2>Compras y notificaciones de suscripciones</h2>
+
+      <p>AirHorizon utiliza StoreKit de Apple para comprobar los derechos de compra y desbloquear funciones de pago. El desarrollador no recibe los datos completos de tu tarjeta. Con independencia del análisis opcional, nuestro servidor puede recibir notificaciones del App Store sobre compras, pruebas, renovaciones, cancelaciones, vencimientos, incidencias de facturación y reembolsos.</p>
+
+      <p>Procesamos estas notificaciones mediante un Worker de Cloudflare y enviamos un resumen con un bot al chat privado de Telegram del desarrollador para supervisar las compras y las suscripciones. Puede incluir el tipo de evento, producto, precio, moneda, país de la tienda, fechas, compilación de la app, estado de En familia y un identificador abreviado de transacción. Usamos los resúmenes el tiempo necesario para supervisar las compras e investigar incidencias de facturación. Consulta las políticas de privacidad de <a href="https://www.apple.com/legal/privacy/">Apple</a>, <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a> y <a href="https://telegram.org/privacy">Telegram</a>.</p>
+
+      <h2>Comentarios del blog</h2>
+
+      <p>Al comentar en el blog de AirHorizon, Hakanai Connect guarda el nombre que introduces, el comentario, la dirección del artículo y la hora de envío. Tu nombre y comentario son públicos cuando se publican. Puedes facilitar un correo para recibir notificaciones de respuestas. Los moderadores pueden ver esa dirección. El servicio también trata información del navegador y un hash de tu dirección IP para prevenir abusos. <a href="https://connect.hakanai.io/docs/account/privacy">Información de privacidad de Hakanai Connect</a>.</p>
+
+      <h2>Otros datos almacenados, soporte y solicitudes de privacidad</h2>
+
+      <p>AirHorizon guarda en el dispositivo los ajustes de los instrumentos, la calibración, las unidades, las preferencias de sonido y las opciones de análisis. Según la configuración del sistema, algunos ajustes pueden incluirse en las copias de seguridad. Si contactas con el desarrollador, utilizamos los datos de contacto y la información que decidas compartir para responderte y dar seguimiento a tu consulta. Si abres nuestro sitio web o un enlace de soporte o documentación, el servidor recibe tu solicitud web. Nuestro sitio utiliza <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Pages</a>. Exigimos que los terceros con quienes compartimos datos de usuarios de la app los protejan al menos según el estándar de esta política. Los servicios externos describen en sus propias políticas cómo tratan y conservan los datos y pueden procesarlos fuera de tu país.</p>
+
+      <p>Para hacer preguntas o solicitar acceso, rectificación o eliminación de la información que el desarrollador conserve sobre ti, escribe a Valerii Nikolaev a <a href="mailto:valnikodeveloper@gmail.com">valnikodeveloper@gmail.com</a>. Es posible que necesitemos información para verificar la solicitud o identificar un registro. Con la información disponible no siempre podemos vincular un registro seudónimo a una persona.</p>
+
+      <h2>Menores y actualizaciones de la política</h2>
+
+      <p>AirHorizon no está dirigida a menores de 13 años. No recopilamos deliberadamente información personal de menores de 13 años. Publicaremos aquí las modificaciones de esta política y actualizaremos la fecha que aparece arriba.</p>
+    </article>
+  </main>
+</body>
+</html>

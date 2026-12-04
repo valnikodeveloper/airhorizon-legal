@@ -5,7 +5,8 @@ document.querySelectorAll('.video-launch').forEach((videoLink) => {
   const playButton = document.createElement('button');
   playButton.className = videoLink.className;
   playButton.type = 'button';
-  playButton.setAttribute('aria-label', `Play ${videoTitle}`);
+  const playLabel = videoLink.getAttribute('aria-label') || `Play ${videoTitle}`;
+  playButton.setAttribute('aria-label', playLabel);
   playButton.append(...videoLink.childNodes);
   videoLink.replaceWith(playButton);
   playButton.addEventListener('click', () => {

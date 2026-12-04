@@ -1,0 +1,720 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Horizonte artificial para iPhone y iPad | AirHorizon</title>
+<meta name="description" content="Un horizonte artificial para iPhone y iPad. Consulta el cabeceo, el alabeo y los datos de vuelo como referencia complementaria. Aprende a configurarlo y conoce los límites de los sensores.">
+<link rel="canonical" href="https://airhorizon.app/es/">
+<link rel="alternate" hreflang="en" href="https://airhorizon.app/" />
+<link rel="alternate" hreflang="fr" href="https://airhorizon.app/fr/" />
+<link rel="alternate" hreflang="es" href="https://airhorizon.app/es/" />
+<link rel="alternate" hreflang="x-default" href="https://airhorizon.app/" />
+<meta name="theme-color" content="#0a0e13">
+
+<!-- Smart App Banner: shows an install strip when the page is opened in Safari on iOS -->
+<meta name="apple-itunes-app" content="app-id=1532431166">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AirHorizon">
+<meta property="og:title" content="Horizonte artificial para iPhone y iPad | AirHorizon">
+<meta property="og:description" content="Un horizonte artificial para iPhone y iPad. Consulta el cabeceo, el alabeo y los datos de vuelo como referencia complementaria. Aprende a configurarlo y conoce los límites de los sensores.">
+<meta property="og:url" content="https://airhorizon.app/es/">
+<meta property="og:image" content="https://airhorizon.app/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Horizonte artificial para iPhone y iPad | AirHorizon">
+<meta name="twitter:description" content="Un horizonte artificial para iPhone y iPad. Consulta el cabeceo, el alabeo y los datos de vuelo como referencia complementaria. Aprende a configurarlo y conoce los límites de los sensores.">
+<meta name="twitter:image" content="https://airhorizon.app/assets/og.jpg">
+
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
+<link rel="apple-touch-icon" href="../assets/icon-180.png">
+
+<link rel="stylesheet" href="../assets/landing.css">
+<link rel="stylesheet" href="../assets/languages.css" />
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top">
+      <img src="../assets/icon-180.png" alt="Icono de AirHorizon" width="28" height="28">
+      AirHorizon
+    </a>
+    <nav class="nav-links">
+      <a href="#features">Funciones</a>
+      <a href="#ipad">iPad</a>
+      <a href="#videos">En acción</a>
+      <a href="#guides">Guías</a>
+      <a href="blog/index.html">Blog</a>
+      <a href="#simulator">Simuladores</a>
+      <a href="#faq">Preguntas frecuentes</a>
+    </nav>
+
+    <details class="site-language">
+      <summary aria-label="Elegir idioma (Español)">ES</summary>
+      <div class="site-language-options">
+        <a href="../index.html" lang="en" hreflang="en">English</a>
+        <a href="../fr/index.html" lang="fr" hreflang="fr">Français</a>
+        <a href="index.html" lang="es" hreflang="es" aria-current="page">Español</a>
+      </div>
+    </details>
+    <a class="btn small cta" href="https://apps.apple.com/app/apple-store/id1532431166?pt=119355156&amp;mt=8&amp;ct=landing_header">App Store</a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============ HERO ============ -->
+<section class="wrap hero">
+  <div>
+    <span class="eyebrow">Gratis en el App Store</span>
+    <h1>AirHorizon, tu horizonte artificial</h1>
+    <p class="hero-sub">Visión sintética en AirHorizon Pro</p>
+    <p class="lead">
+      Observa cómo el horizonte acompaña al avión mientras vira en un cañón. La visión sintética muestra el relieve bajo la escala de cabeceo. Descarga la zona con antelación para verla sin conexión.
+    </p>
+    <p class="hero-meta">Solo como referencia. Basa tus decisiones de vuelo en los instrumentos de la aeronave. No uses el teléfono como instrumento de respaldo.</p>
+    <div class="hero-actions">
+      <a class="btn" href="https://apps.apple.com/app/apple-store/id1532431166?pt=119355156&amp;mt=8&amp;ct=landing_hero">Descargar en el App Store</a>
+      <a class="btn ghost" href="#features">Explorar las funciones</a>
+    </div>
+    <p class="hero-meta">Descarga gratuita · iOS 18.1 o posterior · Sin cuenta</p>
+  </div>
+  <div class="hero-demo">
+    <video class="demo-phone" id="synthetic-vision" src="../assets/synthetic-vision.mp4?v=2" poster="../assets/synthetic-vision.jpg?v=2" width="756" height="1546" controls autoplay muted loop playsinline aria-label="Demostración de la visión sintética con terreno en 3D bajo los instrumentos de vuelo"></video>
+    <div class="demo-controls" hidden>
+      <button class="demo-toggle" data-play data-pause="Pausar" type="button" aria-controls="synthetic-vision">Reproducir</button>
+      <button class="demo-toggle" data-sound data-mute="Silenciar" type="button" aria-controls="synthetic-vision">Activar sonido</button>
+    </div>
+  </div>
+</section>
+
+<section class="wrap hero" aria-labelledby="classic-title">
+  <div>
+    <h2 class="demo-title" id="classic-title">La pantalla de vuelo clásica</h2>
+    <p class="lead">Sigue el cabeceo y el alabeo en el horizonte artificial. Las escalas verticales muestran la velocidad sobre el suelo y la altitud. El variómetro indica a qué ritmo asciende o desciende el avión.</p>
+  </div>
+  <div class="hero-demo">
+    <video class="demo-phone" id="classic-hud" src="../assets/classic-hud.mp4?v=2" poster="../assets/classic-hud.jpg?v=2" width="756" height="1546" controls autoplay muted loop playsinline aria-label="Demostración del HUD clásico con horizonte artificial, velocidad sobre el suelo, altitud y variómetro"></video>
+    <div class="demo-controls" hidden>
+      <button class="demo-toggle" data-play data-pause="Pausar" type="button" aria-controls="classic-hud">Reproducir</button>
+      <button class="demo-toggle" data-sound data-mute="Silenciar" type="button" aria-controls="classic-hud">Activar sonido</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FEATURES ============ -->
+<section class="wrap" id="features">
+  <h2>Todo en una pantalla</h2>
+  <p class="lead">Un HUD que puedes leer de un vistazo, de día, de noche y en movimiento.</p>
+  <div class="grid cols-3" style="margin-top:26px">
+    <div class="card">
+      <span class="ic" aria-hidden="true">🛩️</span>
+      <h3>Cabeceo y alabeo en tiempo real</h3>
+      <p>El horizonte artificial responde a los sensores de movimiento del dispositivo. Alinéalo con el dispositivo casi nivelado para compensar el ángulo del soporte.</p>
+    </div>
+    <div class="card">
+      <span class="ic" aria-hidden="true">📈</span>
+      <h3>Escalas de velocidad y altitud</h3>
+      <p>Consulta la velocidad sobre el suelo y la altitud en las unidades que elijas. Puedes usar altitud GPS o barométrica en dispositivos compatibles. Disponible con Pro.</p>
+    </div>
+    <div class="card">
+      <span class="ic" aria-hidden="true">🧭</span>
+      <h3>Escala de rumbo con marcas</h3>
+      <p>Marca un rumbo con un toque para conservar la referencia. Si la marca sale de la pantalla, una flecha indica dónde encontrarla.</p>
+    </div>
+    <div class="card">
+      <span class="ic" aria-hidden="true">🌙</span>
+      <h3>HUD nocturno</h3>
+      <p>La paleta nocturna reduce la luz emitida. Ajusta el contraste del HUD y del suelo para leer los instrumentos sin perder la adaptación a la oscuridad.</p>
+    </div>
+    <div class="card">
+      <span class="ic" aria-hidden="true">📐</span>
+      <h3>Variómetro visual y sonoro</h3>
+      <p>Consulta la velocidad vertical y, si quieres, escucha los avisos de ascenso y descenso. Usa los sensores del dispositivo o los datos de X-Plane o Condor 3. <a href="#variometer">Descubre el variómetro</a>.</p>
+    </div>
+    <div class="card">
+      <span class="ic" aria-hidden="true">✳️</span>
+      <h3>Modo director de vuelo de X-Plane</h3>
+      <p>Las barras de guía siguen las órdenes del director de vuelo de X-Plane. Activa la salida de datos correspondiente en el simulador. Condor 3 no proporciona esas órdenes.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STANDALONE ============ -->
+<section class="wrap">
+  <h2>Un horizonte artificial en tu iPhone o iPad</h2>
+  <p class="lead">
+    El indicador de actitud también se llama horizonte artificial. Muestra el cabeceo, es decir, cuánto apunta el morro hacia arriba o hacia abajo, y el alabeo, la inclinación hacia un lado u otro. AirHorizon lo lleva a tu teléfono o tableta junto con el rumbo, la velocidad sobre el suelo y la altitud.
+  </p>
+  <p class="lead">
+    <strong>En modo autónomo, la app sigue el movimiento del dispositivo.</strong> Inclina el teléfono y verás cómo responde el horizonte. La velocidad y la altitud dependen de la ubicación y de los sensores disponibles. Puedes probar este modo sin simulador ni receptor externo.
+  </p>
+  <p class="lead"><a href="guias/horizonte-artificial-en-vuelo.html">Lee la guía de los instrumentos</a> para aprender a configurarlos, interpretar las lecturas y conocer los límites de los sensores del teléfono.</p>
+  <div class="grid cols-3" style="margin-top:26px">
+    <div class="card"><h3>Procesamiento en el dispositivo</h3><p>Los datos de los sensores se procesan en tu dispositivo. No hace falta crear una cuenta ni registrarse para usar la telemetría.</p></div>
+    <div class="card"><h3>En vertical o en horizontal</h3><p>Coloca el teléfono en tu soporte y calibra el horizonte para compensar el ángulo de montaje.</p></div>
+    <div class="card"><h3>iPhone y iPad</h3><p>Una sola descarga gratuita, con una interfaz adaptada a cada pantalla. <a href="#ipad">Así se ve en el iPad</a>.</p></div>
+  </div>
+</section>
+
+<!-- ============ VARIOMETER ============ -->
+<section class="wrap" id="variometer">
+  <span class="eyebrow">Variómetro · AirHorizon Pro</span>
+  <h2>Ve y escucha los ascensos y descensos</h2>
+  <p class="lead">Sigue la velocidad vertical en el HUD y activa los avisos sonoros si quieres. En Settings › Variometer puedes elegir la fuente, las unidades, la sensibilidad y la respuesta.</p>
+  <div class="grid cols-3" style="margin-top:26px">
+    <div class="card">
+      <h3>Sensores del dispositivo</h3>
+      <p>Combina los datos de movimiento con la altitud barométrica o GPS. En Auto se usa el barómetro cuando está disponible y se recurre al GPS si faltan datos de presión.</p>
+    </div>
+    <div class="card">
+      <h3>Datos de vuelo externos</h3>
+      <p>Recibe las lecturas del variómetro de X-Plane 11, X-Plane 12 o Condor 3 a través de tu red local.
+      <a href="#simulator">Ver la guía de conexión</a>.</p>
+    </div>
+    <div class="card">
+      <h3>Sonido opcional</h3>
+      <p>Activa el sonido para oír los ascensos y descensos. El variómetro puede seguir funcionando con la pantalla bloqueada o mientras usas otra app, según los permisos y los límites del sistema.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SCREENSHOTS ============ -->
+<section class="wrap">
+  <h2>Así se ve en la cabina</h2>
+  <p class="lead">Desliza para ver los modos de visualización.</p>
+  <div class="shots" style="margin-top:26px">
+    <figure><img src="../assets/iphone-terrain.webp" alt="Terreno en 3D detrás de los instrumentos de vuelo en un iPhone" width="620" height="1348" loading="lazy"><figcaption>Visión sintética</figcaption></figure>
+    <figure><img src="../assets/iphone-offline-map.webp" alt="Mapa del iPhone con una zona seleccionada para descargar" width="620" height="1348" loading="lazy"><figcaption>Mapas sin conexión</figcaption></figure>
+    <figure><img src="../assets/iphone-telemetry.webp" alt="iPhone en horizontal con telemetría del simulador sobre el relieve" width="620" height="1348" loading="lazy"><figcaption>Telemetría de vuelo en directo</figcaption></figure>
+    <figure><img src="../assets/shot-1.webp?v=62ec09afa7" alt="AirHorizon en un iPhone con cabeceo, alabeo, velocidad sobre el suelo, altitud y variómetro" width="620" height="1344" loading="lazy"><figcaption>Cabeceo, alabeo, velocidad, altitud y variómetro</figcaption></figure>
+    <figure><img src="../assets/shot-2.webp?v=2cd73af460" alt="Escala de rumbo de AirHorizon con una referencia marcada" width="620" height="1344" loading="lazy"><figcaption>Escala de rumbo y marcas</figcaption></figure>
+    <figure><img src="../assets/shot-3.webp?v=95fb688e28" alt="AirHorizon en un iPhone con telemetría externa, probado con X-Plane 11, X-Plane 12 y Condor 3" width="620" height="1344" loading="lazy"><figcaption>Telemetría de vuelo en directo</figcaption></figure>
+    <figure><img src="../assets/shot-4.webp?v=82e590134e" alt="Paleta nocturna del HUD con contraste ajustable" width="620" height="1344" loading="lazy"><figcaption>HUD nocturno</figcaption></figure>
+    <figure><img src="../assets/shot-5.webp?v=8365347a6d" alt="AirHorizon con la escala de cabeceo ensanchada en vertical" width="620" height="1344" loading="lazy"><figcaption>Escala de cabeceo ajustable</figcaption></figure>
+    <figure><img src="../assets/shot-6.webp?v=f71494a9a6" alt="Flechas que indican la dirección de las marcas fuera de pantalla" width="620" height="1344" loading="lazy"><figcaption>Flechas para las marcas fuera de pantalla</figcaption></figure>
+  </div>
+</section>
+
+<!-- ============ IPAD ============ -->
+<section class="wrap" id="ipad">
+  <span class="eyebrow">iPad</span>
+  <h2>El mismo instrumento en una pantalla más grande</h2>
+  <p class="lead">
+    AirHorizon es una app universal. Con una sola descarga gratuita tienes la versión nativa para iPhone y iPad. En el iPad hay más espacio para el horizonte y las escalas de cabeceo, velocidad y altitud. Puedes leer los datos desde más lejos, por ejemplo, con la tableta sobre el escritorio junto al simulador.
+  </p>
+
+  <div class="grid cols-3" style="margin-top:26px">
+    <figure class="ipad-shot"><img src="../assets/ipad-terrain.webp" alt="iPad con la escala de cabeceo sobre el relieve en 3D" width="900" height="1201" loading="lazy"><figcaption>Visión sintética</figcaption></figure>
+    <figure class="ipad-shot"><img src="../assets/ipad-instruments.webp" alt="iPad con el horizonte artificial, las escalas de velocidad y altitud y el variómetro" width="900" height="1201" loading="lazy"><figcaption>Cabeceo y alabeo en tiempo real</figcaption></figure>
+    <figure class="ipad-shot"><img src="../assets/ipad-telemetry.webp" alt="iPad en horizontal con la telemetría del simulador sobre el relieve" width="900" height="1201" loading="lazy"><figcaption>Telemetría de vuelo en directo</figcaption></figure>
+    <figure class="ipad-shot">
+      <img src="../assets/ipad-1.webp?v=09f70c814a" alt="AirHorizon en el iPad con cabeceo, alabeo, velocidad, altitud y variómetro" width="900" height="1201" loading="lazy">
+      <figcaption>Cabeceo, alabeo, velocidad, altitud y variómetro</figcaption>
+    </figure>
+    <figure class="ipad-shot">
+      <img src="../assets/ipad-2.webp?v=0385fe4828" alt="AirHorizon en el iPad con datos de vuelo externos" width="900" height="1201" loading="lazy">
+      <figcaption>Telemetría de vuelo en directo</figcaption>
+    </figure>
+    <figure class="ipad-shot">
+      <img src="../assets/ipad-3.webp?v=1b6ad96cd8" alt="AirHorizon en el iPad con la paleta nocturna del HUD" width="900" height="1201" loading="lazy">
+      <figcaption>Paleta nocturna para cabinas oscuras</figcaption>
+    </figure>
+    <figure class="ipad-shot">
+      <img src="../assets/ipad-4.webp?v=b2434d74d0" alt="AirHorizon en el iPad con la escala de cabeceo ensanchada en vertical" width="900" height="1201" loading="lazy">
+      <figcaption>Anchura de la escala adaptada a la pantalla del iPad</figcaption>
+    </figure>
+    <figure class="ipad-shot">
+      <img src="../assets/ipad-5.webp?v=7430d6964a" alt="AirHorizon en el iPad con un rumbo marcado en la escala" width="900" height="1201" loading="lazy">
+      <figcaption>Marcas de rumbo con un toque</figcaption>
+    </figure>
+    <figure class="ipad-shot">
+      <img src="../assets/ipad-6.webp?v=605bc4faf6" alt="AirHorizon en el iPad con flechas hacia las marcas fuera de pantalla" width="900" height="1201" loading="lazy">
+      <figcaption>Las flechas te ayudan a encontrar las marcas que quedan fuera de la pantalla</figcaption>
+    </figure>
+  </div>
+
+  <p style="margin-top:26px;color:var(--muted);font-size:.94rem">
+    La telemetría de X-Plane 11 y X-Plane 12 se ha probado en iPhone y iPad. Los <a href="#simulator">pasos de conexión</a> son los mismos en ambos. Usa la dirección IP del dispositivo que recibe los datos.
+  </p>
+</section>
+
+<!-- ============ GUIDES ============ -->
+<section class="wrap" id="guides" aria-labelledby="guides-heading">
+  <h2 id="guides-heading">Conoce tus instrumentos de vuelo</h2>
+  <p class="lead">Aprende a interpretar las lecturas, configura tu dispositivo y descubre qué más puedes hacer con AirHorizon.</p>
+  <article class="guide-feature">
+    <div>
+      <p class="guide-label">AirHorizon Pro</p>
+      <h3>Cómo usar el variómetro en AirHorizon</h3>
+      <p>Consulta la velocidad de ascenso o descenso, elige la fuente y las unidades, y ajusta la sensibilidad, la respuesta y el sonido en AirHorizon Pro.</p>
+      <a class="btn" href="guias/usar-el-variometro.html">Leer la guía</a>
+    </div>
+    <figure class="guide-visual unit-preview"><img src="../assets/variometer/flight-display.webp" alt="" width="1656" height="810" loading="lazy"></figure>
+  </article>
+  <article class="guide-feature">
+    <div>
+      <p class="guide-label">AirHorizon Pro</p>
+      <h3>Cambia las unidades en la pantalla de vuelo</h3>
+      <p>Consulta la altitud en metros o pies, alterna entre tres unidades de velocidad sobre el suelo y cambia el variómetro de m/s a ft/min con un toque.</p>
+      <a class="btn" href="guias/cambiar-las-unidades-del-hud.html">Leer la guía <span aria-hidden="true">→</span></a>
+    </div>
+    <figure class="guide-visual unit-preview"><img src="../assets/fast-units/hud-landscape.webp" alt="" width="1656" height="810" loading="lazy"></figure>
+  </article>
+  <article class="guide-feature">
+    <div>
+      <p class="guide-label">Visión sintética</p>
+      <h3>Descargar el terreno para usarlo sin conexión</h3>
+      <p>Busca un lugar en el mapa, guarda la zona en tu dispositivo y explora su relieve en 3D con AirHorizon Pro.</p>
+      <a class="btn" href="guias/descargar-terreno-sin-conexion.html">Leer la guía de terreno sin conexión</a>
+    </div>
+    <figure class="guide-visual">
+      <img src="../assets/iphone-offline-map.webp" alt="" width="620" height="1348" loading="lazy">
+    </figure>
+  </article>
+  <article class="guide-feature">
+    <div>
+      <p class="guide-label">Primeros pasos · Instrumentos de vuelo</p>
+      <h3>Cómo leer el horizonte artificial del iPhone durante un vuelo</h3>
+      <p>Mira AirHorizon durante un vuelo en helicóptero y descubre de dónde salen el cabeceo, el alabeo, la velocidad y la altitud. Una guía para configurar la app y conocer los límites de los sensores del teléfono.</p>
+      <a class="btn" href="guias/horizonte-artificial-en-vuelo.html">Leer la guía <span aria-hidden="true">→</span></a>
+    </div>
+    <figure class="guide-visual">
+      <a href="guias/horizonte-artificial-en-vuelo.html" tabindex="-1" aria-hidden="true">
+        <img src="../assets/shot-1.webp?v=62ec09afa7" alt="" width="620" height="1344" loading="lazy">
+      </a>
+    </figure>
+  </article>
+  <article class="guide-feature">
+    <div>
+      <p class="guide-label">Configuración de X-Plane 12</p>
+      <h3>Deja el paisaje en el monitor y lleva los instrumentos al iPad</h3>
+      <p>Mira AirHorizon en acción con X-Plane y conecta tu pantalla. La guía explica cómo configurar la red, qué datos enviar y qué revisar si falta alguna lectura.</p>
+      <p>La telemetría del simulador requiere AirHorizon Pro.</p>
+      <a class="btn" href="guias/instrumentos-de-x-plane-12-en-el-ipad.html">Ver cómo se configura <span aria-hidden="true">→</span></a>
+    </div>
+    <figure class="guide-visual">
+      <a href="guias/instrumentos-de-x-plane-12-en-el-ipad.html" tabindex="-1" aria-hidden="true">
+        <img src="../assets/ipad-2.webp?v=0385fe4828" alt="" width="900" height="1201" loading="lazy">
+      </a>
+    </figure>
+  </article>
+  <aside class="blog-teaser">
+    <a class="blog-teaser-photo" href="blog/como-el-parapente-cambio-mi-vida.html" aria-label="¿Cómo cambió radicalmente mi vida el parapente?"><img src="../assets/variometer/launch.webp" width="1892" height="1064" alt="" loading="lazy"></a>
+    <div><a href="blog/index.html">En el blog</a>
+      <h3><a href="blog/como-el-parapente-cambio-mi-vida.html">¿Cómo cambió radicalmente mi vida el parapente?</a></h3>
+      <a href="blog/y-en-pies.html">¿Quieres ver la altitud y la velocidad en otras unidades en tu dispositivo en un instante?</a>
+    </div>
+  </aside>
+</section>
+
+<!-- ============ VIDEOS ============ -->
+<section class="wrap" id="videos">
+  <h2>AirHorizon en acción</h2>
+  <p class="lead">Videos cortos del simulador y del mundo real.</p>
+  <div class="videos" style="margin-top:26px">
+
+
+
+    <div class="video-card">
+      <button class="video-thumb" data-yt="qDjKDRh2k0E" aria-label="Reproducir el vuelo en helicóptero sobre Río de Janeiro">
+        <img src="https://i.ytimg.com/vi/qDjKDRh2k0E/hqdefault.jpg" alt="AirHorizon en funcionamiento durante un vuelo en helicóptero sobre Río de Janeiro" loading="lazy">
+      </button>
+      <p>En helicóptero sobre Río de Janeiro, pasando junto al Cristo Redentor</p>
+    </div>
+
+    <div class="video-card">
+      <button class="video-thumb" data-yt="WyRGYLwj9Mk" aria-label="Reproducir el ascenso visto desde el asiento de un pasajero">
+        <img src="https://i.ytimg.com/vi/WyRGYLwj9Mk/hqdefault.jpg" alt="AirHorizon muestra la altitud y la velocidad desde el asiento de un pasajero" loading="lazy">
+      </button>
+      <p>Desde el asiento de un pasajero, viendo cómo aumentan la altitud y la velocidad</p>
+    </div>
+
+    <div class="video-card">
+      <button class="video-thumb" data-yt="aWxjg-deUHE" aria-label="Reproducir la prueba de los sensores en un auto en movimiento">
+        <img src="https://i.ytimg.com/vi/aWxjg-deUHE/hqdefault.jpg" alt="Prueba de los sensores de AirHorizon desde el asiento trasero de un auto" loading="lazy">
+      </button>
+      <p>Cómo responden los sensores desde el asiento trasero de un auto en marcha</p>
+    </div>
+
+    <div class="video-card">
+      <button class="video-thumb" data-yt="Hcep4RRqKKI" aria-label="Reproducir la demostración de AirHorizon con X-Plane 12">
+        <img src="https://i.ytimg.com/vi/Hcep4RRqKKI/hqdefault.jpg" alt="AirHorizon muestra la altitud, la velocidad y el director de vuelo junto a X-Plane 12" loading="lazy">
+      </button>
+      <p>X-Plane 12 con altitud, velocidad y director de vuelo en tiempo real</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============ SIMULATOR SETUP ============ -->
+<section class="wrap" id="simulator">
+  <span class="eyebrow">Conexión al simulador</span>
+  <h2>Conecta X-Plane o Condor 3</h2>
+  <p class="lead">
+    Lleva los datos del vuelo al mismo HUD. Elige qué lecturas proceden de una fuente externa, incluido el variómetro. Ambos simuladores envían datos a AirHorizon por tu red local a través del puerto UDP <code>49000</code>.
+  </p>
+
+  <div class="steps" style="margin-top:26px">
+    <div class="step">
+      <h3>Elige USB o wifi</h3>
+      <p>Si tienes un Mac y un dispositivo con punto de acceso personal, sigue los <a href="#usb-setup">pasos de conexión por USB</a> para una conexión más estable. Si usas wifi, conecta ambos equipos a la misma red y copia la IP del dispositivo desde <strong>Ajustes › Wi-Fi › ⓘ › Dirección IP</strong>.</p>
+    </div>
+    <div class="step">
+      <h3>Configura el simulador</h3>
+      <p>Sigue las instrucciones de <a href="#xplane-setup">X-Plane</a> o <a href="#condor-setup">Condor 3</a> que aparecen más abajo. Introduce la IP del dispositivo como destino y usa el puerto <code>49000</code>. Inicia un vuelo para empezar a enviar datos.</p>
+    </div>
+    <div class="step">
+      <h3>Elige las lecturas externas</h3>
+      <p>Permite <strong>el acceso a la red local</strong>. En AirHorizon, abre <strong>Settings › External Source</strong> y elige las señales que quieres recibir o activa <strong>Use External for All</strong>. Para ver el variómetro, activa también <strong>Show Variometer</strong>.</p>
+    </div>
+  </div>
+
+  <details class="setup-guide" id="usb-setup" open>
+    <summary>Conexión USB desde un Mac (recomendada)</summary>
+    <p>En un iPhone o iPad con punto de acceso personal, abre <strong>Ajustes › Compartir Internet</strong> y activa <strong>Permitir a otros conectarse</strong>. Desbloquea el dispositivo, conéctalo al Mac con un cable USB de datos y toca <strong>Confiar</strong> si se te pide. Si el Mac o el dispositivo usa el punto de acceso para conectarse a internet, las descargas, incluidos los mapas sin conexión, pueden consumir datos móviles.</p>
+    <p>En el Mac, abre <strong>Ajustes del Sistema › Red</strong> y selecciona el servicio USB que lleva el nombre de tu iPhone o iPad. Una vez conectado, copia la dirección del <strong>router</strong> en <strong>Detalles › TCP/IP</strong>. Esa es la dirección de destino del simulador para enviar datos por UDP a través del cable. Si el servicio sigue desconectado, desbloquea el dispositivo, vuelve a conectarlo y desmarca <strong>Desactivar salvo que sea necesario</strong> si está activado.</p>
+    <p>En un iPad sin punto de acceso personal, sigue los pasos de conexión por wifi.</p>
+  </details>
+
+  <details class="setup-guide" id="xplane-setup" open>
+    <summary>X-Plane 11 y X-Plane 12</summary>
+    <p>¿Es la primera vez que lo configuras? <a href="guias/instrumentos-de-x-plane-12-en-el-ipad.html">Lee la guía de X-Plane 12 con video</a>.</p>
+    <p>X-Plane no necesita ningún complemento. Abre los ajustes de red y salida de datos, activa el envío por UDP, introduce la IP del dispositivo y configura el puerto de destino en <code>49000</code>.</p>
+    <p>En <strong>Settings › Data Output</strong>, activa <strong>Network via UDP</strong> en las filas que necesites.
+    <em>Show in Cockpit</em> por sí solo no envía datos a AirHorizon.</p>
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th scope="col">Fila</th><th scope="col">Grupo</th><th scope="col">Uso</th></tr></thead>
+        <tbody>
+          <tr><td><code>3</code></td><td>Speeds</td><td>Velocidad sobre el suelo en nudos</td></tr>
+          <tr><td><code>4</code></td><td>Mach, VVI, G-load</td><td>Velocidad vertical para el variómetro</td></tr>
+          <tr><td><code>17</code></td><td>Pitch, roll, headings</td><td>Cabeceo, alabeo y rumbo en grados</td></tr>
+          <tr><td><code>20</code></td><td>Latitude, longitude, altitude</td><td>Altitud sobre el nivel medio del mar en pies</td></tr>
+          <tr><td><code>108</code></td><td>Autopilot, flight director, HUD</td><td>Modo, cabeceo y alabeo del director de vuelo para Director Mode</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Fila <code>4</code> es necesaria para el variómetro aunque las otras escalas ya funcionen. Activa Director Mode solo si se están enviando las órdenes del director de vuelo. En algunas versiones de X-Plane estos datos aparecen en una fila cercana.</p>
+    <p>Para ver el terreno en 3D, activa <strong>Network via UDP</strong> en las filas <strong>17</strong> (actitud y rumbo) y <strong>20</strong> (posición y altitud). En AirHorizon Pro, elige <strong>External</strong> para Pitch, Roll, Heading y Altitude. Después, activa <strong>Settings › Synthetic Vision › Synthetic View</strong>. La vista del terreno se pausa si mezclas fuentes o dejan de llegar los datos necesarios.</p>
+  </details>
+
+  <details class="setup-guide" id="condor-setup" open>
+    <summary>Condor 3</summary>
+    <p>Cierra Condor 3 y abre <code>Settings/UDP.ini</code> dentro de la carpeta de instalación de Condor. Usa los siguientes ajustes y sustituye <code>&lt;device IP address&gt;</code> por la IP de tu iPhone o iPad.</p>
+    <pre><code>[General]
+Enabled=1
+
+[Connection]
+Host=&lt;device IP address&gt;
+Port=49000
+
+[Misc]
+SendIntervalMs=50
+ExtendedData=0
+ExtendedData1=0
+LogToFile=0</code></pre>
+    <p>Guarda el archivo, reinicia Condor 3 e inicia un vuelo. Así se utiliza la <strong>salida Generic UDP</strong>. La salida NMEA es independiente. Mantén <code>ExtendedData</code> y <code>ExtendedData1</code> en <code>0</code>.</p>
+    <p>El HUD recibe cabeceo, alabeo, rumbo de brújula, altitud, velocidad sobre el suelo y datos del variómetro. La escala de velocidad muestra la <strong>velocidad horizontal sobre el suelo</strong>, que puede diferir de la velocidad indicada de Condor. AirHorizon convierte el cabeceo y el alabeo de Condor desde radianes, y la altitud desde metros.</p>
+    <p>Para usar la visión sintética con CrossOver, envía Generic UDP a <code>127.0.0.1:49000</code> y reenvíalo al dispositivo con el <a href="../assets/condor-relay.py" download>retransmisor de Condor para AirHorizon</a>. Desde la carpeta de descargas, ejecuta el siguiente comando e introduce la IP de destino del dispositivo en lugar de <code>DEVICE_IP</code>.</p>
+    <pre><code>python3 condor-relay.py --host DEVICE_IP --nmea-pty "$HOME/condor-nmea"</code></pre>
+    <p>En la botella de Condor de CrossOver, abre <code>regedit</code>. En <code>HKEY_LOCAL_MACHINE\Software\Wine\Ports</code>, añade un valor de cadena con el nombre de un puerto COM libre y asígnale la ruta absoluta del enlace serie que muestra el retransmisor. Déjalo en ejecución. Si no aparece el puerto, reinicia la botella. En <strong>Condor Setup › Options › NMEA output</strong>, habilita ese puerto. Usa ambas fuentes de datos del mismo vuelo con el PDA activado. Comprueba que el retransmisor recibe una posición GGA reciente y el rumbo del morro en LXWP0.</p>
+    <p>Alinea el planeador con una pista de orientación verdadera conocida. Resta el rumbo indicado del morro a esa orientación e introduce la corrección con su signo en el retransmisor en ejecución. Introduce <code>0</code> si coinciden. Selecciona External para Pitch, Roll, Heading y Altitude en AirHorizon y activa Synthetic View.</p>
+    <p><strong>Deja Director Mode desactivado.</strong> Condor no proporciona las órdenes del director de vuelo de X-Plane.</p>
+  </details>
+
+  <details class="setup-guide">
+    <summary>Terreno sin conexión, posición en el mapa y alertas de proximidad</summary>
+    <p>Activa <strong>Use External for Map Position</strong> para centrar el selector de zona en la aeronave simulada. En <strong>Synthetic Vision › Offline Terrain › Choose Area</strong>, descarga la zona de tu aeródromo y espera a que aparezca <strong>Saved on this device</strong>. Mantén la conexión local con el simulador durante el vuelo.</p>
+    <p>Para recibir alertas de terreno del simulador, activa <strong>Synthetic View</strong>, <strong>Use External for Terrain Awareness</strong> y <strong>Terrain Proximity Indicator</strong>. Los avisos de voz son opcionales. El simulador debe enviar posición y altitud. Cada instrumento del HUD conserva su propia fuente.</p>
+  </details>
+
+  <p class="setup-note">
+    <strong>Configuración probada.</strong> X-Plane 11 y 12 con AirHorizon en iOS y iPadOS, y Condor 3 con AirHorizon en iOS. Todos los simuladores se ejecutaron en macOS, con CrossOver para Condor 3.
+  </p>
+  <p class="setup-note">
+    También pueden funcionar otras fuentes que usen un formato de mensajes de vuelo compatible con AirHorizon. El uso de UDP por sí solo no garantiza la compatibilidad.
+  </p>
+  <p class="setup-note">
+    <strong>Estado de la conexión.</strong> <code>EXT</code> muestra los canales con datos recientes. S es velocidad, A altitud, H rumbo, V variómetro, P cabeceo y R alabeo. Si falta una letra, ese canal está esperando datos. <code>WAIT</code> indica que todos los canales seleccionados están esperando. Si hay retraso, el cabeceo, el alabeo, el rumbo, la velocidad y la altitud conservan su última lectura. Para volver a los sensores del dispositivo, selecciona esa fuente expresamente.
+  </p>
+</section>
+
+<!-- ============ DISCLAIMER ============ -->
+<section class="wrap">
+  <div class="notice">
+    <h2>Importante para el uso en vuelo</h2>
+    <p>
+      AirHorizon es una aplicación de consumo para la simulación de vuelo y como referencia de observación complementaria. <strong>No es un instrumento aeronáutico certificado</strong> ni está homologada para navegar o pilotar una aeronave. No debe usarse como referencia de actitud principal ni de respaldo en una aeronave real.
+    </p>
+    <p>
+      La aceleración, las vibraciones, la temperatura, las interferencias magnéticas y la pérdida de señal pueden afectar a los sensores del dispositivo. Usa siempre los instrumentos certificados de tu aeronave y cumple la normativa aplicable. Tú eres responsable de cómo utilizas la app.
+    </p>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="wrap" id="faq">
+  <h2>Preguntas frecuentes</h2>
+  <div style="margin-top:24px">
+    <details>
+      <summary>¿Es lo mismo un horizonte artificial que un indicador de actitud?</summary>
+      <p>Sí. Ambos nombres designan un instrumento que muestra el cabeceo y el alabeo respecto al horizonte. En modo autónomo, AirHorizon usa los sensores de movimiento. El horizonte responde al inclinar el teléfono o la tableta.</p>
+    </details>
+    <details>
+      <summary>¿Con qué simuladores se ha probado?</summary>
+      <p>Se probó la telemetría externa de X-Plane 11 y 12 en iOS y iPadOS, y la de Condor 3 en iOS. Todos los simuladores se ejecutaron en macOS, con CrossOver para Condor 3.</p>
+    </details>
+    <details>
+      <summary>¿Tengo que instalar un complemento en el simulador?</summary>
+      <p>X-Plane usa su propia salida de datos. Condor 3 usa Generic UDP para los instrumentos. Para la visión sintética en Condor 3, usa el retransmisor de AirHorizon para combinar Generic UDP y NMEA del mismo vuelo.</p>
+    </details>
+    <details>
+      <summary>¿Qué puerto y qué filas de X-Plane se necesitan?</summary>
+      <p>El puerto UDP es el 49000 en ambos simuladores. En X-Plane activa Network via UDP en las filas 3 (velocidades), 4 (variómetro), 17 (cabeceo, alabeo y rumbos), 20 (altitud) y 108 (Director Mode). Condor utiliza los ajustes de UDP.ini indicados más arriba.</p>
+    </details>
+    <details>
+      <summary>¿Funciona Director Mode con Condor 3?</summary>
+      <p>No. Director Mode utiliza órdenes del director de vuelo de X-Plane que Condor 3 no proporciona. Déjalo desactivado cuando uses Condor.</p>
+    </details>
+    <details>
+      <summary>¿Por qué no veo datos externos en el variómetro?</summary>
+      <p>Activa Show Variometer y Use External for Variometer. En X-Plane habilita Network via UDP en la fila 4 (Mach, VVI, G-load). En Condor 3 comprueba que Generic UDP esté activado y que el vuelo esté en marcha y sin pausar.</p>
+    </details>
+    <details>
+      <summary>¿Puedo conectar otra fuente de telemetría externa?</summary>
+      <p>Puede funcionar si transmite los datos en un formato compatible con AirHorizon. Enviar paquetes UDP o usar los mismos nombres de parámetros no basta para establecer la compatibilidad.</p>
+    </details>
+    <details>
+      <summary>¿Puedo usar la app sin simulador?</summary>
+      <p>Sí. En modo autónomo se usan los sensores de movimiento del dispositivo para el cabeceo y el alabeo. El rumbo, la velocidad sobre el suelo y la altitud dependen de los sensores y datos de ubicación disponibles. No necesitas un simulador ni un receptor aparte.</p>
+    </details>
+    <details>
+      <summary>¿Puedo usar la app en una aeronave real?</summary>
+      <p>AirHorizon puede mostrar lecturas como referencia de observación complementaria. No la uses para pilotar, navegar ni como respaldo si falla un instrumento. No es un instrumento aeronáutico certificado. Basa las decisiones de vuelo en los instrumentos de la aeronave y en los procedimientos establecidos.</p>
+    </details>
+    <details>
+      <summary>¿Cuánto cuesta?</summary>
+      <p>La descarga es gratuita. Los indicadores de rumbo, velocidad y altitud, el variómetro visual y sonoro y la telemetría externa requieren AirHorizon Pro. Los precios vigentes aparecen en el App Store y en la pantalla de compra de la app.</p>
+    </details>
+    <details>
+      <summary>Ya lo configuré, pero no llegan datos. ¿Qué reviso?</summary>
+      <p>Comprueba el puerto 49000 y el permiso de red local. Por USB, usa la dirección del router del servicio USB del dispositivo en el Mac. Por wifi, usa la IP wifi del dispositivo y conecta ambos equipos a la misma red local. En X-Plane marca Network via UDP en cada fila necesaria. En Condor, comprueba que UDP.ini contenga Enabled=1 e inicia un vuelo. Las VPN, las redes de invitados y el aislamiento de clientes del router pueden bloquear el tráfico UDP local.</p>
+    </details>
+    <p style="color:var(--muted);margin-top:22px">
+      ¿Sigues con dudas o quieres proponer una función?
+      <a href="https://valnikodeveloper.github.io/support/?app=airhorizon">Escríbeme desde el formulario de soporte</a>. El mensaje me llega directamente.
+    </p>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section class="wrap">
+  <div class="band">
+    <h2>Lleva un horizonte artificial en el bolsillo</h2>
+    <p class="lead">Gratis en el App Store para iPhone y iPad con iOS 18.1 o posterior.</p>
+    <a class="btn" href="https://apps.apple.com/app/apple-store/id1532431166?pt=119355156&amp;mt=8&amp;ct=landing_cta" style="margin-top:10px">Descargar en el App Store</a>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-links">
+      <a href="blog/index.html">Blog</a>
+      <a href="https://valnikodeveloper.github.io/support/?app=airhorizon">Soporte y sugerencias</a>
+      <a href="privacidad.html">Política de privacidad</a>
+      <a href="condiciones-de-uso.html">Condiciones de uso</a>
+      <a href="creditos-de-los-datos-cartograficos.html">Créditos de los datos cartográficos y del terreno</a>
+      <a href="https://apps.apple.com/app/apple-store/id1532431166?pt=119355156&amp;mt=8&amp;ct=landing_footer">App Store</a>
+    </div>
+    <p style="margin:0 0 14px">
+      Para comunicar un error, hacer una pregunta o proponer una función, usa el
+      <a href="https://valnikodeveloper.github.io/support/?app=airhorizon">formulario de soporte</a> o escribe a <a href="mailto:valnikodeveloper@gmail.com">valnikodeveloper@gmail.com</a>.
+    </p>
+    <p style="margin:0">
+      © <span id="year">2026</span> Valerii Nikolaev. AirHorizon es una aplicación independiente. X-Plane es una marca de Laminar Research. Ni AirHorizon ni su desarrollador tienen relación con los desarrolladores de X-Plane, Condor o CrossOver ni cuentan con su respaldo. Apple, iPhone y iPad son marcas de Apple Inc.
+    </p>
+  </div>
+</footer>
+
+<script src="../assets/landing.js" defer></script>
+
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "AirHorizon",
+      "operatingSystem": "iOS 18.1, iPadOS 18.1",
+      "applicationCategory": "UtilitiesApplication",
+      "url": "https://airhorizon.app/es/",
+      "downloadUrl": "https://apps.apple.com/app/id1532431166",
+      "installUrl": "https://apps.apple.com/app/id1532431166",
+      "screenshot": [
+        "https://airhorizon.app/assets/iphone-terrain.webp",
+        "https://airhorizon.app/assets/ipad-terrain.webp",
+        "https://airhorizon.app/assets/shot-1.webp?v=62ec09afa7",
+        "https://airhorizon.app/assets/shot-3.webp?v=95fb688e28",
+        "https://airhorizon.app/assets/ipad-1.webp?v=09f70c814a",
+        "https://airhorizon.app/assets/ipad-2.webp?v=0385fe4828"
+      ],
+      "description": "AirHorizon es un indicador de actitud para iPhone y iPad que sirve como referencia de observación complementaria. Su horizonte artificial muestra el cabeceo y el alabeo a partir de los sensores de movimiento. AirHorizon Pro añade rumbo, velocidad sobre el suelo, altitud y un variómetro visual y sonoro. También recibe telemetría externa de X-Plane 11, X-Plane 12 y Condor 3.",
+      "featureList": [
+        "Horizonte artificial con cabeceo y alabeo en tiempo real",
+        "Escalas de velocidad sobre el suelo y altitud en el HUD",
+        "Marcas de rumbo con un toque",
+        "Guía del director de vuelo de X-Plane (Director Mode)",
+        "Paleta nocturna del HUD",
+        "Entrada de telemetría UDP de X-Plane 11, X-Plane 12 y Condor 3 (AirHorizon Pro)",
+        "Variómetro visual y sonoro con sensores del dispositivo o telemetría externa (AirHorizon Pro)"
+      ],
+      "author": {
+        "@type": "Person",
+        "name": "Valerii Nikolaev"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "VideoObject",
+      "name": "AirHorizon con X-Plane 12, altitud, velocidad y director de vuelo",
+      "description": "AirHorizon junto a X-Plane 12 con altitud y velocidad sobre el suelo en directo, siguiendo las órdenes del director de vuelo en Director Mode.",
+      "uploadDate": "2026-05-16T00:00:00Z",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Hcep4RRqKKI/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/Hcep4RRqKKI",
+      "url": "https://www.youtube.com/shorts/Hcep4RRqKKI"
+    },
+    {
+      "@type": "VideoObject",
+      "name": "AirHorizon durante un vuelo en helicóptero sobre Río de Janeiro",
+      "description": "El horizonte artificial de AirHorizon en un helicóptero que pasa junto al Cristo Redentor en Río de Janeiro.",
+      "uploadDate": "2026-06-15T00:00:00Z",
+      "thumbnailUrl": "https://i.ytimg.com/vi/qDjKDRh2k0E/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/qDjKDRh2k0E",
+      "url": "https://www.youtube.com/shorts/qDjKDRh2k0E"
+    },
+    {
+      "@type": "VideoObject",
+      "name": "AirHorizon muestra un ascenso desde el asiento de un pasajero",
+      "description": "La altitud y la velocidad sobre el suelo aumentan durante el ascenso, vistas en AirHorizon desde un asiento de pasajero.",
+      "uploadDate": "2025-06-12T00:00:00Z",
+      "thumbnailUrl": "https://i.ytimg.com/vi/WyRGYLwj9Mk/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/WyRGYLwj9Mk",
+      "url": "https://www.youtube.com/shorts/WyRGYLwj9Mk"
+    },
+    {
+      "@type": "VideoObject",
+      "name": "Prueba de los sensores de AirHorizon en un auto en marcha",
+      "description": "Una prueba desde el asiento trasero de un auto para ver cómo responden los sensores de movimiento del dispositivo.",
+      "uploadDate": "2026-06-01T00:00:00Z",
+      "thumbnailUrl": "https://i.ytimg.com/vi/aWxjg-deUHE/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/aWxjg-deUHE",
+      "url": "https://www.youtube.com/shorts/aWxjg-deUHE"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Es lo mismo un horizonte artificial que un indicador de actitud?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Ambos nombres designan un instrumento que muestra el cabeceo y el alabeo respecto al horizonte. En modo autónomo, AirHorizon usa los sensores de movimiento. El horizonte responde al inclinar el teléfono o la tableta."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Con qué simuladores se ha probado?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Se probó la telemetría externa de X-Plane 11 y 12 en iOS y iPadOS, y la de Condor 3 en iOS. Todos los simuladores se ejecutaron en macOS, con CrossOver para Condor 3."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Tengo que instalar un complemento en el simulador?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "X-Plane usa su propia salida de datos. Condor 3 usa Generic UDP para los instrumentos. Para la visión sintética en Condor 3, usa el retransmisor de AirHorizon para combinar Generic UDP y NMEA del mismo vuelo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué puerto y qué filas de X-Plane se necesitan?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El puerto UDP es el 49000 en ambos simuladores. En X-Plane activa Network via UDP en las filas 3 (velocidades), 4 (variómetro), 17 (cabeceo, alabeo y rumbos), 20 (altitud) y 108 (Director Mode). Condor utiliza los ajustes de UDP.ini indicados más arriba."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Funciona Director Mode con Condor 3?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Director Mode utiliza órdenes del director de vuelo de X-Plane que Condor 3 no proporciona. Déjalo desactivado cuando uses Condor."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Por qué no veo datos externos en el variómetro?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Activa Show Variometer y Use External for Variometer. En X-Plane habilita Network via UDP en la fila 4 (Mach, VVI, G-load). En Condor 3 comprueba que Generic UDP esté activado y que el vuelo esté en marcha y sin pausar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo conectar otra fuente de telemetría externa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Puede funcionar si transmite los datos en un formato compatible con AirHorizon. Enviar paquetes UDP o usar los mismos nombres de parámetros no basta para establecer la compatibilidad."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo usar la app sin simulador?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. En modo autónomo se usan los sensores de movimiento del dispositivo para el cabeceo y el alabeo. El rumbo, la velocidad sobre el suelo y la altitud dependen de los sensores y datos de ubicación disponibles. No necesitas un simulador ni un receptor aparte."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo usar la app en una aeronave real?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "AirHorizon puede mostrar lecturas como referencia de observación complementaria. No la uses para pilotar, navegar ni como respaldo si falla un instrumento. No es un instrumento aeronáutico certificado. Basa las decisiones de vuelo en los instrumentos de la aeronave y en los procedimientos establecidos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto cuesta?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La descarga es gratuita. Los indicadores de rumbo, velocidad y altitud, el variómetro visual y sonoro y la telemetría externa requieren AirHorizon Pro. Los precios vigentes aparecen en el App Store y en la pantalla de compra de la app."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ya lo configuré, pero no llegan datos. ¿Qué reviso?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Comprueba el puerto 49000 y el permiso de red local. Por USB, usa la dirección del router del servicio USB del dispositivo en el Mac. Por wifi, usa la IP wifi del dispositivo y conecta ambos equipos a la misma red local. En X-Plane marca Network via UDP en cada fila necesaria. En Condor, comprueba que UDP.ini contenga Enabled=1 e inicia un vuelo. Las VPN, las redes de invitados y el aislamiento de clientes del router pueden bloquear el tráfico UDP local."
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+
+</body>
+</html>
