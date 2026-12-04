@@ -97,11 +97,11 @@ header{
 .app-store-qr{display:none}
 @media(min-width:900px){
   .app-store-qr{
-    display:inline-flex;align-items:center;gap:16px;margin-top:20px;
+    display:inline-flex;max-width:100%;flex-wrap:wrap;align-items:center;gap:16px;margin-top:20px;
     color:var(--muted);font-size:.9rem;line-height:1.45
   }
   .app-store-qr img{flex:none}
-  .app-store-qr span{max-width:22ch}
+  .app-store-qr span{flex:1 1 9rem;max-width:22ch}
 }
 .hero-demo{min-width:0;text-align:center}
 @media(max-width:899px){
