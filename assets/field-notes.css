@@ -115,3 +115,24 @@
 }
 .story-videos .wide-video { grid-column: 1 / -1; }
 .wide-video .story-video-thumb { aspect-ratio: 16 / 9; }
+
+.wing-story > p { max-width: 64ch; margin-block: 22px; }
+.wing-story .story-instrument { max-width: 34rem; margin-inline: auto; }
+.wing-pair {
+  display: grid;
+  grid-template-columns: 1fr 1.35fr;
+  gap: 12px;
+  align-items: center;
+}
+.vario-setting {
+  display: grid;
+  grid-template-columns: minmax(0, 63ch) minmax(180px, 260px);
+  gap: clamp(24px, 7vw, 96px);
+  align-items: center;
+  justify-content: space-between;
+}
+.vario-setting p:last-child { margin-bottom: 0; }
+@media (max-width: 680px) {
+  .wing-pair, .vario-setting { grid-template-columns: 1fr; }
+  .vario-setting figure { width: min(100%, 240px); margin-inline: auto; }
+}
