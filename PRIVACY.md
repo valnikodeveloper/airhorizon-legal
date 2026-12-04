@@ -1,6 +1,6 @@
 # Privacy Policy for AirHorizon
 
-Last updated: December 1, 2026
+Last updated: December 4, 2026
 
 This policy explains how Valerii Nikolaev (the developer) handles information in AirHorizon for iPhone and iPad. You can use AirHorizon without an account. We do not sell personal information or display third-party ads. Online maps, purchases and optional analytics each use different data, as described below.
 
@@ -39,6 +39,10 @@ To measure which Apple Ads lead to downloads and purchases, AirHorizon sends an 
 AirHorizon uses Apple StoreKit to check purchase entitlements and unlock paid features. The developer does not receive your full payment card details. Separately from optional analytics, our server can receive App Store Server Notifications for purchases, trials, renewals, cancellations, expirations, billing issues and refunds.
 
 We process these notifications through a Cloudflare Worker and forward a summary through a bot to the developer’s private Telegram chat to monitor purchases and subscriptions. The summary can include the event type, product, price, currency, storefront country, dates, app build, Family Sharing status and a shortened transaction identifier. We use these summaries for as long as needed to monitor purchase activity and investigate billing issues. For the services involved, see the privacy policies of [Apple](https://www.apple.com/legal/privacy/), [Cloudflare](https://www.cloudflare.com/privacypolicy/) and [Telegram](https://telegram.org/privacy).
+
+## Blog comments
+
+If you leave a comment on the AirHorizon blog, Hakanai Connect stores the name you enter, your comment, the article address and the submission time. Your name and comment are public when published. You can optionally provide an email address for reply notifications. Moderators can see that address. The service also handles browser information and a hash of your IP address to help prevent abuse. [Hakanai Connect privacy information](https://connect.hakanai.io/docs/account/privacy).
 
 ## Other storage, support and privacy requests
 
