@@ -96,6 +96,20 @@ footer p{max-width:90ch;margin:0}
 figure.vision-example,.notes-main figure.vision-example{max-width:960px;margin:20px auto 28px}
 .vision-example .vision-film,.vision-example img{display:block;width:100%;height:auto}
 .vision-film{aspect-ratio:16/9}
+.vision-example:has(> .vision-film){position:relative}
+/* Black under the phone preserves the original screen colors when blending the video into the page. */
+.vision-example:has(> .vision-film)::before{
+  content:"";
+  position:absolute;
+  inset:0 0 auto;
+  aspect-ratio:16/9;
+  background:#000;
+  -webkit-mask:url("synthetic-vision-landscape-poster.webp") center / contain no-repeat;
+  mask:url("synthetic-vision-landscape-poster.webp") center / contain no-repeat;
+  pointer-events:none;
+}
+.vision-example > .vision-film{position:relative;mix-blend-mode:lighten}
+.vision-example > .vision-film:fullscreen{mix-blend-mode:normal}
 .vision-example figcaption{max-width:82ch;margin-top:8px;font-size:.9rem}
 .guide-language{margin-left:auto}
 @media(min-width:681px){.top-nav .back-link+.guide-language{margin-left:0}}
