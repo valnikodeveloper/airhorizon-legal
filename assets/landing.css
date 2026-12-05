@@ -100,7 +100,7 @@ header{
     display:inline-flex;max-width:100%;flex-wrap:wrap;align-items:center;gap:16px;margin-top:20px;
     color:var(--muted);font-size:.9rem;line-height:1.45
   }
-  .app-store-qr img{flex:none}
+  .app-store-qr img{flex:none;border-radius:20px}
   .app-store-qr span{flex:1 1 9rem;max-width:22ch}
 }
 .hero-demo{min-width:0;text-align:center}
