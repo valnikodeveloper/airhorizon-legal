@@ -1,0 +1,75 @@
+.section-menu, .store-short-label { display: none; }
+
+@media not all and (min-width: 860px) {
+  .nav, .top-nav { position: relative; gap: 10px; }
+  .top-nav > a:not(.brand):not(.button) { display: none; }
+  .top-nav .brand { margin-inline-end: auto; }
+  .top-nav .button { margin-inline-start: 0; }
+  .nav > .site-language, .top-nav > .site-language { position: static; }
+
+  details.section-menu {
+    display: block;
+    flex: none;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+  }
+  .section-menu > summary {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    color: var(--text);
+    cursor: pointer;
+    list-style: none;
+  }
+  .section-menu > summary::-webkit-details-marker { display: none; }
+  .section-menu > summary::after, .section-menu[open] > summary::after { content: none; }
+  .section-menu[open] > summary { color: var(--accent); border-color: currentColor; }
+  .section-menu > summary span {
+    width: 20px;
+    height: 2px;
+    border-radius: 2px;
+    background: currentColor;
+    box-shadow: 0 -6px currentColor, 0 6px currentColor;
+  }
+  .section-menu-links {
+    position: absolute;
+    inset-inline-end: 0;
+    top: 100%;
+    width: min(15rem, 100%);
+    max-height: calc(100vh - 76px);
+    max-height: calc(100dvh - 76px);
+    overflow-y: auto;
+    padding: 6px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: var(--panel, var(--card));
+    box-shadow: 0 8px 24px rgba(0, 0, 0, .32);
+  }
+  .section-menu-links a {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 6px 12px;
+    border-radius: 6px;
+    color: var(--text);
+    text-decoration: none;
+  }
+  .section-menu-links a:is(:hover, :focus-visible, [aria-current]) {
+    color: var(--accent);
+    background: var(--bg);
+  }
+}
+
+@media (max-width: 540px) {
+  header .nav, header .top-nav { gap: 6px; }
+  header .nav.wrap { padding-inline: 12px; }
+  header .nav .cta, header .top-nav .button { padding-inline: 8px; white-space: nowrap; }
+  .store-full-label { display: none; }
+  .store-short-label { display: inline; }
+}

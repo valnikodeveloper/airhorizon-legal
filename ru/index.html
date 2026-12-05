@@ -38,6 +38,8 @@
 
 <link rel="stylesheet" href="../assets/landing.css">
 <link rel="stylesheet" href="../assets/languages.css">
+<link rel="stylesheet" href="../assets/mobile-navigation.css" />
+<script defer src="../assets/mobile-navigation.js"></script>
 </head>
 <body>
 
@@ -65,7 +67,19 @@
         <a href="index.html" lang="ru" hreflang="ru" aria-current="page">Русский</a>
       </div>
     </details>
-    <a class="btn small cta" href="https://apps.apple.com/app/apple-store/id1532431166?pt=119355156&amp;mt=8&amp;ct=landing_header">В App Store</a>
+    <a class="btn small cta" href="https://apps.apple.com/app/apple-store/id1532431166?pt=119355156&amp;mt=8&amp;ct=landing_header"><span class="store-full-label">В App Store</span><span class="store-short-label">App Store</span></a>
+    <details class="section-menu">
+      <summary aria-label="Меню сайта"><span aria-hidden="true"></span></summary>
+      <nav class="section-menu-links" aria-label="Меню сайта">
+        <a href="#features">Возможности</a>
+        <a href="#ipad">iPad</a>
+        <a href="#videos">В деле</a>
+        <a href="#guides">Гайды</a>
+        <a href="blog/index.html">Блог</a>
+        <a href="#simulator">Симуляторы</a>
+        <a href="#faq">Вопросы</a>
+      </nav>
+    </details>
   </div>
 </header>
 
