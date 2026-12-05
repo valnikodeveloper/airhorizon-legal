@@ -83,15 +83,17 @@
   .notes-nav > a:not(.brand) { font-size: .82rem; }
 }
 
-.blog-listing-text { grid-template-columns: minmax(0, 68ch); }
+.pilot-photo { width: min(100%, 440px); margin-inline: auto; border-radius: 16px; }
 .pilot-story { max-width: 72ch; margin-inline: auto; padding-block: clamp(32px, 6vw, 76px); }
 .pilot-story h1 { max-width: 24ch; }
 .story-videos {
+  grid-column: 1 / -1;
+  width: min(100%, 68ch);
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 24px 16px;
   list-style: none;
-  margin: 24px 0;
+  margin: 24px auto 0;
   padding: 0;
 }
 .story-videos a { display: block; font-size: .95rem; }
