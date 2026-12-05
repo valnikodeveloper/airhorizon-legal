@@ -44,7 +44,7 @@
       <p>В загрузку входят высоты рельефа и доступные данные о поверхности, например водоёмы, дороги и взлётно-посадочные полосы. Подложка Apple Maps для выбора района загружается отдельно.</p>
     </header>
     <div class="article-layout">
-      <aside class="contents"><nav aria-label="Содержание"><p>В этом гайде</p><a href="#map">Открыть карту выбора района</a><a href="#search">Найти место</a><a href="#download">Выбрать границы и скачать район</a><a href="#saved">Проверить, что загрузка закончилась</a><a href="#terrain">Посмотреть рельеф в 3D</a><a href="#synthetic-settings">Настройки Synthetic Vision</a></nav></aside>
+      <aside class="contents"><nav aria-label="Содержание"><p>В этом гайде</p><a href="#map">Открыть карту выбора района</a><a href="#search">Найти место</a><a href="#download">Выбрать границы и скачать район</a><a href="#saved">Проверить, что загрузка закончилась</a><a href="#terrain">Посмотреть рельеф в 3D</a><a href="#synthetic-settings">Настройки Synthetic Vision</a><a href="#terrain-voice-warning">Как звучит предупреждение о сближении с землёй в X-Plane 12</a></nav></aside>
       <div class="prose">
       <section id="map">
         <h2>1. Открой карту выбора района</h2>
@@ -86,7 +86,12 @@
       <section id="terrain">
         <h2>5. Посмотри рельеф в 3D</h2>
         <p>В AirHorizon Pro открой раздел <strong>Synthetic Vision</strong>, включи <strong>Synthetic View</strong> и вернись на HUD. Рельеф отображается по координатам устройства или симулятора, когда они находятся внутри сохранённого района. Выбор города на карте загрузки не переносит HUD в этот город. При работе с симулятором сохраняй его локальное соединение с iPhone или iPad.</p>
-        <figure class="terrain-shot"><a href="../../assets/iphone-terrain.webp" aria-label="Трёхмерный рельеф за приборами на iPhone"><img src="../../assets/iphone-terrain.webp" width="620" height="1348" loading="lazy" alt="Трёхмерный рельеф за приборами на iPhone"></a><figcaption>При включённом Synthetic View рельеф виден за шкалой тангажа.</figcaption></figure>
+        <figure class="vision-example">
+          <video class="vision-film" width="1440" height="810" controls playsinline preload="none" poster="../../assets/synthetic-vision-landscape-poster.webp" src="../../assets/synthetic-vision-landscape.mp4" aria-label="Synthetic Vision на iPhone во время полёта по каньону в симуляторе">
+            <a href="../../assets/synthetic-vision-landscape.mp4">Synthetic Vision на iPhone во время полёта по каньону в симуляторе (MP4)</a>
+          </video>
+          <figcaption>iPhone 17 Pro подключён по USB к компьютеру с X-Plane 12. Симулятор передаёт координаты, высоту и углы тангажа и крена самолёта. AirHorizon по этим данным показывает 3D-рельеф из карты, заранее скачанной на iPhone.</figcaption>
+        </figure>
       </section>
       <section id="synthetic-settings">
         <h2>Настройки Synthetic Vision</h2>
@@ -101,12 +106,27 @@
           <li><strong>Toggle Voice by Indicator Tap</strong> — Позволяет выключать и снова включать голосовые предупреждения касанием видимого индикатора на экране приборов.</li>
         </ul>
         <p>Подпись External Simulator под тремя последними переключателями означает, что эти настройки относятся к симулятору. Для этого режима включи Use External for Terrain Awareness в разделе External Source. Симулятор должен передавать координаты и высоту.</p>
-        <p><a href="../blog/why-use-synthetic-vision.html">Зачем авиагоризонту Synthetic Vision?</a></p>
+      </section>
+      <section id="terrain-voice-warning">
+        <h2>Как звучит предупреждение о сближении с землёй в X-Plane 12</h2>
+        <p>В разделе <strong>External Source</strong> включи <strong>Terrain Proximity Indicator</strong>, затем <strong>Terrain Voice Warning</strong>. Запусти ролик со звуком. Первое предупреждение «Terrain» слышно примерно на 17-й секунде, когда самолёт снижается в каньоне.</p>
+        <figure class="vision-example">
+          <video class="vision-film" width="1440" height="810" controls playsinline preload="none" poster="../../assets/terrain-voice-warning-poster.webp" src="../../assets/terrain-voice-warning.mp4" aria-label="Голосовое предупреждение на iPhone 17 Pro во время снижения в каньоне в симуляторе">
+            <track kind="captions" srclang="en" label="English" src="../../assets/terrain-voice-warning.vtt">
+            <a href="../../assets/terrain-voice-warning.mp4">Голосовое предупреждение на iPhone 17 Pro во время снижения в каньоне в симуляторе (MP4)</a>
+          </video>
+          <figcaption>X-Plane 12 передаёт полётные данные на iPhone 17 Pro по USB. AirHorizon сопоставляет их со скачанной картой рельефа, оценивает высоту над землёй и подаёт голосовое предупреждение.</figcaption>
+        </figure>
+        <figure class="vision-example">
+          <a href="../../assets/terrain-voice-map.webp"><img src="../../assets/terrain-voice-map.webp" width="1700" height="782" loading="lazy" alt="Экран выбора района в AirHorizon. Значок самолёта внутри зелёного прямоугольника, вокруг него — синий прямоугольник большего размера."></a>
+          <figcaption>На карте этого полёта самолёт находится внутри зелёной рамки. Она отмечает рельеф, уже сохранённый на iPhone. Синяя рамка показывает область, выбранную для загрузки. Оценка в 446 МБ относится к синей области.</figcaption>
+        </figure>
+        <p><a href="../blog/why-use-synthetic-vision.html">Зачем авиагоризонту на iPhone или iPad нужен Synthetic Vision?</a></p>
       </section>
       </div>
     </div>
   </article>
 </main>
-<footer><div class="wrap"><nav class="footer-links"><a href="../index.html">AirHorizon</a><a href="../index.html#guides">Гайды</a><a href="../index.html#simulator">Настройка симулятора</a></nav></div></footer>
+<footer><div class="wrap"><nav class="footer-links"><a href="../index.html">AirHorizon</a><a href="../index.html#guides">Гайды</a><a href="../index.html#simulator">Настройка симулятора</a> <a href="../index.html#trademarks">Товарные знаки</a></nav></div></footer>
 </body>
 </html>

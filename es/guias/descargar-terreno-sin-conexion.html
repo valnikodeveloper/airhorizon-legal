@@ -45,7 +45,7 @@
       <p>La descarga incluye las elevaciones del terreno y los elementos de la superficie disponibles, como agua, carreteras y pistas. El mapa base de Apple Maps que usas para elegir la zona se carga por separado.</p>
     </header>
     <div class="article-layout">
-      <aside class="contents"><nav aria-label="Índice"><p>En esta guía</p><a href="#map">Abre el selector de zona</a><a href="#search">Busca un lugar</a><a href="#download">Encuadra y descarga la zona</a><a href="#saved">Comprueba que la descarga haya terminado</a><a href="#terrain">Ver el terreno en 3D</a><a href="#synthetic-settings">Ajustes de Synthetic Vision</a></nav></aside>
+      <aside class="contents"><nav aria-label="Índice"><p>En esta guía</p><a href="#map">Abre el selector de zona</a><a href="#search">Busca un lugar</a><a href="#download">Encuadra y descarga la zona</a><a href="#saved">Comprueba que la descarga haya terminado</a><a href="#terrain">Ver el terreno en 3D</a><a href="#synthetic-settings">Ajustes de Synthetic Vision</a><a href="#terrain-voice-warning">Escucha el aviso de terreno en X-Plane 12</a></nav></aside>
       <div class="prose">
       <section id="map">
         <h2>1. Abre el selector de zona</h2>
@@ -87,7 +87,12 @@
       <section id="terrain">
         <h2>5. Ver el terreno en 3D</h2>
         <p>Con AirHorizon Pro, vuelve a <strong>Synthetic Vision</strong>, activa <strong>Synthetic View</strong> y regresa al HUD. El terreno sigue la posición del dispositivo o del simulador cuando está dentro de la zona guardada. Elegir una ciudad en el mapa de descarga no traslada allí el HUD. Si usas un simulador, mantén activa la conexión local con el iPhone o iPad.</p>
-        <figure class="terrain-shot"><a href="../../assets/iphone-terrain.webp" aria-label="Terreno en 3D detrás de los instrumentos de vuelo en el iPhone"><img src="../../assets/iphone-terrain.webp" width="620" height="1348" loading="lazy" alt="Terreno en 3D detrás de los instrumentos de vuelo en el iPhone"></a><figcaption>Synthetic View dibuja el terreno detrás de la escala de cabeceo.</figcaption></figure>
+        <figure class="vision-example">
+          <video class="vision-film" width="1440" height="810" controls playsinline preload="none" poster="../../assets/synthetic-vision-landscape-poster.webp" src="../../assets/synthetic-vision-landscape.mp4" aria-label="Visión sintética en el iPhone durante un vuelo simulado por un cañón">
+            <a href="../../assets/synthetic-vision-landscape.mp4">Visión sintética en el iPhone durante un vuelo simulado por un cañón (MP4)</a>
+          </video>
+          <figcaption>El iPhone 17 Pro está conectado por USB al ordenador que ejecuta X-Plane 12. El simulador envía la posición, la altitud y la actitud del avión. AirHorizon dibuja el terreno en 3D a partir del mapa guardado en el iPhone.</figcaption>
+        </figure>
       </section>
       <section id="synthetic-settings">
         <h2>Ajustes de Synthetic Vision</h2>
@@ -102,12 +107,27 @@
           <li><strong>Toggle Voice by Indicator Tap</strong> — Permite silenciar o reactivar los avisos de voz tocando el indicador cuando está visible en la pantalla de instrumentos.</li>
         </ul>
         <p>La etiqueta External Simulator bajo los tres últimos interruptores indica que estos ajustes se aplican al simulador. Para usar este modo, activa Use External for Terrain Awareness en External Source. El simulador debe enviar la posición y la altitud.</p>
-        <p><a href="../blog/para-que-sirve-la-vision-sintetica.html">¿Para qué sirve la visión sintética en un horizonte artificial?</a></p>
+      </section>
+      <section id="terrain-voice-warning">
+        <h2>Escucha el aviso de terreno en X-Plane 12</h2>
+        <p>En <strong>External Source</strong>, activa <strong>Terrain Proximity Indicator</strong> y después <strong>Terrain Voice Warning</strong>. Reproduce el vídeo con sonido. El primer aviso «Terrain» se oye hacia el segundo 17, cuando el avión desciende por el cañón.</p>
+        <figure class="vision-example">
+          <video class="vision-film" width="1440" height="810" controls playsinline preload="none" poster="../../assets/terrain-voice-warning-poster.webp" src="../../assets/terrain-voice-warning.mp4" aria-label="Aviso de terreno en un iPhone 17 Pro durante un descenso simulado por un cañón">
+            <track kind="captions" srclang="en" label="English" src="../../assets/terrain-voice-warning.vtt">
+            <a href="../../assets/terrain-voice-warning.mp4">Aviso de terreno en un iPhone 17 Pro durante un descenso simulado por un cañón (MP4)</a>
+          </video>
+          <figcaption>X-Plane 12 envía los datos de vuelo por USB al iPhone 17 Pro. AirHorizon usa esos datos y el mapa descargado para estimar la altura sobre el terreno y emitir el aviso.</figcaption>
+        </figure>
+        <figure class="vision-example">
+          <a href="../../assets/terrain-voice-map.webp"><img src="../../assets/terrain-voice-map.webp" width="1700" height="782" loading="lazy" alt="Selector de zona de AirHorizon con el avión dentro de un rectángulo verde, rodeado por otro azul más grande"></a>
+          <figcaption>En el mapa de este vuelo, el avión está dentro del contorno verde, que marca el terreno guardado en el iPhone. El contorno azul delimita la zona seleccionada para descargar. Los 446 MB son la estimación para la zona azul.</figcaption>
+        </figure>
+        <p><a href="../blog/para-que-sirve-la-vision-sintetica.html">¿Para qué sirve la visión sintética en el horizonte artificial de tu iPhone o iPad?</a></p>
       </section>
       </div>
     </div>
   </article>
 </main>
-<footer><div class="wrap"><nav class="footer-links"><a href="../index.html">AirHorizon</a><a href="../index.html#guides">Guías</a><a href="../index.html#simulator">Configurar el simulador</a></nav></div></footer>
+<footer><div class="wrap"><nav class="footer-links"><a href="../index.html">AirHorizon</a><a href="../index.html#guides">Guías</a><a href="../index.html#simulator">Configurar el simulador</a> <a href="../index.html#trademarks">Aviso sobre marcas</a></nav></div></footer>
 </body>
 </html>

@@ -44,7 +44,7 @@
       <p>The download includes terrain heights and available surface detail such as water, roads and runways. The Apple Maps background used to select the area loads separately.</p>
     </header>
     <div class="article-layout">
-      <aside class="contents"><nav aria-label="Contents"><p>In this guide</p><a href="#map">Open the area picker</a><a href="#search">Find a place</a><a href="#download">Frame and download the area</a><a href="#saved">Check that the download finished</a><a href="#terrain">View the terrain in 3D</a><a href="#synthetic-settings">Synthetic Vision settings</a></nav></aside>
+      <aside class="contents"><nav aria-label="Contents"><p>In this guide</p><a href="#map">Open the area picker</a><a href="#search">Find a place</a><a href="#download">Frame and download the area</a><a href="#saved">Check that the download finished</a><a href="#terrain">View the terrain in 3D</a><a href="#synthetic-settings">Synthetic Vision settings</a><a href="#terrain-voice-warning">Hear the terrain warning in X-Plane 12</a></nav></aside>
       <div class="prose">
       <section id="map">
         <h2>1. Open the area picker</h2>
@@ -86,7 +86,12 @@
       <section id="terrain">
         <h2>5. View the terrain in 3D</h2>
         <p>With AirHorizon Pro, return to <strong>Synthetic Vision</strong>, turn on <strong>Synthetic View</strong>, and go back to the HUD. Terrain follows the device or simulator position when it is inside the saved area. Choosing a town on the download map does not move the HUD to that town. When using a simulator, keep its local connection to the iPhone or iPad active.</p>
-        <figure class="terrain-shot"><a href="../assets/iphone-terrain.webp" aria-label="3D terrain behind the flight instruments on iPhone"><img src="../assets/iphone-terrain.webp" width="620" height="1348" loading="lazy" alt="3D terrain behind the flight instruments on iPhone" /></a><figcaption>Synthetic View draws the terrain behind the pitch ladder.</figcaption></figure>
+        <figure class="vision-example">
+          <video class="vision-film" width="1440" height="810" controls playsinline preload="none" poster="../assets/synthetic-vision-landscape-poster.webp" src="../assets/synthetic-vision-landscape.mp4" aria-label="Synthetic Vision on iPhone during a simulated flight through a canyon">
+            <a href="../assets/synthetic-vision-landscape.mp4">Synthetic Vision on iPhone during a simulated flight through a canyon (MP4)</a>
+          </video>
+          <figcaption>The iPhone 17 Pro is connected by USB to the computer running X-Plane 12. The simulator sends the aircraft’s position, altitude and attitude. AirHorizon draws the 3D terrain from the map saved on the iPhone.</figcaption>
+        </figure>
       </section>
       <section id="synthetic-settings">
         <h2>Synthetic Vision settings</h2>
@@ -101,12 +106,27 @@
           <li><strong>Toggle Voice by Indicator Tap</strong> — Lets you tap the visible indicator on the flight display to mute or unmute terrain voice warnings.</li>
         </ul>
         <p>The External Simulator label below the last three switches means they apply to the simulator. For this mode, turn on Use External for Terrain Awareness in External Source. The simulator must send position and altitude.</p>
-        <p><a href="../blog/why-use-synthetic-vision.html">Why add synthetic vision to an attitude indicator?</a></p>
+      </section>
+      <section id="terrain-voice-warning">
+        <h2>Hear the terrain warning in X-Plane 12</h2>
+        <p>In <strong>External Source</strong>, turn on <strong>Terrain Proximity Indicator</strong>, then <strong>Terrain Voice Warning</strong>. Play the clip with sound. The first “Terrain” call comes about 17 seconds in, as the aircraft descends into the canyon.</p>
+        <figure class="vision-example">
+          <video class="vision-film" width="1440" height="810" controls playsinline preload="none" poster="../assets/terrain-voice-warning-poster.webp" src="../assets/terrain-voice-warning.mp4" aria-label="Terrain voice warning on iPhone 17 Pro during a simulated descent into a canyon">
+            <track kind="captions" srclang="en" label="English" src="../assets/terrain-voice-warning.vtt">
+            <a href="../assets/terrain-voice-warning.mp4">Terrain voice warning on iPhone 17 Pro during a simulated descent into a canyon (MP4)</a>
+          </video>
+          <figcaption>X-Plane 12 sends flight data over USB to the iPhone 17 Pro. AirHorizon uses those data and the downloaded terrain map to estimate ground clearance and sound the warning.</figcaption>
+        </figure>
+        <figure class="vision-example">
+          <a href="../assets/terrain-voice-map.webp"><img src="../assets/terrain-voice-map.webp" width="1700" height="782" loading="lazy" alt="AirHorizon’s area picker with the aircraft inside a green rectangle and a larger blue rectangle around it"></a>
+          <figcaption>The aircraft is inside the green outline on the map used for this flight. Green marks the terrain saved on the iPhone. Blue marks the area selected for download. The 446 MB estimate is for the blue area.</figcaption>
+        </figure>
+        <p><a href="../blog/why-use-synthetic-vision.html">Why add synthetic vision to an attitude indicator on iPhone or iPad?</a></p>
       </section>
       </div>
     </div>
   </article>
 </main>
-<footer><div class="wrap"><nav class="footer-links"><a href="../">AirHorizon</a><a href="../#guides">Guides</a><a href="../#simulator">Simulator setup</a></nav></div></footer>
+<footer><div class="wrap"><nav class="footer-links"><a href="../">AirHorizon</a><a href="../#guides">Guides</a><a href="../#simulator">Simulator setup</a> <a href="../index.html#trademarks">Trademark notices</a></nav></div></footer>
 </body>
 </html>

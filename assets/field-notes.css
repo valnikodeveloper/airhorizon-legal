@@ -145,6 +145,12 @@
   width: min(100%, 500px);
   justify-self: center;
 }
+.vision-hero .vision-pair {
+  grid-template-columns: minmax(0, 2.6fr) minmax(0, 1fr);
+  width: min(100%, 560px);
+}
+.vision-hero .vision-ipad { border-radius: 4.4% / 6.2%; padding: 2.2%; }
+.vision-hero .vision-ipad img { border-radius: 2.3% / 3.3%; }
 .vision-ipad {
   display: block;
   padding: 3.1%;
