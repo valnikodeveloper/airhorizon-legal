@@ -145,10 +145,24 @@
   width: min(100%, 500px);
   justify-self: center;
 }
-.vision-hero .vision-pair {
-  grid-template-columns: minmax(0, 2.6fr) minmax(0, 1fr);
-  width: min(100%, 560px);
+.vision-devices {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 8px;
+  min-width: 0;
 }
+.vision-devices .vision-film {
+  display: block;
+  width: 100%;
+  height: auto;
+  /* The 1152px poster has 32px of empty space on each side of the phone. */
+  aspect-ratio: 1088 / 648;
+  object-fit: cover;
+}
+.vision-devices .vision-film:fullscreen { object-fit: contain; }
+.vision-devices figcaption { margin: 0; }
+.vision-devices figcaption p { margin: 0; }
+.vision-devices figcaption p + p { margin-top: 4px; }
 .vision-hero .vision-ipad { border-radius: 4.4% / 6.2%; padding: 2.2%; }
 .vision-hero .vision-ipad img { border-radius: 2.3% / 3.3%; }
 .vision-ipad {
