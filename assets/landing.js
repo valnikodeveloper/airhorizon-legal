@@ -27,6 +27,8 @@ demos.forEach(function (video) {
       if (video.paused) start();
     }
   });
+  const credit = video.querySelector('track[default]');
+  if (credit) credit.track.mode = 'showing';
   controls.hidden = false;
   video.controls = false;
   syncControls();

@@ -95,11 +95,14 @@
   <div class="hero-demo">
     <video class="demo-phone" id="synthetic-vision" src="assets/synthetic-vision.mp4?v=2" poster="assets/synthetic-vision.jpg?v=2"
            width="756" height="1546" controls autoplay muted loop playsinline
-           aria-label="Synthetic Vision demo showing 3D terrain beneath the flight instruments"></video>
+           aria-label="Synthetic Vision demo showing 3D terrain beneath the flight instruments">
+      <track kind="subtitles" srclang="en" label="Trademark notice" src="assets/synthetic-vision-credit.vtt" default>
+    </video>
     <div class="demo-controls" hidden>
       <button class="demo-toggle" data-play data-pause="Pause demo" type="button" aria-controls="synthetic-vision">Play demo</button>
       <button class="demo-toggle" data-sound data-mute="Mute sound" type="button" aria-controls="synthetic-vision">Turn sound on</button>
     </div>
+    <a class="demo-guide" href="guides/download-offline-terrain.html">Open the Synthetic Vision guide</a>
   </div>
 </section>
 
@@ -111,7 +114,9 @@
   <div class="hero-demo">
     <video class="demo-phone" id="classic-hud" src="assets/classic-hud.mp4?v=2" poster="assets/classic-hud.jpg?v=2"
            width="756" height="1546" controls autoplay muted loop playsinline
-           aria-label="Classic HUD demo showing the artificial horizon, ground speed, altitude and variometer"></video>
+           aria-label="Classic HUD demo showing the artificial horizon, ground speed, altitude and variometer">
+      <track kind="subtitles" srclang="en" label="Trademark notice" src="assets/classic-hud-credit.vtt" default>
+    </video>
     <div class="demo-controls" hidden>
       <button class="demo-toggle" data-play data-pause="Pause demo" type="button" aria-controls="classic-hud">Play demo</button>
       <button class="demo-toggle" data-sound data-mute="Mute sound" type="button" aria-controls="classic-hud">Turn sound on</button>
@@ -274,6 +279,17 @@
   <article class="guide-feature">
     <div>
       <p class="guide-label">AirHorizon Pro</p>
+      <h3>How to use Synthetic Vision on iPhone and iPad</h3>
+      <p>Download a terrain map, turn on the 3D view, and hear the terrain warning during a flight in X-Plane 12.</p>
+      <a class="btn" href="guides/download-offline-terrain.html">Open the Synthetic Vision guide</a>
+    </div>
+    <figure class="guide-visual unit-preview">
+      <a href="guides/download-offline-terrain.html" tabindex="-1" aria-hidden="true"><img src="assets/synthetic-vision-landscape-poster.webp" alt="" width="1152" height="648" loading="lazy"></a>
+    </figure>
+  </article>
+  <article class="guide-feature">
+    <div>
+      <p class="guide-label">AirHorizon Pro</p>
       <h3>How to use the variometer in AirHorizon</h3>
       <p>Read your rate of climb or descent, choose a data source and units, and adjust the sensitivity, response and sound in AirHorizon Pro.</p>
       <a class="btn" href="guides/use-the-variometer.html">Read the guide</a>
@@ -288,17 +304,6 @@
       <a class="btn" href="guides/switch-hud-units.html">Read the guide <span aria-hidden="true">→</span></a>
     </div>
     <figure class="guide-visual unit-preview"><img src="assets/fast-units/hud-landscape.webp" alt="" width="1656" height="810" loading="lazy" /></figure>
-  </article>
-  <article class="guide-feature">
-    <div>
-      <p class="guide-label">Synthetic Vision</p>
-      <h3>Download terrain for offline use</h3>
-      <p>Find a place on the map, save the area to your device, and view its terrain in 3D with AirHorizon Pro.</p>
-      <a class="btn" href="guides/download-offline-terrain.html">Read the offline terrain guide</a>
-    </div>
-    <figure class="guide-visual">
-      <img src="assets/iphone-offline-map.webp" alt="" width="620" height="1348" loading="lazy" />
-    </figure>
   </article>
   <article class="guide-feature">
     <div>
