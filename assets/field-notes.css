@@ -137,5 +137,32 @@
   .vario-setting figure { width: min(100%, 240px); margin-inline: auto; }
 }
 
-.vision-hero .terrain-shot { width: min(100%, 260px); justify-self: center; }
-.blog-listing .vision-cover { aspect-ratio: 1200 / 630; }
+.vision-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: clamp(10px, 2vw, 24px);
+  width: min(100%, 440px);
+  justify-self: center;
+}
+.vision-mock {
+  display: block;
+  width: 100%;
+  -webkit-mask: url("iphone-silhouette.png") center / 100% 100% no-repeat;
+  mask: url("iphone-silhouette.png") center / 100% 100% no-repeat;
+}
+.vision-device { position: relative; aspect-ratio: 1350 / 2760; }
+/* The 1206 × 2622 screen starts at (72, 69) in the original device frame. */
+.vision-device img {
+  position: absolute;
+  top: 2.5%;
+  left: 5.333333%;
+  width: 89.333333%;
+}
+.vision-device::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("iphone-silver-portrait.webp") center / 100% 100% no-repeat;
+  pointer-events: none;
+}
