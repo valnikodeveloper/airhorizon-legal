@@ -44,7 +44,7 @@
       <p>The download includes terrain heights and available surface detail such as water, roads and runways. The Apple Maps background used to select the area loads separately.</p>
     </header>
     <div class="article-layout">
-      <aside class="contents"><nav aria-label="Contents"><p>In this guide</p><a href="#map">Open the area picker</a><a href="#search">Find a place</a><a href="#download">Frame and download the area</a><a href="#saved">Check that the download finished</a><a href="#terrain">View the terrain in 3D</a></nav></aside>
+      <aside class="contents"><nav aria-label="Contents"><p>In this guide</p><a href="#map">Open the area picker</a><a href="#search">Find a place</a><a href="#download">Frame and download the area</a><a href="#saved">Check that the download finished</a><a href="#terrain">View the terrain in 3D</a><a href="#synthetic-settings">Synthetic Vision settings</a></nav></aside>
       <div class="prose">
       <section id="map">
         <h2>1. Open the area picker</h2>
@@ -87,6 +87,21 @@
         <h2>5. View the terrain in 3D</h2>
         <p>With AirHorizon Pro, return to <strong>Synthetic Vision</strong>, turn on <strong>Synthetic View</strong>, and go back to the HUD. Terrain follows the device or simulator position when it is inside the saved area. Choosing a town on the download map does not move the HUD to that town. When using a simulator, keep its local connection to the iPhone or iPad active.</p>
         <figure class="terrain-shot"><a href="../assets/iphone-terrain.webp" aria-label="3D terrain behind the flight instruments on iPhone"><img src="../assets/iphone-terrain.webp" width="620" height="1348" loading="lazy" alt="3D terrain behind the flight instruments on iPhone" /></a><figcaption>Synthetic View draws the terrain behind the pitch ladder.</figcaption></figure>
+      </section>
+      <section id="synthetic-settings">
+        <h2>Synthetic Vision settings</h2>
+        <p>Open SET → Synthetic Vision. Synthetic View is off in the screenshot. Turn it on to see terrain and enable the indicator controls.</p>
+        <figure class="terrain-shot"><a href="../assets/synthetic-vision-settings.webp"><img src="../assets/synthetic-vision-settings.webp" width="800" height="1740" loading="lazy" alt="Synthetic Vision settings with GPS Tolerance at 125 m and External Simulator shown below the warning controls."></a></figure>
+        <ul>
+          <li><strong>Synthetic View</strong> — Turns on the 3D terrain behind the instruments in AirHorizon Pro.</li>
+          <li><strong>GPS Tolerance</strong> — Sets the maximum estimated GPS error for both horizontal position and altitude. The default is 125 m. Move toward Stricter to wait for a more accurate fix. Move toward More Tolerant to allow terrain to appear sooner with a less precise fix. The slider does not change GPS accuracy.</li>
+          <li><strong>Offline Terrain</strong> — Download an area and check that it is saved. Before a hike, download the area over Wi-Fi. The device still needs a recent position and altitude to show the terrain around you.</li>
+          <li><strong>Terrain Proximity Indicator</strong> — Shows estimated ground clearance as a colored bar beside the altitude scale.</li>
+          <li><strong>Terrain Voice Warning</strong> — With the indicator enabled, you can turn on a spoken “Terrain” warning when ground clearance decreases rapidly or steadily.</li>
+          <li><strong>Toggle Voice by Indicator Tap</strong> — Lets you tap the visible indicator on the flight display to mute or unmute terrain voice warnings.</li>
+        </ul>
+        <p>The External Simulator label below the last three switches means they apply to the simulator. For this mode, turn on Use External for Terrain Awareness in External Source. The simulator must send position and altitude.</p>
+        <p><a href="../blog/why-use-synthetic-vision.html">Why add synthetic vision to an attitude indicator?</a></p>
       </section>
       </div>
     </div>

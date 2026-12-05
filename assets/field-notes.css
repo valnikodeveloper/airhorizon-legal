@@ -136,3 +136,6 @@
   .wing-pair, .vario-setting { grid-template-columns: 1fr; }
   .vario-setting figure { width: min(100%, 240px); margin-inline: auto; }
 }
+
+.vision-hero .terrain-shot { width: min(100%, 260px); justify-self: center; }
+.blog-listing .vision-cover { aspect-ratio: 1200 / 630; }

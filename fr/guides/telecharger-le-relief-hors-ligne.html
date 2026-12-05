@@ -44,7 +44,7 @@
       <p>Le relief enregistré comprend les hauteurs et les couches disponibles, comme l’eau, les routes et les pistes. Le fond Apple Maps sert à choisir la zone et se charge séparément.</p>
     </header>
     <div class="article-layout">
-      <aside class="contents"><nav aria-label="Sommaire"><p>Dans ce guide</p><a href="#map">Ouvrir la carte</a><a href="#search">Rechercher un lieu</a><a href="#download">Délimiter et télécharger la zone</a><a href="#saved">Vérifier la fin du téléchargement</a><a href="#terrain">Afficher le relief en 3D</a></nav></aside>
+      <aside class="contents"><nav aria-label="Sommaire"><p>Dans ce guide</p><a href="#map">Ouvrir la carte</a><a href="#search">Rechercher un lieu</a><a href="#download">Délimiter et télécharger la zone</a><a href="#saved">Vérifier la fin du téléchargement</a><a href="#terrain">Afficher le relief en 3D</a><a href="#synthetic-settings">Réglages de Synthetic Vision</a></nav></aside>
       <div class="prose">
       <section id="map">
         <h2>1. Ouvrir la carte</h2>
@@ -87,6 +87,21 @@
         <h2>5. Afficher le relief en 3D</h2>
         <p>Avec AirHorizon Pro, revenez à <strong>Synthetic Vision</strong>, activez <strong>Synthetic View</strong>, puis revenez au HUD. Le relief suit la position de l’appareil ou de votre simulateur lorsqu’elle se trouve dans la zone enregistrée. Sélectionner une ville sur la carte ne déplace pas la position du HUD. Avec un simulateur, gardez la connexion locale à l’iPhone ou à l’iPad.</p>
         <figure class="terrain-shot"><a href="../../assets/iphone-terrain.webp" aria-label="Relief en 3D derrière les instruments sur iPhone"><img src="../../assets/iphone-terrain.webp" width="620" height="1348" loading="lazy" alt="Relief en 3D derrière les instruments sur iPhone" /></a><figcaption>Le relief s’affiche derrière l’échelle d’assiette dans Synthetic View.</figcaption></figure>
+      </section>
+      <section id="synthetic-settings">
+        <h2>Réglages de Synthetic Vision</h2>
+        <p>Ouvrez SET → Synthetic Vision. Sur la capture, Synthetic View est désactivé. Activez-le pour afficher le relief et accéder aux réglages de l’indicateur.</p>
+        <figure class="terrain-shot"><a href="../../assets/synthetic-vision-settings.webp"><img src="../../assets/synthetic-vision-settings.webp" width="800" height="1740" loading="lazy" alt="Réglages de Synthetic Vision avec GPS Tolerance à 125 m et la mention External Simulator sous les commandes d’alerte."></a></figure>
+        <ul>
+          <li><strong>Synthetic View</strong> — Affiche le relief en 3D derrière les instruments dans AirHorizon Pro.</li>
+          <li><strong>GPS Tolerance</strong> — Règle l’erreur GPS maximale estimée, en position horizontale comme en altitude. La valeur par défaut est de 125 m. Vers Stricter, l’application attend une position plus précise. Vers More Tolerant, le relief peut apparaître plus tôt avec une position plus approximative. Ce réglage ne change pas la précision du GPS.</li>
+          <li><strong>Offline Terrain</strong> — Permet de télécharger une zone et de vérifier qu’elle est enregistrée. Avant une randonnée, téléchargez la zone en Wi-Fi. L’appareil a toujours besoin d’une position et d’une altitude récentes pour afficher le relief qui vous entoure.</li>
+          <li><strong>Terrain Proximity Indicator</strong> — Une barre colorée à côté de l’échelle d’altitude indique la hauteur estimée au-dessus du sol.</li>
+          <li><strong>Terrain Voice Warning</strong> — Lorsque l’indicateur est activé, vous pouvez activer l’annonce vocale « Terrain » si la distance au sol diminue rapidement ou de façon continue.</li>
+          <li><strong>Toggle Voice by Indicator Tap</strong> — Permet de couper ou de réactiver les alertes vocales en touchant l’indicateur lorsqu’il est visible sur l’écran de vol.</li>
+        </ul>
+        <p>La mention External Simulator sous les trois derniers interrupteurs indique que ces réglages concernent le simulateur. Pour utiliser ce mode, activez Use External for Terrain Awareness dans External Source. Le simulateur doit transmettre sa position et son altitude.</p>
+        <p><a href="../blog/a-quoi-sert-la-vision-synthetique.html">À quoi sert la vision synthétique sur un horizon artificiel ?</a></p>
       </section>
       </div>
     </div>

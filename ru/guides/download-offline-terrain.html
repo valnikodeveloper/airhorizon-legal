@@ -44,7 +44,7 @@
       <p>В загрузку входят высоты рельефа и доступные данные о поверхности, например водоёмы, дороги и взлётно-посадочные полосы. Подложка Apple Maps для выбора района загружается отдельно.</p>
     </header>
     <div class="article-layout">
-      <aside class="contents"><nav aria-label="Содержание"><p>В этом гайде</p><a href="#map">Открыть карту выбора района</a><a href="#search">Найти место</a><a href="#download">Выбрать границы и скачать район</a><a href="#saved">Проверить, что загрузка закончилась</a><a href="#terrain">Посмотреть рельеф в 3D</a></nav></aside>
+      <aside class="contents"><nav aria-label="Содержание"><p>В этом гайде</p><a href="#map">Открыть карту выбора района</a><a href="#search">Найти место</a><a href="#download">Выбрать границы и скачать район</a><a href="#saved">Проверить, что загрузка закончилась</a><a href="#terrain">Посмотреть рельеф в 3D</a><a href="#synthetic-settings">Настройки Synthetic Vision</a></nav></aside>
       <div class="prose">
       <section id="map">
         <h2>1. Открой карту выбора района</h2>
@@ -87,6 +87,21 @@
         <h2>5. Посмотри рельеф в 3D</h2>
         <p>В AirHorizon Pro открой раздел <strong>Synthetic Vision</strong>, включи <strong>Synthetic View</strong> и вернись на HUD. Рельеф отображается по координатам устройства или симулятора, когда они находятся внутри сохранённого района. Выбор города на карте загрузки не переносит HUD в этот город. При работе с симулятором сохраняй его локальное соединение с iPhone или iPad.</p>
         <figure class="terrain-shot"><a href="../../assets/iphone-terrain.webp" aria-label="Трёхмерный рельеф за приборами на iPhone"><img src="../../assets/iphone-terrain.webp" width="620" height="1348" loading="lazy" alt="Трёхмерный рельеф за приборами на iPhone"></a><figcaption>При включённом Synthetic View рельеф виден за шкалой тангажа.</figcaption></figure>
+      </section>
+      <section id="synthetic-settings">
+        <h2>Настройки Synthetic Vision</h2>
+        <p>Открой SET → Synthetic Vision. На скриншоте Synthetic View выключен. Включи его, чтобы увидеть рельеф и получить доступ к настройкам индикатора.</p>
+        <figure class="terrain-shot"><a href="../../assets/synthetic-vision-settings.webp"><img src="../../assets/synthetic-vision-settings.webp" width="800" height="1740" loading="lazy" alt="Настройки Synthetic Vision. Ползунок GPS Tolerance стоит на 125 м, под переключателями предупреждений указан External Simulator."></a></figure>
+        <ul>
+          <li><strong>Synthetic View</strong> — В AirHorizon Pro включает трёхмерный рельеф за приборами.</li>
+          <li><strong>GPS Tolerance</strong> — Задаёт допустимую погрешность GPS по горизонтали и по высоте. По умолчанию это 125 м. Ближе к Stricter приложение ждёт более точных данных. Ближе к More Tolerant рельеф может появиться раньше, даже если положение определено приблизительно. Точность самого GPS при этом остаётся прежней.</li>
+          <li><strong>Offline Terrain</strong> — Здесь можно скачать район заранее и проверить, сохранился ли он. Перед походом загрузи район по Wi-Fi. Для показа местности вокруг тебя устройству всё равно нужны свежие координаты и высота.</li>
+          <li><strong>Terrain Proximity Indicator</strong> — Цветная шкала рядом с высотой показывает расчётное расстояние по вертикали до земли.</li>
+          <li><strong>Terrain Voice Warning</strong> — Включает голосовое предупреждение «Terrain», когда расстояние до земли быстро или устойчиво сокращается. Сначала включи индикатор.</li>
+          <li><strong>Toggle Voice by Indicator Tap</strong> — Позволяет выключать и снова включать голосовые предупреждения касанием видимого индикатора на экране приборов.</li>
+        </ul>
+        <p>Подпись External Simulator под тремя последними переключателями означает, что эти настройки относятся к симулятору. Для этого режима включи Use External for Terrain Awareness в разделе External Source. Симулятор должен передавать координаты и высоту.</p>
+        <p><a href="../blog/why-use-synthetic-vision.html">Зачем авиагоризонту Synthetic Vision?</a></p>
       </section>
       </div>
     </div>

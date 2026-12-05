@@ -45,7 +45,7 @@
       <p>La descarga incluye las elevaciones del terreno y los elementos de la superficie disponibles, como agua, carreteras y pistas. El mapa base de Apple Maps que usas para elegir la zona se carga por separado.</p>
     </header>
     <div class="article-layout">
-      <aside class="contents"><nav aria-label="Índice"><p>En esta guía</p><a href="#map">Abre el selector de zona</a><a href="#search">Busca un lugar</a><a href="#download">Encuadra y descarga la zona</a><a href="#saved">Comprueba que la descarga haya terminado</a><a href="#terrain">Ver el terreno en 3D</a></nav></aside>
+      <aside class="contents"><nav aria-label="Índice"><p>En esta guía</p><a href="#map">Abre el selector de zona</a><a href="#search">Busca un lugar</a><a href="#download">Encuadra y descarga la zona</a><a href="#saved">Comprueba que la descarga haya terminado</a><a href="#terrain">Ver el terreno en 3D</a><a href="#synthetic-settings">Ajustes de Synthetic Vision</a></nav></aside>
       <div class="prose">
       <section id="map">
         <h2>1. Abre el selector de zona</h2>
@@ -88,6 +88,21 @@
         <h2>5. Ver el terreno en 3D</h2>
         <p>Con AirHorizon Pro, vuelve a <strong>Synthetic Vision</strong>, activa <strong>Synthetic View</strong> y regresa al HUD. El terreno sigue la posición del dispositivo o del simulador cuando está dentro de la zona guardada. Elegir una ciudad en el mapa de descarga no traslada allí el HUD. Si usas un simulador, mantén activa la conexión local con el iPhone o iPad.</p>
         <figure class="terrain-shot"><a href="../../assets/iphone-terrain.webp" aria-label="Terreno en 3D detrás de los instrumentos de vuelo en el iPhone"><img src="../../assets/iphone-terrain.webp" width="620" height="1348" loading="lazy" alt="Terreno en 3D detrás de los instrumentos de vuelo en el iPhone"></a><figcaption>Synthetic View dibuja el terreno detrás de la escala de cabeceo.</figcaption></figure>
+      </section>
+      <section id="synthetic-settings">
+        <h2>Ajustes de Synthetic Vision</h2>
+        <p>Abre SET → Synthetic Vision. En la captura, Synthetic View está desactivado. Actívalo para ver el terreno y acceder a los ajustes del indicador.</p>
+        <figure class="terrain-shot"><a href="../../assets/synthetic-vision-settings.webp"><img src="../../assets/synthetic-vision-settings.webp" width="800" height="1740" loading="lazy" alt="Ajustes de Synthetic Vision con GPS Tolerance en 125 m y External Simulator debajo de los controles de aviso."></a></figure>
+        <ul>
+          <li><strong>Synthetic View</strong> — Muestra el terreno en 3D detrás de los instrumentos en AirHorizon Pro.</li>
+          <li><strong>GPS Tolerance</strong> — Define el error máximo estimado del GPS, tanto en la posición horizontal como en la altitud. El valor predeterminado es de 125 m. Hacia Stricter, la app espera una lectura más precisa. Hacia More Tolerant, el terreno puede aparecer antes con una posición más aproximada. El ajuste no cambia la precisión del GPS.</li>
+          <li><strong>Offline Terrain</strong> — Permite descargar una zona y comprobar que esté guardada. Antes de una caminata, descarga la zona por wifi. El dispositivo sigue necesitando una posición y una altitud recientes para mostrar el terreno que te rodea.</li>
+          <li><strong>Terrain Proximity Indicator</strong> — Una barra de color junto a la escala de altitud indica la distancia vertical estimada al suelo.</li>
+          <li><strong>Terrain Voice Warning</strong> — Con el indicador activado, puedes habilitar el aviso de voz «Terrain» cuando la distancia al suelo disminuye de forma rápida o sostenida.</li>
+          <li><strong>Toggle Voice by Indicator Tap</strong> — Permite silenciar o reactivar los avisos de voz tocando el indicador cuando está visible en la pantalla de instrumentos.</li>
+        </ul>
+        <p>La etiqueta External Simulator bajo los tres últimos interruptores indica que estos ajustes se aplican al simulador. Para usar este modo, activa Use External for Terrain Awareness en External Source. El simulador debe enviar la posición y la altitud.</p>
+        <p><a href="../blog/para-que-sirve-la-vision-sintetica.html">¿Para qué sirve la visión sintética en un horizonte artificial?</a></p>
       </section>
       </div>
     </div>
