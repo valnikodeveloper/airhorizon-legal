@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Авиагоризонт на iPhone в полёте — настройка и ограничения | AirHorizon</title>
-  <meta name="description" content="Используй AirHorizon для дополнительных наблюдений в полёте. Узнай, откуда iPhone берёт тангаж, крен, путевую скорость и высоту, как его настроить и какие ограничения есть у датчиков.">
+  <meta name="description" content="На трёх кадрах AirHorizon разберись, как определить тангаж и крен по авиагоризонту. Узнай, как настроить iPhone и что показывают его датчики.">
   <link rel="canonical" href="https://airhorizon.app/ru/guides/iphone-attitude-indicator-in-flight.html">
 <link rel="alternate" hreflang="en" href="https://airhorizon.app/guides/iphone-attitude-indicator-in-flight.html">
 <link rel="alternate" hreflang="es" href="https://airhorizon.app/es/guias/horizonte-artificial-en-vuelo.html">
@@ -15,7 +15,7 @@
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="AirHorizon">
   <meta property="og:title" content="Как читать показания авиагоризонта на iPhone в полёте">
-  <meta property="og:description" content="Гайд по экрану приборов AirHorizon с видео из полёта, подсказками по настройке и разбором ограничений датчиков телефона.">
+  <meta property="og:description" content="На трёх кадрах AirHorizon разберись, как определить тангаж и крен по авиагоризонту. Узнай, как настроить iPhone и что показывают его датчики.">
   <meta property="og:url" content="https://airhorizon.app/ru/guides/iphone-attitude-indicator-in-flight.html">
   <meta property="og:image" content="https://airhorizon.app/assets/og.jpg">
   <meta name="twitter:card" content="summary_large_image">
@@ -67,8 +67,8 @@
           <p class="intro">Горизонт, курс, меняющаяся высота. AirHorizon собирает показания телефона на одном экране, чтобы за ними было удобно наблюдать.</p>
           <p>Используй этот экран для дополнительных наблюдений. Разберём, что означает каждое показание, как установить телефон и почему цифры могут отличаться от показаний бортовых приборов.</p>
           <p class="small-note">Только для наблюдений и справки. Нельзя полагаться на телефон при пилотировании, навигации или отказе бортового прибора.</p>
-          <p class="byline">Автор — Валерий Николаев, разработчик AirHorizon<br><time datetime="2026-10-14">14 октября 2026 года</time></p>
-          <a class="text-link" href="#readings">Разобраться в показаниях <span aria-hidden="true">↓</span></a>
+          <p class="byline">Автор — Валерий Николаев, разработчик AirHorizon<br>Обновлено <time datetime="2026-12-06">6 декабря 2026 года</time></p>
+          <a class="text-link" href="#read-attitude">Разобраться в показаниях <span aria-hidden="true">↓</span></a>
         </div>
         <figure class="demo">
           <div class="video-shell" id="flight-video">
@@ -85,6 +85,7 @@
         <aside class="contents">
           <nav aria-label="На этой странице">
             <p>В этом гайде</p>
+            <a href="#read-attitude">Как определить тангаж и крен</a>
             <a href="#readings">Что означают показания</a>
             <a href="#passenger-flight">Из пассажирского кресла</a>
             <a href="#setup">Настройка на земле</a>
@@ -94,6 +95,24 @@
           </nav>
         </aside>
         <div class="prose">
+          <section id="read-attitude">
+            <h2>Как читать показания авиагоризонта</h2>
+            <p>Найди зелёный силуэт самолёта в центре каждого кадра. Он остаётся на месте, а линия горизонта движется за ним. Чтобы определить тангаж, посмотри, выше или ниже горизонта находится центральная метка. Чтобы определить крен, сравни наклон крыльев с линией горизонта.</p>
+            <div class="attitude-examples">
+              <figure>
+                <img src="../../assets/attitude-indicator/wings-level.webp" width="440" height="440" loading="lazy" alt="" />
+                <figcaption><strong>Почти горизонтально</strong> Линия горизонта проходит через центральную метку почти параллельно крыльям.</figcaption>
+              </figure>
+              <figure>
+                <img src="../../assets/attitude-indicator/nose-up.webp" width="440" height="440" loading="lazy" alt="" />
+                <figcaption><strong>Нос поднят</strong> Центральная метка выше горизонта. По расстоянию между ними видно, насколько поднят нос.</figcaption>
+              </figure>
+              <figure>
+                <img src="../../assets/attitude-indicator/right-bank.webp" width="440" height="440" loading="lazy" alt="" />
+                <figcaption><strong>Правый крен</strong> Правое крыло силуэта ниже наклонной линии горизонта. Самолёт накренён вправо.</figcaption>
+              </figure>
+            </div>
+          </section>
           <section id="readings">
             <h2>Откуда берутся показания на экране</h2>
             <p>Авиагоризонт показывает положение относительно горизонта. Он занимает середину экрана AirHorizon, а цифры вокруг него поступают от разных датчиков. Если знаешь источник, легче понять, что именно показывает прибор.</p>
@@ -193,10 +212,10 @@
     {
       "@type": "Article",
       "headline": "Как читать показания авиагоризонта на iPhone в полёте",
-      "description": "AirHorizon для дополнительных наблюдений в полёте — показания, настройка и ограничения датчиков телефона.",
+      "description": "На трёх кадрах AirHorizon разберись, как определить тангаж и крен по авиагоризонту. Узнай, как настроить iPhone и что показывают его датчики.",
       "mainEntityOfPage": "https://airhorizon.app/ru/guides/iphone-attitude-indicator-in-flight.html",
       "datePublished": "2026-10-14",
-      "dateModified": "2026-10-14",
+      "dateModified": "2026-12-06",
       "inLanguage": "ru",
       "author": {
         "@type": "Person",

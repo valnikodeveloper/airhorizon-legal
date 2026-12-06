@@ -78,6 +78,16 @@ details p{font-size:.96rem;color:#bdcbd8;margin:16px 0 0}
 .prose .finish{background:linear-gradient(150deg,#163123,var(--panel));padding:30px;border:1px solid #28573b;border-radius:16px;margin-bottom:28px}
 .finish .small-note{margin:14px 0 0}
 .article-notes{padding-bottom:30px}
+.attitude-examples {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr));
+  gap: 20px;
+  margin-top: 24px;
+}
+.attitude-examples figure { margin: 0; }
+.attitude-examples img { display: block; width: 100%; height: auto; border-radius: 10px; }
+.attitude-examples figcaption { font-size: .9rem; margin-top: 10px; }
+.attitude-examples strong { display: block; color: var(--text); }
 .flight-example{display:grid;grid-template-columns:minmax(0,1fr) 240px;align-items:center;gap:28px}
 @media(max-width:900px){.flight-example{grid-template-columns:1fr}.flight-example .demo{width:min(280px,100%);margin-inline:auto}}
 footer{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--muted);font-size:.82rem}
