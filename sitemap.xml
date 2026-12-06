@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://airhorizon.app/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://airhorizon.app/privacy.html</loc>
@@ -26,7 +26,7 @@
   </url>
   <url>
     <loc>https://airhorizon.app/fr/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://airhorizon.app/guides/download-offline-terrain.html</loc>
@@ -86,7 +86,7 @@
   </url>
   <url>
     <loc>https://airhorizon.app/es/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://airhorizon.app/es/blog/</loc>
@@ -138,7 +138,7 @@
   </url>
   <url>
     <loc>https://airhorizon.app/ru/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://airhorizon.app/ru/blog/</loc>
@@ -258,6 +258,50 @@
   </url>
   <url>
     <loc>https://airhorizon.app/pt-br/termos-de-uso.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://airhorizon.app/guides/standard-rate-turn-x-plane-12.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://airhorizon.app/guides/what-is-a-glass-cockpit.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://airhorizon.app/fr/guides/virage-au-taux-standard-x-plane-12.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://airhorizon.app/fr/guides/qu-est-ce-qu-un-glass-cockpit.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://airhorizon.app/fr/guides/instruments-x-plane-12-sur-ipad.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://airhorizon.app/es/guias/viraje-estandar-x-plane-12.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://airhorizon.app/es/guias/que-es-una-cabina-de-cristal.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://airhorizon.app/ru/guides/standard-rate-turn-x-plane-12.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://airhorizon.app/ru/guides/glass-cockpit.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://airhorizon.app/pt-br/guias/curva-padrao-no-x-plane-12.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://airhorizon.app/pt-br/guias/o-que-e-um-glass-cockpit.html</loc>
     <lastmod>2026-12-06</lastmod>
   </url>
 </urlset>
