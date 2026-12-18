@@ -1,0 +1,4 @@
+/.cloudflare/
+/.wrangler/
+/_tools/__pycache__/
+.DS_Store
